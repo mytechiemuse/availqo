@@ -274,6 +274,14 @@ ph_pet:'पालतू का नाम या गेमरटैग लिख�
 p_sec_h:'क्या यह गेमरटैग पहले से इस्तेमाल में है?',p_sec_sub:'हर एक पर टैप करें: अगर प्रोफ़ाइल या खिलाड़ी दिखे तो टैग संभवतः लिया जा चुका है।',p_steam_d:'इस नाम का Steam समुदाय प्रोफ़ाइल',p_steamsearch_d:'इस नाम की Steam उपयोगकर्ता खोज',p_xbox_d:'Xbox साइट पर यह नाम खोजें',p_ps_d:'PlayStation साइट पर यह नाम खोजें',
 pet_ideas_h:'प्यारे पालतू नाम विचार',pet_ideas_sub:'ऊपर इस्तेमाल करने के लिए किसी नाम पर टैप करें।',game_ideas_h:'स्टाइलिश गेमरटैग विचार',game_ideas_sub:'यह पहले से इस्तेमाल में है या नहीं जाँचने के लिए किसी टैग पर टैप करें।'});
 
+/* ---- v4 keys: result groups, summaries, .ae check-yourself ---- */
+Object.assign(I18N.en,{grp_live:'Checked live',grp_live_sub:'Checked just now by AvailQo from official sources — these are real results.',grp_self:'Check yourself',grp_self_sub:'No tool can verify these automatically. Tap each link and look for yourself — a link is not a result.',sum_next_biz:'Next steps: tap the social and company links below to check them yourself, then run the official trademark search for your country.',sum_tm_note:'Remember: a free domain is NOT trademark clearance — a registered trademark can still block this name.',btn_check_on:'Check on {name}',btn_lookup_on:'Look up on {name}',ae_h:'.ae — the UAE domain',ae_sub:'The .ae registry (aeDA, part of TDRA) has no public live check, so AvailQo cannot verify .ae names. Use the official aeDA Whois Check — it answers “Available” or “Not available”.',ae_name:'.ae — aeDA Whois Check',ae_d:'Official .ae registry check for {name}',u_sum:'Tap each profile below: if it opens, @{handle} is taken there; if it says “not found”, the name is likely free.',a_sum:'Search both app stores below for apps already using “{name}” — if one exists, it will show up there.',bk_sum:'Search the book catalogues below for books already carrying the title “{name}”.',bd_sum:'Search the music platforms below for artists already performing as “{name}”.',p_sum:'Tap each platform below: if a profile or player with the tag “{name}” shows up, it is probably taken.'});
+Object.assign(I18N.hi,{grp_live:'लाइव जाँचा गया',grp_live_sub:'AvailQo ने इन्हें अभी-अभी आधिकारिक स्रोतों से जाँचा है — ये असली परिणाम हैं।',grp_self:'खुद जाँचें',grp_self_sub:'इन्हें कोई टूल अपने आप सत्यापित नहीं कर सकता। हर लिंक पर टैप करके खुद देखें — लिंक अपने आप में परिणाम नहीं है।',sum_next_biz:'अगले कदम: नीचे सोशल और कंपनी लिंक पर टैप करके खुद जाँचें, फिर अपने देश की आधिकारिक ट्रेडमार्क खोज चलाएँ।',sum_tm_note:'याद रखें: मुफ़्त डोमेन ट्रेडमार्क मंज़ूरी नहीं है — पंजीकृत ट्रेडमार्क फिर भी इस नाम को रोक सकता है।',btn_check_on:'{name} पर जाँचें',btn_lookup_on:'{name} पर देखें',ae_h:'.ae — UAE डोमेन',ae_sub:'.ae रजिस्ट्री (aeDA, TDRA का हिस्सा) कोई सार्वजनिक लाइव जाँच नहीं देती, इसलिए AvailQo .ae नाम सत्यापित नहीं कर सकता। आधिकारिक aeDA Whois Check का उपयोग करें — यह “Available” या “Not available” जवाब देता है।',ae_name:'.ae — aeDA Whois Check',ae_d:'{name} के लिए आधिकारिक .ae रजिस्ट्री जाँच',u_sum:'नीचे हर प्रोफ़ाइल पर टैप करें: अगर खुले तो वहाँ @{handle} लिया जा चुका है; अगर “not found” आए तो नाम संभवतः मुफ़्त है।',a_sum:'नीचे दोनों ऐप स्टोर में “{name}” नाम की मौजूदा ऐप्स खोजें — अगर कोई होगी, तो वहाँ दिखेगी।',bk_sum:'नीचे किताब कैटलॉग में “{name}” शीर्षक की मौजूदा किताबें खोजें।',bd_sum:'नीचे संगीत प्लेटफ़ॉर्म पर “{name}” नाम से प्रदर्शन करने वाले कलाकार खोजें।',p_sum:'नीचे हर प्लेटफ़ॉर्म पर टैप करें: अगर “{name}” टैग वाला प्रोफ़ाइल या खिलाड़ी दिखे, तो वह संभवतः लिया जा चुका है।'});
+Object.assign(I18N.ta,{grp_live:'நேரடியாகச் சரிபார்க்கப்பட்டது',grp_live_sub:'AvailQo இவற்றை இப்போதே அதிகாரப்பூர்வ ஆதாரங்களிலிருந்து சரிபார்த்தது — இவை உண்மையான முடிவுகள்.',grp_self:'நீங்களே சரிபாருங்கள்',grp_self_sub:'இவற்றை எந்தக் கருவியும் தானாகச் சரிபார்க்க முடியாது. ஒவ்வொரு இணைப்பையும் தட்டி நீங்களே பாருங்கள் — இணைப்பு என்பது முடிவு அல்ல.',sum_next_biz:'அடுத்த படிகள்: கீழே உள்ள சமூக மற்றும் நிறுவன இணைப்புகளைத் தட்டி நீங்களே சரிபாருங்கள், பின் உங்கள் நாட்டின் அதிகாரப்பூர்வ வர்த்தக முத்திரை தேடலைச் செய்யுங்கள்.',sum_tm_note:'நினைவில் கொள்ளுங்கள்: இலவச டொமைன் என்பது வர்த்தக முத்திரை அனுமதி அல்ல — பதிவு செய்யப்பட்ட வர்த்தக முத்திரை இந்தப் பெயரை இன்னும் தடுக்கலாம்.',btn_check_on:'{name} இல் சரிபார்',btn_lookup_on:'{name} இல் பார்',ae_h:'.ae — UAE டொமைன்',ae_sub:'.ae பதிவகம் (aeDA, TDRA இன் பகுதி) பொது நேரடி சோதனையை வழங்காது, எனவே AvailQo .ae பெயர்களைச் சரிபார்க்க முடியாது. அதிகாரப்பூர்வ aeDA Whois Check ஐப் பயன்படுத்துங்கள் — அது “Available” அல்லது “Not available” என்று பதிலளிக்கும்.',ae_name:'.ae — aeDA Whois Check',ae_d:'{name} க்கான அதிகாரப்பூர்வ .ae பதிவக சோதனை',u_sum:'கீழே உள்ள ஒவ்வொரு சுயவிவரத்தையும் தட்டுங்கள்: திறந்தால், @{handle} அங்கே எடுக்கப்பட்டது; “கிடைக்கவில்லை” என்றால், பெயர் பெரும்பாலும் இலவசம்.',a_sum:'“{name}” என்ற பெயரில் ஏற்கனவே உள்ள செயலிகளைக் கீழே உள்ள இரண்டு செயலி கடைகளிலும் தேடுங்கள் — இருந்தால் அங்கே தெரியும்.',bk_sum:'“{name}” என்ற தலைப்பில் ஏற்கனவே உள்ள நூல்களைக் கீழே உள்ள நூல் பட்டியல்களில் தேடுங்கள்.',bd_sum:'“{name}” என்ற பெயரில் ஏற்கனவே நிகழ்த்தும் கலைஞர்களைக் கீழே உள்ள இசை தளங்களில் தேடுங்கள்.',p_sum:'கீழே உள்ள ஒவ்வொரு தளத்தையும் தட்டுங்கள்: “{name}” டேக்குடன் சுயவிவரம் அல்லது வீரர் தெரிந்தால், அது பெரும்பாலும் எடுக்கப்பட்டது.'});
+Object.assign(I18N.ar,{grp_live:'تم التحقق مباشرة',grp_live_sub:'تحقق AvailQo من هذه العناصر الآن من مصادر رسمية — هذه نتائج حقيقية.',grp_self:'تحقق بنفسك',grp_self_sub:'لا تستطيع أي أداة التحقق من هذه العناصر تلقائيًا. اضغط كل رابط وانظر بنفسك — الرابط نفسه ليس نتيجة.',sum_next_biz:'الخطوات التالية: اضغط روابط التواصل الاجتماعي والشركات أدناه للتحقق بنفسك، ثم أجرِ بحث العلامات التجارية الرسمي في بلدك.',sum_tm_note:'تذكّر: النطاق المجاني ليس تصريحًا لعلامة تجارية — قد تمنع علامة تجارية مسجلة هذا الاسم رغم ذلك.',btn_check_on:'تحقق على {name}',btn_lookup_on:'ابحث على {name}',ae_h:'.ae — نطاق الإمارات',ae_sub:'لا يوفر سجل .ae ‏(aeDA، جزء من TDRA) فحصًا مباشرًا عامًا، لذا لا يستطيع AvailQo التحقق من أسماء .ae. استخدم فحص Whois الرسمي من aeDA — يجيب بـ«Available» أو «Not available».',ae_name:'.ae — فحص Whois من aeDA',ae_d:'الفحص الرسمي لسجل .ae عن {name}',u_sum:'اضغط كل ملف أدناه: إذا فُتح، فإن @{handle} محجوز هناك؛ وإذا ظهر «غير موجود»، فالاسم غالبًا متاح.',a_sum:'ابحث في متجري التطبيقات أدناه عن تطبيقات تستخدم «{name}» — إن وجدت ستظهر هناك.',bk_sum:'ابحث في فهارس الكتب أدناه عن كتب تحمل العنوان «{name}».',bd_sum:'ابحث في منصات الموسيقى أدناه عن فنانين يؤدون باسم «{name}».',p_sum:'اضغط كل منصة أدناه: إذا ظهر ملف أو لاعب بالوسم «{name}»، فهو غالبًا محجوز.'});
+Object.assign(I18N.es,{grp_live:'Comprobado en vivo',grp_live_sub:'AvailQo acaba de comprobar esto desde fuentes oficiales: son resultados reales.',grp_self:'Compruébalo tú mismo',grp_self_sub:'Ninguna herramienta puede verificar esto automáticamente. Toca cada enlace y míralo tú mismo: un enlace no es un resultado.',sum_next_biz:'Siguientes pasos: toca los enlaces de redes sociales y empresas de abajo para comprobarlos tú mismo, y luego haz la búsqueda oficial de marcas en tu país.',sum_tm_note:'Recuerda: un dominio libre NO es una autorización de marca — una marca registrada aún puede bloquear este nombre.',btn_check_on:'Comprobar en {name}',btn_lookup_on:'Buscar en {name}',ae_h:'.ae — el dominio de EAU',ae_sub:'El registro .ae (aeDA, parte de TDRA) no ofrece una comprobación pública en vivo, así que AvailQo no puede verificar nombres .ae. Usa el Whois Check oficial de aeDA: responde «Available» o «Not available».',ae_name:'.ae — Whois Check de aeDA',ae_d:'Comprobación oficial del registro .ae para {name}',u_sum:'Toca cada perfil de abajo: si se abre, @{handle} está ocupado allí; si dice «no encontrado», el nombre probablemente esté libre.',a_sum:'Busca en ambas tiendas de aplicaciones las apps que ya usan «{name}»: si existe alguna, aparecerá allí.',bk_sum:'Busca en los catálogos de libros de abajo los libros que ya llevan el título «{name}».',bd_sum:'Busca en las plataformas de música de abajo los artistas que ya actúan como «{name}».',p_sum:'Toca cada plataforma de abajo: si aparece un perfil o jugador con la etiqueta «{name}», probablemente esté ocupada.'});
+Object.assign(I18N.ur,{grp_live:'براہِ راست جانچا گیا',grp_live_sub:'AvailQo نے یہ ابھی سرکاری ذرائع سے جانچا ہے — یہ اصل نتائج ہیں۔',grp_self:'خود جانچیں',grp_self_sub:'کوئی ٹول ان کی خودکار تصدیق نہیں کر سکتا۔ ہر لنک پر ٹیپ کر کے خود دیکھیں — لنک بذاتِ خود نتیجہ نہیں ہے۔',sum_next_biz:'اگلے اقدامات: نیچے سوشل اور کمپنی لنکس پر ٹیپ کر کے خود جانچیں، پھر اپنے ملک کی سرکاری ٹریڈ مارک تلاش کریں۔',sum_tm_note:'یاد رکھیں: مفت ڈومین ٹریڈ مارک کی منظوری نہیں ہے — رجسٹرڈ ٹریڈ مارک پھر بھی اس نام کو روک سکتا ہے۔',btn_check_on:'{name} پر جانچیں',btn_lookup_on:'{name} پر دیکھیں',ae_h:'.ae — متحدہ عرب امارات کا ڈومین',ae_sub:'.ae رجسٹری (aeDA، TDRA کا حصہ) عوامی براہِ راست جانچ فراہم نہیں کرتی، اس لیے AvailQo .ae ناموں کی تصدیق نہیں کر سکتا۔ سرکاری aeDA Whois Check استعمال کریں — یہ “Available” یا “Not available” جواب دیتا ہے۔',ae_name:'.ae — aeDA Whois Check',ae_d:'{name} کے لیے سرکاری .ae رجسٹری جانچ',u_sum:'نیچے ہر پروفائل پر ٹیپ کریں: اگر کھل جائے تو وہاں @{handle} لیا جا چکا ہے؛ اگر «نہیں ملا» آئے تو نام غالباً مفت ہے۔',a_sum:'نیچے دونوں ایپ اسٹورز میں «{name}» نام کی موجودہ ایپس تلاش کریں — اگر کوئی ہوگی تو وہاں نظر آئے گی۔',bk_sum:'نیچے کتابی فہرستوں میں «{name}» عنوان کی موجودہ کتابیں تلاش کریں۔',bd_sum:'نیچے موسیقی پلیٹ فارمز پر «{name}» نام سے پرفارم کرنے والے فنکار تلاش کریں۔',p_sum:'نیچے ہر پلیٹ فارم پر ٹیپ کریں: اگر «{name}» ٹیگ والا پروفائل یا کھلاڑی نظر آئے تو وہ غالباً لیا جا چکا ہے۔'});
+
 /* ================= i18n engine ================= */
 let LANG='en';
 const RTL_LANGS=['ar','ur'];
@@ -353,8 +361,10 @@ async function shareSite(){
   else{try{await navigator.clipboard.writeText(data.url);toast(t('toast_copied'));}catch(e){toast(t('toast_copy_link')+data.url);}}
 }
 $('#shareBtn').addEventListener('click',shareSite);
-let deferredPrompt=null;
-window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;if(!sessionStorage.getItem('availqo-pwa-dismissed'))$('#pwaBar').classList.add('show');});
+let deferredPrompt=null,checkDone=false;
+function pwaDismissed(){try{return !!sessionStorage.getItem('availqo-pwa-dismissed');}catch(e){return false;}}
+function markCheckDone(){if(checkDone)return;checkDone=true;const ib=$('#installBtn');if(ib)ib.hidden=false;if(deferredPrompt&&!pwaDismissed())$('#pwaBar').classList.add('show');}
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;if(checkDone&&!pwaDismissed())$('#pwaBar').classList.add('show');});
 async function doInstall(){
   if(deferredPrompt){deferredPrompt.prompt();try{await deferredPrompt.userChoice;}catch(e){}deferredPrompt=null;$('#pwaBar').classList.remove('show');}
   else toast(t('install_help'));
@@ -373,23 +383,25 @@ function linkRow(name,desc,href,btn){
   return `<div class="row"><div class="what"><div class="nm">${esc(name)}</div><div class="ds">${esc(desc)}</div></div><a class="checklink" href="${href}" target="_blank" rel="noopener">${esc(btn||t('btn_check'))} ↗</a></div>`;
 }
 function honestBox(text){return `<div class="honest"><strong>${esc(t('honest_strong'))}</strong> ${esc(text)}</div>`;}
+function grpLive(){return `<div class="grp"><div class="gt"><span class="dot live"></span>${esc(t('grp_live'))}</div><p class="gs">${esc(t('grp_live_sub'))}</p></div>`;}
+function grpSelf(){return `<div class="grp"><div class="gt"><span class="dot self"></span>${esc(t('grp_self'))}</div><p class="gs">${esc(t('grp_self_sub'))}</p></div>`;}
 function shareCard(){
   return `<div class="sharecard"><h2>${esc(t('share_h'))}</h2><p>${esc(t('share_p'))}</p><button type="button" class="share-results-btn">${esc(t('share_btn'))}</button></div>`;
 }
 function bindShareCards(scope){scope.querySelectorAll('.share-results-btn').forEach(b=>b.addEventListener('click',shareSite));}
 const TM_OFFICES=[
-  ['tm_wipo','tm_wipo_d','https://branddb.wipo.int/'],
-  ['tm_us','tm_us_d','https://tmsearch.uspto.gov/'],
-  ['tm_eu','tm_eu_d','https://euipo.europa.eu/eSearch/'],
-  ['tm_uk','tm_uk_d','https://trademarks.ipo.gov.uk/ipo-tmcase'],
-  ['tm_in','tm_in_d','https://tmrsearch.ipindia.gov.in/tmrpublicsearch/'],
-  ['tm_ae','tm_ae_d','https://www.moet.gov.ae/en/w/trademark-inquiry'],
-  ['tm_ca','tm_ca_d','https://ised-isde.canada.ca/cipo/trademark-search/srch'],
-  ['tm_au','tm_au_d','https://search.ipaustralia.gov.au/trademarks/search/quick'],
-  ['tm_dir','tm_dir_d','https://www.wipo.int/members/en/']
+  ['tm_wipo','tm_wipo_d','https://branddb.wipo.int/','WIPO'],
+  ['tm_us','tm_us_d','https://tmsearch.uspto.gov/','USPTO'],
+  ['tm_eu','tm_eu_d','https://euipo.europa.eu/eSearch/','EUIPO'],
+  ['tm_uk','tm_uk_d','https://trademarks.ipo.gov.uk/ipo-tmcase','UK IPO'],
+  ['tm_in','tm_in_d','https://tmrsearch.ipindia.gov.in/tmrpublicsearch/','IP India'],
+  ['tm_ae','tm_ae_d','https://www.moet.gov.ae/en/w/trademark-inquiry','UAE MoET'],
+  ['tm_ca','tm_ca_d','https://ised-isde.canada.ca/cipo/trademark-search/srch','CIPO'],
+  ['tm_au','tm_au_d','https://search.ipaustralia.gov.au/trademarks/search/quick','IP Australia'],
+  ['tm_dir','tm_dir_d','https://www.wipo.int/members/en/','WIPO']
 ];
 function tmCard(){
-  return `<div class="rcard"><h2>${esc(t('tm_h'))}</h2><p class="rsub">${esc(t('tm_sub'))}</p>${TM_OFFICES.map(o=>linkRow(t(o[0]),t(o[1]),o[2],t('btn_search'))).join('')}</div>`;
+  return `<div class="rcard"><h2>${esc(t('tm_h'))}</h2><p class="rsub">${esc(t('tm_sub'))}</p>${TM_OFFICES.map(o=>linkRow(t(o[0]),t(o[1]),o[2],t('btn_check_on',{name:o[3]}))).join('')}</div>`;
 }
 
 /* ---------- Business / Brand: RDAP domain checks ---------- */
@@ -437,16 +449,19 @@ async function runBusiness(animate){
   const run=++bizRun;
   const box=$('#results-business');
   const btn=$('#btn-business');btn.disabled=true;btn.textContent=t('checking_btn');
-  box.innerHTML=`<div class="statusline" role="status">${esc(t('checking_name',{name:raw}))}</div>
-  <div class="rcard"><h2>${esc(t('sec_domains'))}</h2><p class="rsub">${esc(t('sec_domains_sub'))}</p><div id="domRows">${TLDS.map(x=>domainRow(label,x,'checking')).join('')}</div><div id="verdictSlot"></div></div>
+  box.innerHTML=`<div id="sumSlot"><div class="statusline" role="status">${esc(t('checking_name',{name:raw}))}</div></div>
+  ${grpLive()}
+  <div class="rcard"><h2>${esc(t('sec_domains'))}</h2><p class="rsub">${esc(t('sec_domains_sub'))}</p><div id="domRows">${TLDS.map(x=>domainRow(label,x,'checking')).join('')}</div><div id="varSlot"></div></div>
+  ${grpSelf()}
+  <div class="rcard"><h2>${esc(t('ae_h'))}</h2><p class="rsub">${esc(t('ae_sub'))}</p>${linkRow(t('ae_name'),t('ae_d',{name:label+'.ae'}),'https://whois.aeda.net.ae/',t('btn_check_on',{name:'aeDA'}))}</div>
   <div class="rcard"><h2>${esc(t('sec_social'))}</h2><p class="rsub">${esc(t('sec_social_sub',{handle:handleify(raw)}))}</p>${[
-    linkRow('Instagram','instagram.com/'+handleify(raw),'https://www.instagram.com/'+handleify(raw)+'/'),
-    linkRow('TikTok','tiktok.com/@'+handleify(raw),'https://www.tiktok.com/@'+handleify(raw)),
-    linkRow('YouTube','youtube.com/@'+handleify(raw),'https://www.youtube.com/@'+handleify(raw)),
-    linkRow('X','x.com/'+handleify(raw),'https://x.com/'+handleify(raw)),
-    linkRow('Facebook','facebook.com/'+handleify(raw),'https://www.facebook.com/'+handleify(raw))
+    linkRow('Instagram','instagram.com/'+handleify(raw),'https://www.instagram.com/'+handleify(raw)+'/',t('btn_check_on',{name:'Instagram'})),
+    linkRow('TikTok','tiktok.com/@'+handleify(raw),'https://www.tiktok.com/@'+handleify(raw),t('btn_check_on',{name:'TikTok'})),
+    linkRow('YouTube','youtube.com/@'+handleify(raw),'https://www.youtube.com/@'+handleify(raw),t('btn_check_on',{name:'YouTube'})),
+    linkRow('X','x.com/'+handleify(raw),'https://x.com/'+handleify(raw),t('btn_check_on',{name:'X'})),
+    linkRow('Facebook','facebook.com/'+handleify(raw),'https://www.facebook.com/'+handleify(raw),t('btn_check_on',{name:'Facebook'}))
   ].join('')}</div>
-  <div class="rcard"><h2>${esc(t('sec_company'))}</h2><p class="rsub">${esc(t('sec_company_sub'))}</p>${linkRow(t('co_google'),t('co_google',{name:raw}),'https://www.google.com/search?q='+enc('"'+raw+'"'))}${linkRow(t('co_mca'),t('co_mca'),'https://www.mca.gov.in/mcafoportal/checkCompanyName.do',t('btn_open'))}</div>
+  <div class="rcard"><h2>${esc(t('sec_company'))}</h2><p class="rsub">${esc(t('sec_company_sub'))}</p>${linkRow(t('co_google'),t('co_google_d',{name:raw}),'https://www.google.com/search?q='+enc('"'+raw+'"'),t('btn_check_on',{name:'Google'}))}${linkRow(t('co_mca'),t('co_mca_d'),'https://www.mca.gov.in/mcafoportal/checkCompanyName.do',t('btn_check_on',{name:'MCA'}))}</div>
   ${tmCard()}
   <div class="cta"><h2>${esc(t('cta_h'))}</h2><p>${esc(t('cta_p'))}</p><a href="https://webtechqo.com" target="_blank" rel="noopener">${esc(t('cta_btn'))}</a></div>
   ${shareCard()}
@@ -467,11 +482,10 @@ async function runBusiness(animate){
   const line=comSt==='available'?t('v_good',{dom:label+'.com',total:TLDS.length,free:freeCount})
     :comSt==='taken'?t('v_bad',{dom:label+'.com',free:freeCount})
     :t('v_meh',{dom:label+'.com',free:freeCount});
-  const slot=$('#verdictSlot');
+  const slot=$('#sumSlot');
   if(slot){
-    slot.innerHTML=`<div class="verdict ${comSt==='available'?'good':comSt==='taken'?'bad':'meh'}" role="status">${esc(line)}</div>`
-      +(TLDS.some(x=>results[x]==='unknown')?`<p class="rsub">${esc(t('unknown_note'))}</p>`:'')
-      +(comSt==='taken'?`<div id="varSlot"></div>`:'');
+    slot.innerHTML=`<div class="verdict ${comSt==='available'?'good':comSt==='taken'?'bad':'meh'}" role="status"><span>${esc(line)}</span><span class="nx">${esc(t('sum_next_biz'))}</span><span class="tmnote">${esc(t('sum_tm_note'))}</span></div>`
+      +(TLDS.some(x=>results[x]==='unknown')?`<p class="rsub">${esc(t('unknown_note'))}</p>`:'');
   }
   if(comSt==='taken'){
     const varSlot=$('#varSlot');
@@ -496,6 +510,7 @@ async function runBusiness(animate){
       }
     }
   }
+  markCheckDone();
   bindShareCards(box);
 }
 $('#form-business').addEventListener('submit',e=>{e.preventDefault();runBusiness(true);});
@@ -508,14 +523,16 @@ function runMovie(animate){
   hideErr('#err-movie');lastMovie={raw};
   const box=$('#results-movie');
   box.innerHTML=`<div class="statusline" role="status">${esc(t('m_verdict',{name:raw}))}</div>
+  ${grpSelf()}
   <div class="rcard"><h2>${esc(t('m_sec_h'))}</h2><p class="rsub">${esc(t('m_sec_sub'))}</p>${[
-    linkRow('IMDb',t('m_imdb_d'),'https://www.imdb.com/find/?q='+enc(raw)+'&s=tt'),
-    linkRow('Wikipedia',t('m_wiki_d'),'https://en.wikipedia.org/w/index.php?search='+enc(raw+' film')),
-    linkRow('YouTube',t('m_yt_d'),'https://www.youtube.com/results?search_query='+enc(raw+' film')),
-    linkRow('Google',t('m_google_d'),'https://www.google.com/search?q='+enc('"'+raw+'" film OR movie'))
+    linkRow('IMDb',t('m_imdb_d'),'https://www.imdb.com/find/?q='+enc(raw)+'&s=tt',t('btn_check_on',{name:'IMDb'})),
+    linkRow('Wikipedia',t('m_wiki_d'),'https://en.wikipedia.org/w/index.php?search='+enc(raw+' film'),t('btn_check_on',{name:'Wikipedia'})),
+    linkRow('YouTube',t('m_yt_d'),'https://www.youtube.com/results?search_query='+enc(raw+' film'),t('btn_check_on',{name:'YouTube'})),
+    linkRow('Google',t('m_google_d'),'https://www.google.com/search?q='+enc('"'+raw+'" film OR movie'),t('btn_check_on',{name:'Google'}))
   ].join('')}${honestBox(t('m_note'))}</div>
   ${tmCard()}
   ${shareCard()}`;
+  markCheckDone();
   bindShareCards(box);
   if(animate)box.scrollIntoView({behavior:'smooth',block:'start'});
 }
@@ -530,15 +547,17 @@ function runBaby(animate){
   hideErr('#err-baby');lastBaby={raw};
   const box=$('#results-baby');
   box.innerHTML=`<div class="statusline" role="status">${esc(t('b_verdict',{name:raw}))}</div>
+  ${grpSelf()}
   <div class="rcard"><h2>${esc(t('b_sec1_h'))}</h2><p class="rsub">${esc(t('b_sec1_sub'))}</p>${[
-    linkRow('BehindTheName','behindthename.com/name/'+raw.toLowerCase(),'https://www.behindthename.com/name/'+enc(raw.toLowerCase()),t('b_btn_lookup')),
-    linkRow('Google',t('b_google_d',{name:raw}),'https://www.google.com/search?q='+enc(raw+' name meaning origin'),t('b_btn_lookup'))
+    linkRow('BehindTheName','behindthename.com/name/'+raw.toLowerCase(),'https://www.behindthename.com/name/'+enc(raw.toLowerCase()),t('btn_lookup_on',{name:'BehindTheName'})),
+    linkRow('Google',t('b_google_d',{name:raw}),'https://www.google.com/search?q='+enc(raw+' name meaning origin'),t('btn_lookup_on',{name:'Google'}))
   ].join('')}</div>
   <div class="rcard"><h2>${esc(t('b_sec2_h'))}</h2><p class="rsub">${esc(t('b_sec2_sub'))}</p>${[
-    linkRow('BehindTheName',t('b_sec2_h'),'https://www.behindthename.com/name/'+enc(raw.toLowerCase())+'/rating',t('b_btn_charts')),
-    linkRow('Google',t('b_common_d',{name:raw}),'https://www.google.com/search?q='+enc('how common is the name '+raw))
+    linkRow('BehindTheName',t('b_sec2_h'),'https://www.behindthename.com/name/'+enc(raw.toLowerCase())+'/rating',t('btn_lookup_on',{name:'BehindTheName'})),
+    linkRow('Google',t('b_common_d',{name:raw}),'https://www.google.com/search?q='+enc('how common is the name '+raw),t('btn_lookup_on',{name:'Google'}))
   ].join('')}${honestBox(t('b_note'))}</div>
   ${shareCard()}`;
+  markCheckDone();
   bindShareCards(box);
   if(animate)box.scrollIntoView({behavior:'smooth',block:'start'});
 }
@@ -552,16 +571,19 @@ function runUsername(animate){
   hideErr('#err-username');lastUser={raw};
   const box=$('#results-username');
   const vars=[h+'hq',h+'official','the'+h,h+'.official','its'+h,h+'qo'];
-  box.innerHTML=`<div class="rcard"><h2>${esc(t('u_sec_h'))}</h2><p class="rsub">${esc(t('u_sec_sub',{handle:h}))}</p>${[
-    linkRow('Instagram','instagram.com/'+h,'https://www.instagram.com/'+h+'/'),
-    linkRow('TikTok','tiktok.com/@'+h,'https://www.tiktok.com/@'+h),
-    linkRow('YouTube','youtube.com/@'+h,'https://www.youtube.com/@'+h),
-    linkRow('X','x.com/'+h,'https://x.com/'+h),
-    linkRow('Twitch','twitch.tv/'+h,'https://www.twitch.tv/'+h),
-    linkRow('Reddit','reddit.com/user/'+h,'https://www.reddit.com/user/'+h)
+  box.innerHTML=`<div class="statusline" role="status">${esc(t('u_sum',{handle:h}))}</div>
+  ${grpSelf()}
+  <div class="rcard"><h2>${esc(t('u_sec_h'))}</h2><p class="rsub">${esc(t('u_sec_sub',{handle:h}))}</p>${[
+    linkRow('Instagram','instagram.com/'+h,'https://www.instagram.com/'+h+'/',t('btn_check_on',{name:'Instagram'})),
+    linkRow('TikTok','tiktok.com/@'+h,'https://www.tiktok.com/@'+h,t('btn_check_on',{name:'TikTok'})),
+    linkRow('YouTube','youtube.com/@'+h,'https://www.youtube.com/@'+h,t('btn_check_on',{name:'YouTube'})),
+    linkRow('X','x.com/'+h,'https://x.com/'+h,t('btn_check_on',{name:'X'})),
+    linkRow('Twitch','twitch.tv/'+h,'https://www.twitch.tv/'+h,t('btn_check_on',{name:'Twitch'})),
+    linkRow('Reddit','reddit.com/user/'+h,'https://www.reddit.com/user/'+h,t('btn_check_on',{name:'Reddit'}))
   ].join('')}${honestBox(t('u_note'))}</div>
   <div class="rcard"><h2>${esc(t('varu_h'))}</h2><p class="rsub">${esc(t('varu_sub'))}</p><div class="ideas">${vars.map(v=>`<button type="button" class="chipidea varuchip" data-v="${esc(v)}">@${esc(v)}</button>`).join('')}</div></div>
   ${shareCard()}`;
+  markCheckDone();
   bindShareCards(box);
   box.querySelectorAll('.varuchip').forEach(c=>c.addEventListener('click',()=>{input.value=c.dataset.v;runUsername(true);}));
   if(animate)box.scrollIntoView({behavior:'smooth',block:'start'});
@@ -574,13 +596,16 @@ function runApp(animate){
   if(raw.length<2){showErr('#err-app',t('err_short_app'));input.focus();return;}
   hideErr('#err-app');lastApp={raw};
   const box=$('#results-app');
-  box.innerHTML=`<div class="rcard"><h2>${esc(t('a_sec_h'))}</h2><p class="rsub">${esc(t('a_sec_sub'))}</p>${[
-    linkRow('Google Play',t('a_play_d'),'https://play.google.com/store/search?q='+enc(raw)+'&c=apps'),
-    linkRow('App Store',t('a_ios_d'),'https://apps.apple.com/us/search?term='+enc(raw)),
-    linkRow('Google',t('a_google_d',{name:raw}),'https://www.google.com/search?q='+enc('"'+raw+'" app'))
+  box.innerHTML=`<div class="statusline" role="status">${esc(t('a_sum',{name:raw}))}</div>
+  ${grpSelf()}
+  <div class="rcard"><h2>${esc(t('a_sec_h'))}</h2><p class="rsub">${esc(t('a_sec_sub'))}</p>${[
+    linkRow('Google Play',t('a_play_d'),'https://play.google.com/store/search?q='+enc(raw)+'&c=apps',t('btn_check_on',{name:'Google Play'})),
+    linkRow('App Store',t('a_ios_d'),'https://apps.apple.com/us/search?term='+enc(raw),t('btn_check_on',{name:'App Store'})),
+    linkRow('Google',t('a_google_d',{name:raw}),'https://www.google.com/search?q='+enc('"'+raw+'" app'),t('btn_check_on',{name:'Google'}))
   ].join('')}${honestBox(t('a_note'))}</div>
   ${tmCard()}
   ${shareCard()}`;
+  markCheckDone();
   bindShareCards(box);
   if(animate)box.scrollIntoView({behavior:'smooth',block:'start'});
 }
@@ -592,12 +617,15 @@ function runBook(animate){
   if(raw.length<2){showErr('#err-book',t('err_short_book'));input.focus();return;}
   hideErr('#err-book');lastBook={raw};
   const box=$('#results-book');
-  box.innerHTML=`<div class="rcard"><h2>${esc(t('bk_sec_h'))}</h2><p class="rsub">${esc(t('bk_sec_sub'))}</p>${[
-    linkRow('Amazon Books',t('bk_amazon_d'),'https://www.amazon.com/s?k='+enc(raw)+'&i=stripbooks'),
-    linkRow('Google Books',t('bk_gbooks_d'),'https://www.google.com/search?tbm=bks&q='+enc('intitle:"'+raw+'"')),
-    linkRow('ISBN Search',t('bk_isbn_d'),'https://isbnsearch.org/search?s='+enc(raw))
+  box.innerHTML=`<div class="statusline" role="status">${esc(t('bk_sum',{name:raw}))}</div>
+  ${grpSelf()}
+  <div class="rcard"><h2>${esc(t('bk_sec_h'))}</h2><p class="rsub">${esc(t('bk_sec_sub'))}</p>${[
+    linkRow('Amazon Books',t('bk_amazon_d'),'https://www.amazon.com/s?k='+enc(raw)+'&i=stripbooks',t('btn_check_on',{name:'Amazon Books'})),
+    linkRow('Google Books',t('bk_gbooks_d'),'https://www.google.com/search?tbm=bks&q='+enc('intitle:"'+raw+'"'),t('btn_check_on',{name:'Google Books'})),
+    linkRow('ISBN Search',t('bk_isbn_d'),'https://isbnsearch.org/search?s='+enc(raw),t('btn_check_on',{name:'ISBN Search'}))
   ].join('')}${honestBox(t('bk_note'))}</div>
   ${shareCard()}`;
+  markCheckDone();
   bindShareCards(box);
   if(animate)box.scrollIntoView({behavior:'smooth',block:'start'});
 }
@@ -609,13 +637,16 @@ function runBand(animate){
   if(raw.length<2){showErr('#err-band',t('err_short_band'));input.focus();return;}
   hideErr('#err-band');lastBand={raw};
   const box=$('#results-band');
-  box.innerHTML=`<div class="rcard"><h2>${esc(t('bd_sec_h'))}</h2><p class="rsub">${esc(t('bd_sec_sub'))}</p>${[
-    linkRow('Spotify',t('bd_spotify_d'),'https://open.spotify.com/search/'+enc(raw)),
-    linkRow('YouTube',t('bd_yt_d'),'https://www.youtube.com/results?search_query='+enc(raw)),
-    linkRow('Apple Music',t('bd_apple_d'),'https://music.apple.com/us/search?term='+enc(raw)),
-    linkRow('Google',t('bd_google_d',{name:raw}),'https://www.google.com/search?q='+enc('"'+raw+'" band OR artist OR music'))
+  box.innerHTML=`<div class="statusline" role="status">${esc(t('bd_sum',{name:raw}))}</div>
+  ${grpSelf()}
+  <div class="rcard"><h2>${esc(t('bd_sec_h'))}</h2><p class="rsub">${esc(t('bd_sec_sub'))}</p>${[
+    linkRow('Spotify',t('bd_spotify_d'),'https://open.spotify.com/search/'+enc(raw),t('btn_check_on',{name:'Spotify'})),
+    linkRow('YouTube',t('bd_yt_d'),'https://www.youtube.com/results?search_query='+enc(raw),t('btn_check_on',{name:'YouTube'})),
+    linkRow('Apple Music',t('bd_apple_d'),'https://music.apple.com/us/search?term='+enc(raw),t('btn_check_on',{name:'Apple Music'})),
+    linkRow('Google',t('bd_google_d',{name:raw}),'https://www.google.com/search?q='+enc('"'+raw+'" band OR artist OR music'),t('btn_check_on',{name:'Google'}))
   ].join('')}${honestBox(t('bd_note'))}</div>
   ${shareCard()}`;
+  markCheckDone();
   bindShareCards(box);
   if(animate)box.scrollIntoView({behavior:'smooth',block:'start'});
 }
@@ -630,13 +661,16 @@ function runPet(animate){
   if(h.length<2){showErr('#err-pet',t('err_short_pet'));input.focus();return;}
   hideErr('#err-pet');lastPet={raw};
   const box=$('#results-pet');
-  box.innerHTML=`<div class="rcard"><h2>${esc(t('p_sec_h'))}</h2><p class="rsub">${esc(t('p_sec_sub'))}</p>${[
-    linkRow('Steam',t('p_steam_d'),'https://steamcommunity.com/id/'+h),
-    linkRow('Steam',t('p_steamsearch_d'),'https://steamcommunity.com/search/users/#text='+enc(raw)),
-    linkRow('Xbox',t('p_xbox_d'),'https://www.xbox.com/en-US/search/results?keyword='+enc(raw)),
-    linkRow('PlayStation',t('p_ps_d'),'https://www.playstation.com/en-us/search/?q='+enc(raw))
+  box.innerHTML=`<div class="statusline" role="status">${esc(t('p_sum',{name:raw}))}</div>
+  ${grpSelf()}
+  <div class="rcard"><h2>${esc(t('p_sec_h'))}</h2><p class="rsub">${esc(t('p_sec_sub'))}</p>${[
+    linkRow('Steam',t('p_steam_d'),'https://steamcommunity.com/id/'+h,t('btn_check_on',{name:'Steam'})),
+    linkRow('Steam Search',t('p_steamsearch_d'),'https://steamcommunity.com/search/users/#text='+enc(raw),t('btn_check_on',{name:'Steam'})),
+    linkRow('Xbox',t('p_xbox_d'),'https://www.xbox.com/en-US/search/results?keyword='+enc(raw),t('btn_check_on',{name:'Xbox'})),
+    linkRow('PlayStation',t('p_ps_d'),'https://www.playstation.com/en-us/search/?q='+enc(raw),t('btn_check_on',{name:'PlayStation'}))
   ].join('')}</div>
   ${shareCard()}`;
+  markCheckDone();
   bindShareCards(box);
   if(animate)box.scrollIntoView({behavior:'smooth',block:'start'});
 }

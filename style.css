@@ -2,7 +2,7 @@
   --bg:#0b0f14; --bg2:#0d141d; --surface:#111a26; --surface2:#15202f;
   --border:#213144; --text:#e9f1f8; --muted:#94a7bb; --muted2:#6d8299;
   --green:#2fde6e; --green-dk:#0d3d20; --green-soft:rgba(47,222,110,.12);
-  --red:#f87171; --red-soft:rgba(248,113,113,.12);
+  --red:#f87171; --red-text:#f87171; --red-soft:rgba(248,113,113,.12);
   --amber:#fbbf24; --amber-soft:rgba(251,191,36,.12);
   --grey-soft:rgba(148,167,187,.14);
   --accent:#2fde6e; --btn-text:#04140a;
@@ -11,12 +11,12 @@
 }
 html[data-theme="light"]{
   --bg:#eef4f0; --bg2:#e4ede6; --surface:#ffffff; --surface2:#f3f8f4;
-  --border:#cfddd2; --text:#10231a; --muted:#4d6357; --muted2:#71857a;
+  --border:#cfddd2; --text:#10231a; --muted:#4d6357; --muted2:#5d7166;
   --green:#12a94b; --green-dk:#d9f7e4; --green-soft:rgba(18,169,75,.10);
-  --red:#d92d20; --red-soft:rgba(217,45,32,.08);
+  --red:#d92d20; --red-text:#b42318; --red-soft:rgba(217,45,32,.08);
   --amber:#b54708; --amber-soft:rgba(181,71,8,.10);
   --grey-soft:rgba(77,99,87,.12);
-  --accent:#12a94b; --btn-text:#ffffff;
+  --accent:#0a6b32; --btn-text:#04140a;
   --shadow:0 18px 44px rgba(16,35,26,.14);
   --header-bg:rgba(238,244,240,.9);
 }
@@ -51,7 +51,7 @@ html[dir="rtl"] .clockbox{text-align:left}
 .sharecard{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:18px;margin-bottom:16px;text-align:center}
 .sharecard h2{margin:0 0 4px;font-size:18px}
 .sharecard p{color:var(--muted);font-size:14px;margin:0 0 12px}
-.sharecard button{min-height:48px;padding:11px 24px;border-radius:12px;border:1px solid var(--green);background:var(--green-soft);color:var(--green);font-size:15.5px;font-weight:800}
+.sharecard button{min-height:48px;padding:11px 24px;border-radius:12px;border:1px solid var(--green);background:var(--green-soft);color:var(--accent);font-size:15.5px;font-weight:800}
 @media(max-width:640px){.hbar{flex-wrap:wrap;padding:8px 0}.clockbox{order:5;width:100%;text-align:right;padding-bottom:2px}html[dir="rtl"] .clockbox{text-align:left}}
 
 /* ---------- hero / checker ---------- */
@@ -91,18 +91,30 @@ html[dir="rtl"] .clockbox{text-align:left}
 .row .what .nm{font-weight:650;font-size:15.5px;word-break:break-all}
 .row .what .ds{color:var(--muted);font-size:12.5px}
 .chip{flex:0 0 auto;font-size:12.5px;font-weight:800;padding:6px 11px;border-radius:999px;letter-spacing:.2px}
-.chip.ok{background:var(--green-soft);color:var(--green);border:1px solid var(--green)}
-.chip.no{background:var(--red-soft);color:var(--red);border:1px solid var(--red)}
-.chip.mid{background:var(--amber-soft);color:var(--amber);border:1px solid var(--amber)}
-.chip.wait{background:var(--grey-soft);color:var(--muted);border:1px solid var(--border)}
-a.checklink{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;padding:8px 15px;border-radius:11px;border:1px solid var(--green);color:var(--green);text-decoration:none;font-weight:750;font-size:14px;background:var(--green-soft)}
+.chip.ok,.chip.free{background:var(--green-soft);color:var(--accent);border:1px solid var(--green)}
+.chip.no,.chip.taken{background:var(--red-soft);color:var(--red-text);border:1px solid var(--red)}
+.chip.mid,.chip.unknown{background:var(--amber-soft);color:var(--amber);border:1px solid var(--amber)}
+.chip.wait,.chip.checking{background:var(--grey-soft);color:var(--muted);border:1px solid var(--border)}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.statusline{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:12px 15px;font-size:14.5px;margin-bottom:16px}
+.grp{margin:22px 0 10px}
+.grp .gt{display:flex;align-items:center;gap:9px;font-size:17px;font-weight:850}
+.grp .dot{width:11px;height:11px;border-radius:50%;flex:0 0 11px}
+.grp .dot.live{background:var(--green)}
+.grp .dot.self{background:var(--amber)}
+.grp .gs{color:var(--muted);font-size:13px;margin:3px 0 0}
+.verdict .nx{display:block;margin-top:9px;font-size:14px;font-weight:550}
+.verdict .tmnote{display:block;margin-top:6px;font-size:13.5px;font-weight:750}
+.varrow{cursor:pointer}
+.varrow:hover{background:var(--surface2)}
+a.checklink{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;padding:8px 15px;border-radius:11px;border:1px solid var(--green);color:var(--accent);text-decoration:none;font-weight:750;font-size:14px;background:var(--green-soft)}
 a.checklink:hover{background:var(--green);color:var(--btn-text)}
 .vgrid{display:flex;flex-wrap:wrap;gap:9px;margin-top:6px}
 .vchip{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 13px;border-radius:12px;border:1px solid var(--green);background:var(--green-soft);color:var(--text);font-weight:700;font-size:15px;cursor:pointer}
-.vchip small{color:var(--green);font-weight:800}
+.vchip small{color:var(--accent);font-weight:800}
 .ideas{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:9px;margin-top:6px}
-.ideabtn{min-height:48px;border-radius:12px;border:1px solid var(--border);background:var(--surface2);color:var(--text);font-size:15px;font-weight:650;padding:10px}
-.ideabtn:hover{border-color:var(--green)}
+.ideabtn,.chipidea{min-height:48px;border-radius:12px;border:1px solid var(--border);background:var(--surface2);color:var(--text);font-size:15px;font-weight:650;padding:10px;cursor:pointer;font-family:inherit;text-align:center}
+.ideabtn:hover,.chipidea:hover{border-color:var(--green)}
 .ideabtn span{display:block;font-size:11.5px;color:var(--muted);font-weight:500}
 .cta{background:linear-gradient(120deg,var(--green-dk),var(--surface));border:1.5px solid var(--green);border-radius:18px;padding:20px;text-align:center;margin-bottom:16px}
 .cta h2{margin:0 0 6px;font-size:21px}
@@ -138,3 +150,15 @@ footer.site a{color:var(--muted)}
 .doc{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:22px;margin:26px 0}
 .doc h1{margin-top:0;font-size:26px}
 .doc p,.doc li{color:var(--muted);font-size:15.5px}
+
+/* ---------- v4 additions ---------- */
+a.checklink:focus-visible,.chipidea:focus-visible,.ideabtn:focus-visible,.varrow:focus-visible,summary:focus-visible,.mtm a:focus-visible,.bottombar button:focus-visible,#pwaBar button:focus-visible,.sharecard button:focus-visible,.cta a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#installBtn[hidden]{display:none!important}
+.mtm{border:1px solid var(--border);border-radius:16px;padding:16px 18px;background:var(--surface);margin:26px auto 0}
+.mtm h2{margin:0 0 3px;font-size:1rem;color:var(--text)}
+.mtm p{margin:0 0 11px;color:var(--muted);font-size:.85rem}
+.mtm .links{display:flex;flex-wrap:wrap;gap:8px}
+.mtm .links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid var(--border);border-radius:999px;color:var(--text);text-decoration:none;font-weight:700;font-size:.9rem;background:var(--surface2)}
+.mtm .links a:hover{border-color:var(--accent)}
+.mtm .links a span{color:var(--accent);font-weight:800;margin-left:7px}
+@media(max-width:640px){.hero{padding-top:20px}.hero p.sub{margin-bottom:12px}}
