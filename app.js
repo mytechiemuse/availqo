@@ -10,7 +10,7 @@ en:{
 menu_home:'Home',menu_how:'How the checks work',menu_faq:'FAQ',menu_privacy:'Privacy Policy',menu_techqo:'Create a website — Techqo',menu_more:'More free sites',
 hero_a:'Is your name',hero_b:'free?',hero_sub:'One check for a business name, a movie title or a baby name — domains, social handles, existing companies and official trademark searches.',
 tab_business:'Business / Brand',tab_movie:'Movie Title',tab_baby:'Baby Name',
-ph_business:'Type a brand or company name',btn_check_name:'Check name',hint_business:'Checks .com, .in, .co, .app and .store domains live, plus social handles, companies already using the name, and official trademark databases.',
+ph_business:'Type a brand or company name',btn_check_name:'Check name',hint_business:'Checks domains live across 15 extensions — .com, .net, .in, .co.in, .co, .app, .dev, .page, .store, .online, .site, .tech, .xyz, .biz and .blog — plus social handles, companies already using the name, and official trademark databases.',
 ph_movie:'Type a movie title',btn_check_title:'Check title',hint_movie:'Searches IMDb, Wikipedia, YouTube and Google to see whether a film with this — or a very similar — title already exists.',
 ph_baby:'Type a baby name',btn_check_baby:'Check name',hint_baby:"Look up the name's meaning and origin, and see whether it is rare or common — from established name sources, never invented.",
 ideas_h:'Need a fresh title?',ideas_sub:'Short, evocative title ideas — Tamil and English flavours. Tap any idea to check it.',
@@ -43,7 +43,7 @@ hi:{
 menu_home:'होम',menu_how:'जाँच कैसे काम करती है',menu_faq:'आम सवाल',menu_privacy:'गोपनीयता नीति',menu_techqo:'वेबसाइट बनाएँ — Techqo',menu_more:'और मुफ़्त साइटें',
 hero_a:'क्या आपका नाम',hero_b:'मुफ़्त है?',hero_sub:'व्यापार का नाम, फ़िल्म का शीर्षक या बच्चे का नाम — एक ही जाँच में डोमेन, सोशल हैंडल, मौजूदा कंपनियाँ और आधिकारिक ट्रेडमार्क खोज।',
 tab_business:'व्यापार / ब्रांड',tab_movie:'फ़िल्म शीर्षक',tab_baby:'बच्चे का नाम',
-ph_business:'ब्रांड या कंपनी का नाम लिखें',btn_check_name:'नाम जाँचें',hint_business:'.com, .in, .co, .app और .store डोमेन लाइव जाँचता है, साथ में सोशल हैंडल, नाम पहले से इस्तेमाल कर रही कंपनियाँ और आधिकारिक ट्रेडमार्क डेटाबेस।',
+ph_business:'ब्रांड या कंपनी का नाम लिखें',btn_check_name:'नाम जाँचें',hint_business:'15 एक्सटेंशन में डोमेन लाइव जाँचता है — .com, .net, .in, .co.in, .co, .app, .dev, .page, .store, .online, .site, .tech, .xyz, .biz और .blog — साथ में सोशल हैंडल, नाम पहले से इस्तेमाल कर रही कंपनियाँ और आधिकारिक ट्रेडमार्क डेटाबेस।',
 ph_movie:'फ़िल्म का शीर्षक लिखें',btn_check_title:'शीर्षक जाँचें',hint_movie:'IMDb, Wikipedia, YouTube और Google पर खोजता है कि इस — या इससे बहुत मिलते-जुलते — शीर्षक की फ़िल्म पहले से है या नहीं।',
 ph_baby:'बच्चे का नाम लिखें',btn_check_baby:'नाम जाँचें',hint_baby:'नाम का अर्थ और मूल देखें, और जानें कि यह दुर्लभ है या आम — स्थापित नाम स्रोतों से, कभी मनगढ़ंत नहीं।',
 ideas_h:'नया शीर्षक चाहिए?',ideas_sub:'छोटे, भावपूर्ण शीर्षक विचार — तमिल और अंग्रेज़ी अंदाज़। जाँचने के लिए किसी पर भी टैप करें।',
@@ -77,7 +77,7 @@ I18N.ta={
 menu_home:'முகப்பு',menu_how:'சோதனைகள் எப்படி வேலை செய்கின்றன',menu_faq:'கேள்விகள்',menu_privacy:'தனியுரிமைக் கொள்கை',menu_techqo:'இணையதளம் உருவாக்கு — Techqo',menu_more:'மேலும் இலவச தளங்கள்',
 hero_a:'உங்கள் பெயர்',hero_b:'காலியாக உள்ளதா?',hero_sub:'வணிகப் பெயர், திரைப்படத் தலைப்பு அல்லது குழந்தைப் பெயர் — டொமைன்கள், சமூகக் கைப்பிடிகள், ஏற்கனவே உள்ள நிறுவனங்கள் மற்றும் அதிகாரப்பூர்வ வர்த்தக முத்திரை தேடல்கள், ஒரே சோதனையில்.',
 tab_business:'வணிகம் / பிராண்ட்',tab_movie:'திரைப்படத் தலைப்பு',tab_baby:'குழந்தைப் பெயர்',tab_username:'பயனர் பெயர்',tab_app:'செயலி பெயர்',tab_book:'நூல் தலைப்பு',tab_band:'இசைக்குழு / கலைஞர்',tab_pet:'செல்லப்பிராணி & கேமிங்',
-ph_business:'பிராண்ட் அல்லது நிறுவனப் பெயரை எழுதுங்கள்',btn_check_name:'பெயரைச் சரிபார்',hint_business:'.com, .in, .co, .app மற்றும் .store டொமைன்களை நேரடியாகச் சரிபார்க்கிறது; மேலும் சமூகக் கைப்பிடிகள், பெயரை ஏற்கனவே பயன்படுத்தும் நிறுவனங்கள், அதிகாரப்பூர்வ வர்த்தக முத்திரை தரவுத்தளங்கள்.',
+ph_business:'பிராண்ட் அல்லது நிறுவனப் பெயரை எழுதுங்கள்',btn_check_name:'பெயரைச் சரிபார்',hint_business:'15 நீட்டிப்புகளில் டொமைன்களை நேரடியாகச் சரிபார்க்கிறது — .com, .net, .in, .co.in, .co, .app, .dev, .page, .store, .online, .site, .tech, .xyz, .biz மற்றும் .blog; மேலும் சமூகக் கைப்பிடிகள், பெயரை ஏற்கனவே பயன்படுத்தும் நிறுவனங்கள், அதிகாரப்பூர்வ வர்த்தக முத்திரை தரவுத்தளங்கள்.',
 ph_movie:'திரைப்படத் தலைப்பை எழுதுங்கள்',btn_check_title:'தலைப்பைச் சரிபார்',hint_movie:'இந்த — அல்லது மிகவும் ஒத்த — தலைப்பில் ஏற்கனவே ஒரு திரைப்படம் உள்ளதா என IMDb, Wikipedia, YouTube மற்றும் Google இல் தேடுகிறது.',
 ph_baby:'குழந்தைப் பெயரை எழுதுங்கள்',btn_check_baby:'பெயரைச் சரிபார்',hint_baby:'பெயரின் பொருளையும் தோற்றத்தையும் பாருங்கள், அது அரிதானதா பொதுவானதா என்றும் தெரிந்து கொள்ளுங்கள் — நம்பகமான பெயர் ஆதாரங்களிலிருந்து, ஒருபோதும் கற்பனையாக அல்ல.',
 ph_username:'பயனர் பெயரை எழுதுங்கள்',btn_check_user:'பயனர் பெயரைச் சரிபார்',hint_username:'ஒரே பயனர் பெயர் — Instagram, TikTok, YouTube, X, Twitch மற்றும் Reddit இல் சரிபார்க்கலாம்; உறுதிப்படுத்த ஒவ்வொரு சுயவிவரத்தையும் தட்டுங்கள்.',
@@ -121,7 +121,7 @@ I18N.ar={
 menu_home:'الرئيسية',menu_how:'كيف تعمل الفحوصات',menu_faq:'الأسئلة الشائعة',menu_privacy:'سياسة الخصوصية',menu_techqo:'أنشئ موقعًا — Techqo',menu_more:'مواقع مجانية أخرى',
 hero_a:'هل اسمك',hero_b:'متاح؟',hero_sub:'فحص واحد لاسم تجاري أو عنوان فيلم أو اسم طفل — النطاقات وأسماء التواصل الاجتماعي والشركات الموجودة وعمليات البحث الرسمية في العلامات التجارية.',
 tab_business:'تجارة / علامة',tab_movie:'عنوان فيلم',tab_baby:'اسم طفل',tab_username:'اسم مستخدم',tab_app:'اسم تطبيق',tab_book:'عنوان كتاب',tab_band:'فرقة / فنان',tab_pet:'حيوانات وألعاب',
-ph_business:'اكتب اسم علامة أو شركة',btn_check_name:'افحص الاسم',hint_business:'يفحص نطاقات .com و.in و.co و.app و.store مباشرة، إضافة إلى أسماء التواصل الاجتماعي والشركات التي تستخدم الاسم وقواعد بيانات العلامات التجارية الرسمية.',
+ph_business:'اكتب اسم علامة أو شركة',btn_check_name:'افحص الاسم',hint_business:'يفحص النطاقات مباشرة عبر 15 امتدادًا — .com و.net و.in و.co.in و.co و.app و.dev و.page و.store و.online و.site و.tech و.xyz و.biz و.blog — إضافة إلى أسماء التواصل الاجتماعي والشركات التي تستخدم الاسم وقواعد بيانات العلامات التجارية الرسمية.',
 ph_movie:'اكتب عنوان فيلم',btn_check_title:'افحص العنوان',hint_movie:'يبحث في IMDb وWikipedia وYouTube وGoogle ليرى إن كان فيلم بهذا العنوان — أو عنوان مشابه جدًا — موجودًا بالفعل.',
 ph_baby:'اكتب اسم طفل',btn_check_baby:'افحص الاسم',hint_baby:'ابحث عن معنى الاسم وأصله، واعرف إن كان نادرًا أم شائعًا — من مصادر أسماء موثوقة، وليس مخترعًا أبدًا.',
 ph_username:'اكتب اسم مستخدم',btn_check_user:'افحص اسم المستخدم',hint_username:'اسم مستخدم واحد عبر Instagram وTikTok وYouTube وX وTwitch وReddit — اضغط كل ملف للتحقق.',
@@ -165,7 +165,7 @@ I18N.es={
 menu_home:'Inicio',menu_how:'Cómo funcionan las comprobaciones',menu_faq:'Preguntas frecuentes',menu_privacy:'Política de privacidad',menu_techqo:'Crea un sitio web — Techqo',menu_more:'Más sitios gratuitos',
 hero_a:'¿Tu nombre está',hero_b:'libre?',hero_sub:'Una sola comprobación para un nombre comercial, un título de película o un nombre de bebé: dominios, usuarios en redes sociales, empresas existentes y búsquedas oficiales de marcas.',
 tab_business:'Negocio / Marca',tab_movie:'Título de película',tab_baby:'Nombre de bebé',tab_username:'Usuario',tab_app:'Nombre de app',tab_book:'Título de libro',tab_band:'Banda / Artista',tab_pet:'Mascotas y Gaming',
-ph_business:'Escribe un nombre de marca o empresa',btn_check_name:'Comprobar nombre',hint_business:'Comprueba en vivo los dominios .com, .in, .co, .app y .store, además de usuarios en redes sociales, empresas que ya usan el nombre y bases de datos oficiales de marcas.',
+ph_business:'Escribe un nombre de marca o empresa',btn_check_name:'Comprobar nombre',hint_business:'Comprueba dominios en vivo en 15 extensiones — .com, .net, .in, .co.in, .co, .app, .dev, .page, .store, .online, .site, .tech, .xyz, .biz y .blog — además de usuarios en redes sociales, empresas que ya usan el nombre y bases de datos oficiales de marcas.',
 ph_movie:'Escribe un título de película',btn_check_title:'Comprobar título',hint_movie:'Busca en IMDb, Wikipedia, YouTube y Google si ya existe una película con este título, o uno muy parecido.',
 ph_baby:'Escribe un nombre de bebé',btn_check_baby:'Comprobar nombre',hint_baby:'Consulta el significado y el origen del nombre, y si es raro o común, desde fuentes de nombres establecidas, nunca inventado.',
 ph_username:'Escribe un nombre de usuario',btn_check_user:'Comprobar usuario',hint_username:'Un mismo usuario en Instagram, TikTok, YouTube, X, Twitch y Reddit: toca cada perfil para confirmarlo.',
@@ -209,7 +209,7 @@ I18N.ur={
 menu_home:'ہوم',menu_how:'چیک کیسے کام کرتے ہیں',menu_faq:'عام سوالات',menu_privacy:'رازداری کی پالیسی',menu_techqo:'ویب سائٹ بنائیں — Techqo',menu_more:'مزید مفت سائٹس',
 hero_a:'کیا آپ کا نام',hero_b:'خالی ہے؟',hero_sub:'کاروباری نام، فلم کے عنوان یا بچے کے نام کے لیے ایک ہی چیک — ڈومینز، سوشل ہینڈلز، موجودہ کمپنیاں اور سرکاری ٹریڈ مارک تلاش۔',
 tab_business:'کاروبار / برانڈ',tab_movie:'فلم کا عنوان',tab_baby:'بچے کا نام',tab_username:'صارف نام',tab_app:'ایپ کا نام',tab_book:'کتاب کا عنوان',tab_band:'بینڈ / فنکار',tab_pet:'پالتو اور گیمنگ',
-ph_business:'برانڈ یا کمپنی کا نام لکھیں',btn_check_name:'نام چیک کریں',hint_business:'.com، .in، .co، .app اور .store ڈومینز لائیو چیک کرتا ہے، ساتھ سوشل ہینڈلز، نام پہلے سے استعمال کرنے والی کمپنیاں اور سرکاری ٹریڈ مارک ڈیٹا بیس۔',
+ph_business:'برانڈ یا کمپنی کا نام لکھیں',btn_check_name:'نام چیک کریں',hint_business:'15 ایکسٹینشنز میں ڈومینز لائیو چیک کرتا ہے — .com، .net، .in، .co.in، .co، .app، .dev، .page، .store، .online، .site، .tech، .xyz، .biz اور .blog — ساتھ سوشل ہینڈلز، نام پہلے سے استعمال کرنے والی کمپنیاں اور سرکاری ٹریڈ مارک ڈیٹا بیس۔',
 ph_movie:'فلم کا عنوان لکھیں',btn_check_title:'عنوان چیک کریں',hint_movie:'IMDb، Wikipedia، YouTube اور Google پر تلاش کرتا ہے کہ اس — یا اس سے بہت ملتے جلتے — عنوان کی فلم پہلے سے موجود ہے یا نہیں۔',
 ph_baby:'بچے کا نام لکھیں',btn_check_baby:'نام چیک کریں',hint_baby:'نام کے معنی اور اصل دیکھیں، اور جانیں کہ یہ نایاب ہے یا عام — مستند نام ذرائع سے، کبھی من گھڑت نہیں۔',
 ph_username:'صارف نام لکھیں',btn_check_user:'صارف نام چیک کریں',hint_username:'ایک ہی صارف نام Instagram، TikTok، YouTube، X، Twitch اور Reddit پر — تصدیق کے لیے ہر پروفائل پر ٹیپ کریں۔',
@@ -289,6 +289,12 @@ Object.assign(I18N.ta,{sum_h_avail:'{dom} கிடைக்கிறது',sum
 Object.assign(I18N.ar,{sum_h_avail:'{dom} متاح',sum_h_taken:'{dom} محجوز',sum_h_unknown:'تعذّر التحقق من {dom}',sum_checking_more:'جارٍ التحقق من الامتدادات الأخرى…',sum_try_var:'جرّب اسمًا بديلًا ↓'});
 Object.assign(I18N.es,{sum_h_avail:'{dom} está DISPONIBLE',sum_h_taken:'{dom} está OCUPADO',sum_h_unknown:'{dom} no pudo verificarse',sum_checking_more:'Comprobando las demás extensiones…',sum_try_var:'Prueba una variación ↓'});
 Object.assign(I18N.ur,{sum_h_avail:'{dom} دستیاب ہے',sum_h_taken:'{dom} لیا جا چکا ہے',sum_h_unknown:'{dom} کی تصدیق نہیں ہو سکی',sum_checking_more:'دیگر ایکسٹینشنز جانچی جا رہی ہیں…',sum_try_var:'کوئی متبادل نام آزمائیں ↓'});
+Object.assign(I18N.en,{grp_extra:'Extra official checks',grp_extra_sub:'Optional, deeper checks on official websites. AvailQo cannot verify these automatically — tap and look for yourself. A link is not a result.',sum_checked_live:'Checked live: {n} extensions',sum_checked_for:'Checked for: {industry}',sum_tm_class:'Trademark Class {classes}',ind_label:'Your industry — for the trademark check',ind_any:'Any industry / not sure',ind_clothing:'Clothing & Fashion',ind_food:'Food & Spices',ind_cosmetics:'Cosmetics & Beauty',ind_software:'Software & Apps',ind_restaurant:'Restaurants & Cafés',ind_jewellery:'Jewellery',ind_electronics:'Electronics',ind_furniture:'Furniture & Home',ind_education:'Education & Training',ind_medical:'Medical & Pharma',ind_other:'Other',tm_similar:'Important: trademark examiners can refuse a name if a similar-sounding name is already registered in the same class. Check similar names too — not only the exact name.',tm_yourclass:'Your industry: {industry} — Trademark Class {classes}. Search this class in the official offices below.',var_h:'Similar names you could use',var_sub_a:'Domain status checked live by AvailQo. A free domain is not a trademark clearance —',var_sub_link:'run the trademark check',var_sub_b:'before you commit to a name. Tap a name to check it fully.',baby_browse_h:'Browse baby names by letter',baby_browse_sub:'Tap a letter, then tap any name to look it up above. Meanings are the commonly listed ones for each name.',baby_growing:'Our name collection is still growing — more names are added over time.'});
+Object.assign(I18N.hi,{grp_extra:'अतिरिक्त आधिकारिक जाँचें',grp_extra_sub:'वैकल्पिक, गहरी जाँचें आधिकारिक वेबसाइटों पर। AvailQo इन्हें अपने आप सत्यापित नहीं कर सकता — टैप करके खुद देखें। लिंक अपने आप में परिणाम नहीं है।',sum_checked_live:'लाइव जाँचा गया: {n} एक्सटेंशन',sum_checked_for:'इसके लिए जाँचा गया: {industry}',sum_tm_class:'ट्रेडमार्क वर्ग {classes}',ind_label:'आपका उद्योग — ट्रेडमार्क जाँच के लिए',ind_any:'कोई भी उद्योग / निश्चित नहीं',ind_clothing:'कपड़े और फ़ैशन',ind_food:'खाना और मसाले',ind_cosmetics:'कॉस्मेटिक्स और सौंदर्य',ind_software:'सॉफ़्टवेयर और ऐप्स',ind_restaurant:'रेस्तरां और कैफ़े',ind_jewellery:'आभूषण',ind_electronics:'इलेक्ट्रॉनिक्स',ind_furniture:'फ़र्नीचर और घर',ind_education:'शिक्षा और प्रशिक्षण',ind_medical:'चिकित्सा और फ़ार्मा',ind_other:'अन्य',tm_similar:'महत्वपूर्ण: अगर उसी वर्ग में मिलता-जुलता नाम पहले से पंजीकृत है, तो ट्रेडमार्क परीक्षक नाम अस्वीकार कर सकते हैं। सिर्फ़ सटीक नाम नहीं — मिलते-जुलते नाम भी जाँचें।',tm_yourclass:'आपका उद्योग: {industry} — ट्रेडमार्क वर्ग {classes}। नीचे दिए आधिकारिक कार्यालयों में यही वर्ग खोजें।',var_h:'मिलते-जुलते नाम जो आप उपयोग कर सकते हैं',var_sub_a:'डोमेन स्थिति AvailQo ने लाइव जाँची है। मुफ़्त डोमेन ट्रेडमार्क मंज़ूरी नहीं है —',var_sub_link:'ट्रेडमार्क जाँच करें',var_sub_b:'किसी नाम पर प्रतिबद्ध होने से पहले। नाम को पूरी तरह जाँचने के लिए उस पर टैप करें।',baby_browse_h:'अक्षर के अनुसार बच्चे के नाम देखें',baby_browse_sub:'एक अक्षर चुनें, फिर किसी नाम पर टैप करके उसे ऊपर देखें। अर्थ हर नाम के सामान्यतः बताए जाने वाले अर्थ हैं।',baby_growing:'हमारा नाम संग्रह अभी बढ़ रहा है — समय के साथ और नाम जोड़े जाएँगे।'});
+Object.assign(I18N.ta,{grp_extra:'கூடுதல் அதிகாரப்பூர்வ சோதனைகள்',grp_extra_sub:'விருப்பமான, ஆழமான சோதனைகள் அதிகாரப்பூர்வ இணையதளங்களில். AvailQo இவற்றைத் தானாகச் சரிபார்க்க முடியாது — தட்டி நீங்களே பாருங்கள். இணைப்பு என்பது முடிவு அல்ல.',sum_checked_live:'நேரடியாகச் சரிபார்க்கப்பட்டது: {n} நீட்டிப்புகள்',sum_checked_for:'சரிபார்க்கப்பட்டது: {industry}',sum_tm_class:'வர்த்தக முத்திரை வகுப்பு {classes}',ind_label:'உங்கள் துறை — வர்த்தக முத்திரை சோதனைக்காக',ind_any:'எந்தத் துறையும் / உறுதியாகத் தெரியவில்லை',ind_clothing:'ஆடை & ஃபேஷன்',ind_food:'உணவு & மசாலாக்கள்',ind_cosmetics:'அழகுசாதனங்கள் & அழகு',ind_software:'மென்பொருள் & செயலிகள்',ind_restaurant:'உணவகங்கள் & கஃபேக்கள்',ind_jewellery:'நகைகள்',ind_electronics:'மின்னணுவியல்',ind_furniture:'மரச்சாமான்கள் & வீடு',ind_education:'கல்வி & பயிற்சி',ind_medical:'மருத்துவம் & மருந்துகள்',ind_other:'மற்றவை',tm_similar:'முக்கியம்: அதே வகுப்பில் ஒத்த ஒலிக்கும் பெயர் ஏற்கனவே பதிவு செய்யப்பட்டிருந்தால், வர்த்தக முத்திரை பரிசோதகர்கள் ஒரு பெயரை நிராகரிக்கலாம். சரியான பெயரை மட்டுமல்ல — ஒத்த பெயர்களையும் சரிபாருங்கள்.',tm_yourclass:'உங்கள் துறை: {industry} — வர்த்தக முத்திரை வகுப்பு {classes}. கீழே உள்ள அதிகாரப்பூர்வ அலுவலகங்களில் இந்த வகுப்பைத் தேடுங்கள்.',var_h:'நீங்கள் பயன்படுத்தக்கூடிய ஒத்த பெயர்கள்',var_sub_a:'டொமைன் நிலையை AvailQo நேரடியாகச் சரிபார்த்தது. இலவச டொமைன் என்பது வர்த்தக முத்திரை அனுமதி அல்ல —',var_sub_link:'வர்த்தக முத்திரை சோதனையைச் செய்யுங்கள்',var_sub_b:'ஒரு பெயரை உறுதி செய்வதற்கு முன். முழுமையாகச் சரிபார்க்க பெயரைத் தட்டுங்கள்.',baby_browse_h:'எழுத்து வாரியாக குழந்தைப் பெயர்களைப் பாருங்கள்',baby_browse_sub:'ஒரு எழுத்தைத் தட்டி, பின் எந்தப் பெயரையும் தட்டி மேலே பாருங்கள். அர்த்தங்கள் ஒவ்வொரு பெயருக்கும் பொதுவாகக் குறிப்பிடப்படும் அர்த்தங்கள்.',baby_growing:'எங்கள் பெயர்த் தொகுப்பு இன்னும் வளர்ந்து வருகிறது — காலப்போக்கில் மேலும் பெயர்கள் சேர்க்கப்படும்.'});
+Object.assign(I18N.ar,{grp_extra:'فحوص رسمية إضافية',grp_extra_sub:'فحوص اختيارية أعمق على المواقع الرسمية. لا يستطيع AvailQo التحقق منها تلقائيًا — اضغط وانظر بنفسك. الرابط نفسه ليس نتيجة.',sum_checked_live:'تم التحقق مباشرة: {n} امتدادًا',sum_checked_for:'تم الفحص لـ: {industry}',sum_tm_class:'فئة العلامة التجارية {classes}',ind_label:'مجال عملك — لفحص العلامة التجارية',ind_any:'أي مجال / لست متأكدًا',ind_clothing:'الملابس والموضة',ind_food:'الأغذية والتوابل',ind_cosmetics:'مستحضرات التجميل والجمال',ind_software:'البرمجيات والتطبيقات',ind_restaurant:'المطاعم والمقاهي',ind_jewellery:'المجوهرات',ind_electronics:'الإلكترونيات',ind_furniture:'الأثاث والمنزل',ind_education:'التعليم والتدريب',ind_medical:'الطب والأدوية',ind_other:'أخرى',tm_similar:'مهم: قد يرفض فاحصو العلامات التجارية اسمًا إذا كان اسم مشابه في الصوت مسجلًا بالفعل في الفئة نفسها. تحقق من الأسماء المشابهة أيضًا — وليس الاسم المطابق فقط.',tm_yourclass:'مجال عملك: {industry} — فئة العلامة التجارية {classes}. ابحث في هذه الفئة في المكاتب الرسمية أدناه.',var_h:'أسماء مشابهة يمكنك استخدامها',var_sub_a:'حالة النطاق تحقق منها AvailQo مباشرة. النطاق المجاني ليس تصريحًا لعلامة تجارية —',var_sub_link:'أجرِ فحص العلامة التجارية',var_sub_b:'قبل أن تلتزم باسم. اضغط على اسم لفحصه بالكامل.',baby_browse_h:'تصفح أسماء الأطفال حسب الحرف',baby_browse_sub:'اضغط حرفًا، ثم اضغط أي اسم للبحث عنه أعلاه. المعاني هي الشائعة لكل اسم.',baby_growing:'مجموعة الأسماء لدينا ما زالت تنمو — ستُضاف أسماء أكثر مع الوقت.'});
+Object.assign(I18N.es,{grp_extra:'Comprobaciones oficiales extra',grp_extra_sub:'Comprobaciones opcionales y más profundas en sitios web oficiales. AvailQo no puede verificarlas automáticamente: toca y míralo tú mismo. Un enlace no es un resultado.',sum_checked_live:'Comprobado en vivo: {n} extensiones',sum_checked_for:'Comprobado para: {industry}',sum_tm_class:'Clase de marca {classes}',ind_label:'Tu sector — para la comprobación de marca',ind_any:'Cualquier sector / no estoy seguro',ind_clothing:'Ropa y moda',ind_food:'Alimentación y especias',ind_cosmetics:'Cosmética y belleza',ind_software:'Software y aplicaciones',ind_restaurant:'Restaurantes y cafeterías',ind_jewellery:'Joyería',ind_electronics:'Electrónica',ind_furniture:'Muebles y hogar',ind_education:'Educación y formación',ind_medical:'Medicina y farmacia',ind_other:'Otro',tm_similar:'Importante: los examinadores de marcas pueden rechazar un nombre si ya existe un nombre de sonido similar registrado en la misma clase. Comprueba también los nombres similares, no solo el nombre exacto.',tm_yourclass:'Tu sector: {industry} — Clase de marca {classes}. Busca esta clase en las oficinas oficiales de abajo.',var_h:'Nombres similares que podrías usar',var_sub_a:'AvailQo comprobó el estado del dominio en vivo. Un dominio libre no es una autorización de marca:',var_sub_link:'haz la comprobación de marca',var_sub_b:'antes de comprometerte con un nombre. Toca un nombre para comprobarlo por completo.',baby_browse_h:'Nombres de bebé por letra',baby_browse_sub:'Toca una letra y luego un nombre para buscarlo arriba. Los significados son los habituales de cada nombre.',baby_growing:'Nuestra colección de nombres sigue creciendo: con el tiempo se añadirán más nombres.'});
+Object.assign(I18N.ur,{grp_extra:'اضافی سرکاری جانچیں',grp_extra_sub:'اختیاری، گہری جانچیں سرکاری ویب سائٹس پر۔ AvailQo ان کی خودکار تصدیق نہیں کر سکتا — ٹیپ کر کے خود دیکھیں۔ لنک بذاتِ خود نتیجہ نہیں ہے۔',sum_checked_live:'براہِ راست جانچا گیا: {n} ایکسٹینشنز',sum_checked_for:'اس کے لیے جانچا گیا: {industry}',sum_tm_class:'ٹریڈ مارک کلاس {classes}',ind_label:'آپ کی صنعت — ٹریڈ مارک جانچ کے لیے',ind_any:'کوئی بھی صنعت / یقین نہیں',ind_clothing:'کپڑے اور فیشن',ind_food:'کھانا اور مصالحے',ind_cosmetics:'کاسمیٹکس اور خوبصورتی',ind_software:'سافٹ ویئر اور ایپس',ind_restaurant:'ریستوراں اور کیفے',ind_jewellery:'زیورات',ind_electronics:'الیکٹرانکس',ind_furniture:'فرنیچر اور گھر',ind_education:'تعلیم اور تربیت',ind_medical:'طبی اور دوا سازی',ind_other:'دیگر',tm_similar:'اہم: اگر اسی کلاس میں ملتی جلتی آواز والا نام پہلے سے رجسٹرڈ ہو تو ٹریڈ مارک جانچنے والے نام مسترد کر سکتے ہیں۔ صرف اصل نام نہیں — ملتے جلتے نام بھی جانچیں۔',tm_yourclass:'آپ کی صنعت: {industry} — ٹریڈ مارک کلاس {classes}۔ نیچے دیے گئے سرکاری دفاتر میں یہی کلاس تلاش کریں۔',var_h:'ملتے جلتے نام جو آپ استعمال کر سکتے ہیں',var_sub_a:'ڈومین کی حالت AvailQo نے براہِ راست جانچی ہے۔ مفت ڈومین ٹریڈ مارک کی منظوری نہیں ہے —',var_sub_link:'ٹریڈ مارک جانچ کریں',var_sub_b:'کسی نام پر پابند ہونے سے پہلے۔ مکمل جانچ کے لیے نام پر ٹیپ کریں۔',baby_browse_h:'حرف کے مطابق بچوں کے نام دیکھیں',baby_browse_sub:'ایک حرف پر ٹیپ کریں، پھر کسی نام پر ٹیپ کر کے اسے اوپر دیکھیں۔ معانی ہر نام کے عام طور پر بیان کیے جانے والے ہیں۔',baby_growing:'ہمارا ناموں کا مجموعہ ابھی بڑھ رہا ہے — وقت کے ساتھ مزید نام شامل ہوں گے۔'});
 
 /* ================= i18n engine ================= */
 let LANG='en';
@@ -306,6 +312,7 @@ try{const savedLang=localStorage.getItem('availqo-lang'); if(savedLang&&I18N[sav
 langSel.addEventListener('change',()=>{
   LANG=langSel.value; try{localStorage.setItem('availqo-lang',LANG);}catch(e){}
   applyI18n();
+  renderBabyLetter(babyLetter);
   if(lastBiz)runBusiness(false);
   if(lastMovie)runMovie(false);
   if(lastBaby)runBaby(false);
@@ -385,14 +392,43 @@ if('serviceWorker' in navigator){window.addEventListener('load',()=>{navigator.s
 /* ---------- shared helpers ---------- */
 function showErr(id,msg){const e=$(id);e.textContent=msg;e.classList.add('show');}
 function hideErr(id){$(id).classList.remove('show');}
-function slugify(raw){return raw.toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,'');}
-function handleify(raw){return raw.toLowerCase().replace(/\s+/g,'').replace(/[^a-z0-9._]/g,'').replace(/^\.+|\.+$/g,'');}
+/* Names may be typed in any script. latinize() folds accented Latin letters
+   (via Unicode decomposition) and transliterates Arabic/Urdu, Devanagari,
+   Cyrillic and Greek letters to Latin, so the domain check and suggestions
+   can work from a Latin form. Anything still non-Latin after that is handled
+   by idnLabel() below through standard IDN/punycode — input never crashes
+   the check. */
+const TRANSLIT=Object.assign(
+{'ا':'a','ب':'b','ت':'t','ث':'th','ج':'j','ح':'h','خ':'kh','د':'d','ذ':'dh','ر':'r','ز':'z','س':'s','ش':'sh','ص':'s','ض':'d','ط':'t','ظ':'z','ع':'a','غ':'gh','ف':'f','ق':'q','ك':'k','ل':'l','م':'m','ن':'n','ه':'h','و':'w','ي':'y','ة':'a','ى':'a','ؤ':'w','ئ':'y','ء':'','أ':'a','إ':'i','آ':'a','پ':'p','چ':'ch','گ':'g','ڑ':'r','ے':'e','ھ':'h','ٹ':'t','ڈ':'d','ـ':'','ً':'','ٌ':'','ٍ':'','َ':'','ُ':'','ِ':'','ّ':'','ْ':'','ٰ':''},
+{'अ':'a','आ':'aa','इ':'i','ई':'i','उ':'u','ऊ':'u','ऋ':'ri','ए':'e','ऐ':'ai','ओ':'o','औ':'au','क':'k','ख':'kh','ग':'g','घ':'gh','ङ':'ng','च':'ch','छ':'chh','ज':'j','झ':'jh','ञ':'n','ट':'t','ठ':'th','ड':'d','ढ':'dh','ण':'n','त':'t','थ':'th','द':'d','ध':'dh','न':'n','प':'p','फ':'ph','ब':'b','भ':'bh','म':'m','य':'y','र':'r','ल':'l','व':'v','श':'sh','ष':'sh','स':'s','ह':'h','ा':'a','ि':'i','ी':'i','ु':'u','ू':'u','ृ':'ri','े':'e','ै':'ai','ो':'o','ौ':'au','ं':'n','ः':'h','्':''},
+{'а':'a','б':'b','в':'v','г':'g','д':'d','е':'e','ё':'e','ж':'zh','з':'z','и':'i','й':'y','к':'k','л':'l','м':'m','н':'n','о':'o','п':'p','р':'r','с':'s','т':'t','у':'u','ф':'f','х':'kh','ц':'ts','ч':'ch','ш':'sh','щ':'shch','ъ':'','ы':'y','ь':'','э':'e','ю':'yu','я':'ya'},
+{'α':'a','β':'v','γ':'g','δ':'d','ε':'e','ζ':'z','η':'i','θ':'th','ι':'i','κ':'k','λ':'l','μ':'m','ν':'n','ξ':'x','ο':'o','π':'p','ρ':'r','σ':'s','ς':'s','τ':'t','υ':'y','φ':'f','χ':'ch','ψ':'ps','ω':'o','ά':'a','έ':'e','ή':'i','ί':'i','ό':'o','ύ':'y','ώ':'o'});
+function latinize(s){let x=String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');return x.replace(/[^\x00-\x7F]/g,ch=>TRANSLIT[ch]||'');}
+function slugify(raw){return latinize(raw).replace(/&/g,' and ').replace(/[^a-z0-9]+/g,'');}
+function handleify(raw){return latinize(raw).replace(/\s+/g,'').replace(/[^a-z0-9._]/g,'').replace(/^\.+|\.+$/g,'');}
+/* The label actually sent to the registries: the Latin form when we have
+   one, otherwise the official punycode (xn--…) form of the typed name —
+   exactly how such a domain would really be registered. */
+function idnLabel(raw){
+  const s=slugify(raw);
+  if(s.length>=2)return s;
+  try{
+    const cleaned=String(raw).trim().toLowerCase().replace(/\s+/g,'');
+    if(cleaned.length>=2){
+      const host=new URL('http://'+cleaned+'.com').hostname;
+      const pc=host.slice(0,host.length-4);
+      if(pc&&pc.indexOf('xn--')===0)return pc;
+    }
+  }catch(e){}
+  return s;
+}
 function linkRow(name,desc,href,btn){
   return `<div class="row"><div class="what"><div class="nm">${esc(name)}</div><div class="ds">${esc(desc)}</div></div><a class="checklink" href="${href}" target="_blank" rel="noopener">${esc(btn||t('btn_check'))} ↗</a></div>`;
 }
 function honestBox(text){return `<div class="honest"><strong>${esc(t('honest_strong'))}</strong> ${esc(text)}</div>`;}
 function grpLive(){return `<div class="grp"><div class="gt"><span class="dot live"></span>${esc(t('grp_live'))}</div><p class="gs">${esc(t('grp_live_sub'))}</p></div>`;}
 function grpSelf(){return `<div class="grp"><div class="gt"><span class="dot self"></span>${esc(t('grp_self'))}</div><p class="gs">${esc(t('grp_self_sub'))}</p></div>`;}
+function grpExtra(){return `<div class="grp"><div class="gt"><span class="dot extra"></span>${esc(t('grp_extra'))}</div><p class="gs">${esc(t('grp_extra_sub'))}</p></div>`;}
 function shareCard(){
   return `<div class="sharecard"><h2>${esc(t('share_h'))}</h2><p>${esc(t('share_p'))}</p><button type="button" class="share-results-btn">${esc(t('share_btn'))}</button></div>`;
 }
@@ -408,18 +444,41 @@ const TM_OFFICES=[
   ['tm_au','tm_au_d','https://search.ipaustralia.gov.au/trademarks/search/quick','IP Australia'],
   ['tm_dir','tm_dir_d','https://www.wipo.int/members/en/','WIPO']
 ];
-function tmCard(){
-  return `<div class="rcard"><h2>${esc(t('tm_h'))}</h2><p class="rsub">${esc(t('tm_sub'))}</p>${TM_OFFICES.map(o=>linkRow(t(o[0]),t(o[1]),o[2],t('btn_check_on',{name:o[3]}))).join('')}</div>`;
+function tmCard(ctx,cls){
+  ctx=ctx||{};
+  /* WIPO Global Brand DB accepts the brand name as a URL parameter
+     (quicksearch?by=brandName&v=<name>) — prefill it when we have the name.
+     The other offices take the search through their own forms, so their
+     links stay plain; the chosen class is shown in the line above instead. */
+  const wipoHref=ctx.raw?('https://branddb.wipo.int/en/quicksearch?by=brandName&v='+enc(ctx.raw)+'&rows=30&sort=score%20desc&start=0'):TM_OFFICES[0][2];
+  const indLine=(ctx.ind&&ctx.ind[2])?`<p class="tmclass">${esc(t('tm_yourclass',{industry:t(ctx.ind[1]),classes:ctx.ind[2]}))}</p>`:'';
+  const rows=TM_OFFICES.map((o,i)=>linkRow(t(o[0]),t(o[1]),i===0?wipoHref:o[2],t('btn_check_on',{name:o[3]}))).join('');
+  return `<div class="rcard${cls?' '+cls:''}"${ctx.id?` id="${ctx.id}"`:''}><h2>${esc(t('tm_h'))}</h2><p class="rsub">${esc(t('tm_sub'))}</p>${indLine}${rows}<p class="tmsim">${esc(t('tm_similar'))}</p></div>`;
 }
 
 /* ---------- Business / Brand: RDAP domain checks ---------- */
-const TLDS=['com','in','co','app','store'];
+/* Every endpoint below was verified live during the v8 build: an existing
+   domain returns HTTP 200 with RDAP JSON, a non-existing domain returns
+   HTTP 404, and both responses carry Access-Control-Allow-Origin: * so the
+   browser check works. TLDs whose registry RDAP could not be verified this
+   way (.org, .io, .ai, .me, .info, .shop) are deliberately NOT listed. */
+const TLDS=['com','net','in','co.in','co','app','dev','page','store','online','site','tech','xyz','biz','blog'];
 const RDAP_BASE={
   com:'https://rdap.verisign.com/com/v1/domain/',
+  net:'https://rdap.verisign.com/net/v1/domain/',
   in:'https://rdap.nixiregistry.in/rdap/domain/',
+  'co.in':'https://rdap.nixiregistry.in/rdap/domain/',
   co:'https://rdap.registry.co/co/domain/',
   app:'https://pubapi.registry.google/rdap/domain/',
-  store:'https://rdap.radix.host/rdap/domain/'
+  dev:'https://pubapi.registry.google/rdap/domain/',
+  page:'https://pubapi.registry.google/rdap/domain/',
+  store:'https://rdap.radix.host/rdap/domain/',
+  online:'https://rdap.radix.host/rdap/domain/',
+  site:'https://rdap.radix.host/rdap/domain/',
+  tech:'https://rdap.radix.host/rdap/domain/',
+  xyz:'https://rdap.centralnic.com/xyz/domain/',
+  biz:'https://rdap.nic.biz/domain/',
+  blog:'https://rdap.blog.fury.ca/rdap/domain/'
 };
 const CHIP=()=>({
   available:`<span class="chip free">${esc(t('chip_available'))}</span>`,
@@ -451,29 +510,59 @@ function domainRow(label,tld,st){
 }
 let lastBiz=null,lastMovie=null,lastBaby=null,lastUser=null,lastApp=null,lastBook=null,lastBand=null,lastPet=null;
 let bizRun=0;
+/* Industries for the Business tab: [select value, i18n key, Nice trademark
+   class(es), suggestion blend word]. The class is guidance for the official
+   trademark check — never a verdict by itself. */
+const INDUSTRIES=[
+  ['any','ind_any','',''],
+  ['clothing','ind_clothing','25','style'],
+  ['food','ind_food','30','foods'],
+  ['cosmetics','ind_cosmetics','3','beauty'],
+  ['software','ind_software','9 & 42','tech'],
+  ['restaurant','ind_restaurant','43','eats'],
+  ['jewellery','ind_jewellery','14','gems'],
+  ['electronics','ind_electronics','9','tech'],
+  ['furniture','ind_furniture','20','home'],
+  ['education','ind_education','41','learn'],
+  ['medical','ind_medical','5 & 44','care'],
+  ['other','ind_other','','']
+];
+function industrySel(){const s=$('#ind-business');const v=s?s.value:'any';return INDUSTRIES.find(x=>x[0]===v)||INDUSTRIES[0];}
+function buildSuggestions(label,ind){
+  const out=[];const push=v=>{if(v&&v!==label&&v.length>=2&&!out.includes(v))out.push(v);};
+  ['get','go','try'].forEach(p=>push(p+label));
+  ['hq','labs','studio'].forEach(s=>push(label+s));
+  const vd=label.replace(/[aeiou]/g,'');
+  if(vd.length>=3)push(vd);
+  if(ind&&ind[3]){push(label+ind[3]);push('get'+label+ind[3]);}
+  push('the'+label);push(label+'app');
+  return out.slice(0,12);
+}
 async function runBusiness(animate){
   const input=$('#in-business');const raw=input.value.trim();
-  if(!raw||slugify(raw).length<2){showErr('#err-business',t('err_short_biz'));input.focus();return;}
+  const label=idnLabel(raw);
+  if(!raw||label.length<2){showErr('#err-business',t('err_short_biz'));input.focus();return;}
   hideErr('#err-business');
-  const label=slugify(raw);
-  lastBiz={raw,label};
+  const ind=industrySel();
+  lastBiz={raw,label,ind:ind[0]};
   const run=++bizRun;
   const box=$('#results-business');
   const btn=$('#btn-business');btn.disabled=true;btn.textContent=t('checking_btn');
   box.innerHTML=`<div id="sumSlot"><div class="statusline" role="status">${esc(t('checking_name',{name:raw}))}</div></div>
   ${grpLive()}
-  <div class="rcard"><h2>${esc(t('sec_domains'))}</h2><p class="rsub">${esc(t('sec_domains_sub'))}</p><div id="domRows">${TLDS.map(x=>domainRow(label,x,'checking')).join('')}</div><div id="varSlot"></div></div>
-  ${grpSelf()}
-  <div class="rcard"><h2>${esc(t('ae_h'))}</h2><p class="rsub">${esc(t('ae_sub'))}</p>${linkRow(t('ae_name'),t('ae_d',{name:label+'.ae'}),'https://whois.aeda.net.ae/',t('btn_check_on',{name:'aeDA'}))}</div>
-  <div class="rcard"><h2>${esc(t('sec_social'))}</h2><p class="rsub">${esc(t('sec_social_sub',{handle:handleify(raw)}))}</p>${[
+  <div class="rcard"><h2>${esc(t('sec_domains'))}</h2><p class="rsub">${esc(t('sec_domains_sub'))}</p><div id="domRows">${TLDS.map(x=>domainRow(label,x,'checking')).join('')}</div></div>
+  <div id="varSlot"></div>
+  ${grpExtra()}
+  <div class="rcard quiet"><h2>${esc(t('ae_h'))}</h2><p class="rsub">${esc(t('ae_sub'))}</p>${linkRow(t('ae_name'),t('ae_d',{name:label+'.ae'}),'https://whois.aeda.net.ae/',t('btn_check_on',{name:'aeDA'}))}</div>
+  <div class="rcard quiet"><h2>${esc(t('sec_social'))}</h2><p class="rsub">${esc(t('sec_social_sub',{handle:handleify(raw)}))}</p>${[
     linkRow('Instagram','instagram.com/'+handleify(raw),'https://www.instagram.com/'+handleify(raw)+'/',t('btn_check_on',{name:'Instagram'})),
     linkRow('TikTok','tiktok.com/@'+handleify(raw),'https://www.tiktok.com/@'+handleify(raw),t('btn_check_on',{name:'TikTok'})),
     linkRow('YouTube','youtube.com/@'+handleify(raw),'https://www.youtube.com/@'+handleify(raw),t('btn_check_on',{name:'YouTube'})),
     linkRow('X','x.com/'+handleify(raw),'https://x.com/'+handleify(raw),t('btn_check_on',{name:'X'})),
     linkRow('Facebook','facebook.com/'+handleify(raw),'https://www.facebook.com/'+handleify(raw),t('btn_check_on',{name:'Facebook'}))
   ].join('')}</div>
-  <div class="rcard"><h2>${esc(t('sec_company'))}</h2><p class="rsub">${esc(t('sec_company_sub'))}</p>${linkRow(t('co_google'),t('co_google_d',{name:raw}),'https://www.google.com/search?q='+enc('"'+raw+'"'),t('btn_check_on',{name:'Google'}))}${linkRow(t('co_mca'),t('co_mca_d'),'https://www.mca.gov.in/mcafoportal/checkCompanyName.do',t('btn_check_on',{name:'MCA'}))}</div>
-  ${tmCard()}
+  <div class="rcard quiet"><h2>${esc(t('sec_company'))}</h2><p class="rsub">${esc(t('sec_company_sub'))}</p>${linkRow(t('co_google'),t('co_google_d',{name:raw}),'https://www.google.com/search?q='+enc('"'+raw+'"'),t('btn_check_on',{name:'Google'}))}${linkRow(t('co_mca'),t('co_mca_d'),'https://www.mca.gov.in/mcafoportal/checkCompanyName.do',t('btn_check_on',{name:'MCA'}))}</div>
+  ${tmCard({raw:raw,ind:ind,id:'tmBiz'},'quiet')}
   <div class="cta"><h2>${esc(t('cta_h'))}</h2><p>${esc(t('cta_p'))}</p><a href="https://webtechqo.com" target="_blank" rel="noopener">${esc(t('cta_btn'))}</a></div>
   ${shareCard()}
   ${honestBox(t('honest'))}`;
@@ -487,13 +576,17 @@ async function runBusiness(animate){
     if(!slot)return;
     const cls=comSt==='available'?'good':comSt==='taken'?'bad':'meh';
     const hkey=comSt==='available'?'sum_h_avail':comSt==='taken'?'sum_h_taken':'sum_h_unknown';
-    let h=`<div class="verdict ${cls}" role="status"><div class="sumhead"><span class="bigdot ${comSt}"></span><span class="sumh">${esc(t(hkey,{dom:label+'.com'}))}</span></div>`;
+    const strip=`<div class="tldstrip">${TLDS.map(x=>{const st=results[x]||'checking';return `<span class="tldchip"><span class="vdot ${st==='available'?'free':st}"></span>.${x}</span>`;}).join('')}</div>`;
+    let h=`<div class="verdict ${cls}" role="status"><div class="sumhead"><span class="bigdot ${comSt}"></span><span class="sumh">${esc(t(hkey,{dom:label+'.com'}))}</span></div>${strip}`;
     if(final){
       const freeCount=TLDS.filter(x=>results[x]==='available').length;
+      const checkedCount=TLDS.filter(x=>results[x]==='available'||results[x]==='taken').length;
       const line=comSt==='available'?t('v_good',{dom:label+'.com',total:TLDS.length,free:freeCount})
         :comSt==='taken'?t('v_bad',{dom:label+'.com',free:freeCount})
         :t('v_meh',{dom:label+'.com',free:freeCount});
-      h+=`<span class="sumline">${esc(line)}</span><span class="nx">${esc(t('sum_next_biz'))}</span><span class="tmnote">${esc(t('sum_tm_note'))}</span>`;
+      let indLine='';
+      if(ind[0]!=='any'){indLine=t('sum_checked_for',{industry:t(ind[1])});if(ind[2])indLine+=' — '+t('sum_tm_class',{classes:ind[2]});}
+      h+=`<span class="sumcount">${esc(t('sum_checked_live',{n:checkedCount}))}</span><span class="sumline">${esc(line)}</span>${indLine?`<span class="sumind">${esc(indLine)}</span>`:''}<span class="nx">${esc(t('sum_next_biz'))}</span><span class="tmnote">${esc(t('sum_tm_note'))}</span>`;
       if(comSt==='available')h+=`<div class="sumacts"><a class="sumact go" href="https://webtechqo.com" target="_blank" rel="noopener">${esc(t('cta_btn'))}</a></div>`;
       else if(comSt==='taken')h+=`<div class="sumacts"><button type="button" class="sumact alt" data-scrollvar>${esc(t('sum_try_var'))}</button></div>`;
       h+='</div>';
@@ -511,7 +604,7 @@ async function runBusiness(animate){
     if(run!==bizRun)return;
     const rows=$('#domRows');
     if(rows)rows.children[TLDS.indexOf(tld)].outerHTML=domainRow(label,tld,st);
-    if(tld==='com')renderSummary(false);
+    renderSummary(false);
   }));
   if(run!==bizRun)return;
   btn.disabled=false;btn.textContent=t('btn_check_name');
@@ -519,23 +612,33 @@ async function runBusiness(animate){
   if(results.com==='taken'){
     const varSlot=$('#varSlot');
     if(varSlot){
-      const cands=['get','try','use','go','the'].map(p=>p+label).concat([label+'hq',label+'qo',label+'app']);
-      varSlot.innerHTML=`<h3 style="margin:18px 0 4px">${esc(t('var_h'))}</h3><p class="rsub">${esc(t('var_sub'))}</p><div id="varRows">${cands.map(c=>`<div class="row st-checking">${stateDot('checking')}<div class="what"><div class="nm mono">${esc(c+'.com')}</div></div><span class="chip checking">${esc(t('var_checking'))}</span></div>`).join('')}</div>`;
+      const cands=buildSuggestions(label,ind);
+      const varRow=(c,st)=>{
+        const chipTxt=st==='available'?t('var_available'):st==='taken'?t('var_taken'):st==='unknown'?t('var_unknown'):t('var_checking');
+        const chipCls=st==='available'?'free':st==='taken'?'taken':st==='unknown'?'unknown':'checking';
+        return `<div class="row varrow st-${st}" data-label="${esc(c)}" tabindex="0" role="button" title="${esc(t('btn_check'))}">${stateDot(st)}<div class="what"><div class="nm mono">${esc(c+'.com')}</div></div><span class="chip ${chipCls}">${esc(chipTxt)}</span></div>`;
+      };
+      varSlot.innerHTML=`<div class="rcard"><h2>${esc(t('var_h'))}</h2><p class="rsub">${esc(t('var_sub_a'))} <a class="varlink" href="#tmBiz">${esc(t('var_sub_link'))}</a> ${esc(t('var_sub_b'))}</p><div id="varRows">${cands.map(c=>varRow(c,'checking')).join('')}</div></div>`;
       const varResults={};
-      await Promise.all(cands.map(async(c,i)=>{
+      await Promise.all(cands.map(async c=>{
         const st=await checkDomain(c,'com');
         varResults[c]=st;
         if(run!==bizRun)return;
         const rows=$('#varRows');if(!rows)return;
-        const chipTxt=st==='available'?t('var_available'):st==='taken'?t('var_taken'):t('var_unknown');
-        const chipCls=st==='available'?'free':st==='taken'?'taken':'unknown';
-        rows.children[i].outerHTML=`<div class="row varrow st-${st}" data-label="${esc(c)}" tabindex="0" role="button" title="${esc(t('btn_check'))}">${stateDot(st)}<div class="what"><div class="nm mono">${esc(c+'.com')}</div></div><span class="chip ${chipCls}">${esc(chipTxt)}</span></div>`;
+        const idx=cands.indexOf(c);
+        if(rows.children[idx])rows.children[idx].outerHTML=varRow(c,st);
       }));
       if(run!==bizRun)return;
+      const rows=$('#varRows');
+      if(rows){
+        const rank=s=>s==='available'?0:s==='unknown'?1:2;
+        const sorted=cands.slice().sort((a,b)=>rank(varResults[a])-rank(varResults[b]));
+        rows.innerHTML=sorted.map(c=>varRow(c,varResults[c])).join('');
+      }
       varSlot.querySelectorAll('.varrow').forEach(r=>{const go=()=>{input.value=r.dataset.label;runBusiness(true);};r.addEventListener('click',go);r.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});});
       if(!cands.some(c=>varResults[c]==='available')){
-        const rows=$('#varRows');
-        if(rows)rows.insertAdjacentHTML('afterend',`<p class="rsub">${esc(t('var_none'))}</p>`);
+        const rowsEl=$('#varRows');
+        if(rowsEl)rowsEl.insertAdjacentHTML('afterend',`<p class="rsub">${esc(t('var_none'))}</p>`);
       }
     }
   }
@@ -591,6 +694,58 @@ function runBaby(animate){
   if(animate)box.scrollIntoView({behavior:'smooth',block:'start'});
 }
 $('#form-baby').addEventListener('submit',e=>{e.preventDefault();runBaby(true);});
+
+/* ---------- Baby name browser: curated names by starting letter ----------
+   Only names whose meanings are commonly and confidently attested are
+   listed — a name we cannot state a meaning for is left out, never guessed.
+   The collection grows over time. Meanings are shown in English, the
+   language of the reference sources, in every UI language. */
+const BABY_NAMES={
+A:[['Aarav','peaceful, melodious sound'],['Aisha','alive and well'],['Alexander','defender of men'],['Amelia','hard-working'],['Anaya','without equal'],['Aria','melody, air'],['Arjun','bright and shining'],['Ava','life'],['Advait','unique, non-dual'],['Adam','man; of the earth'],['Alice','noble'],['Alina','bright and beautiful'],['Arnav','the ocean'],['Ayla','moonlight'],['Akira','bright and clear'],['Anika','grace'],['Asher','happy and blessed'],['Aaradhya','worthy of worship'],['Ahmed','highly praised'],['Aanya','gracious']],
+B:[['Benjamin','son of the right hand'],['Bella','beautiful'],['Bhavya','grand and splendid'],['Bilal','refreshing water'],['Bhanu','the sun'],['Bodhi','enlightenment'],['Brianna','strong and noble'],['Beatriz','she who brings happiness'],['Bhavna','feeling, emotion'],['Bruno','brown-haired'],['Bianca','white, pure'],['Badr','the full moon'],['Beena','a musical instrument'],['Basil','royal, kingly']],
+C:[['Charlotte','free'],['Charan','feet; a place of refuge'],['Chloe','blooming, fresh'],['Cyrus','the sun; a lord'],['Chandni','moonlight'],['Caleb','faithful and devoted'],['Camila','a young attendant'],['Chirag','a lamp'],['Clara','bright and clear'],['Chetan','consciousness, life'],['Celeste','heavenly'],['Charvi','beautiful and lovely'],['Cian','ancient, enduring'],['Chaitanya','consciousness']],
+D:[['Dev','divine'],['Diya','a little lamp'],['Daniel','God is my judge'],['David','beloved'],['Deepika','a little lamp'],['Dhruv','the pole star; firm'],['Daisy',"day's eye — a flower"],['Danish','knowledge and wisdom'],['Divya','divine, heavenly'],['Darius','possessing goodness'],['Disha','direction'],['Dylan','son of the sea'],['Daksh','capable and skilled'],['Delia','from the island of Delos'],['Devika','a little goddess']],
+E:[['Ethan','strong and firm'],['Elena','bright, shining light'],['Emma','universal, whole'],['Elias','the Lord is my God'],['Eva','life'],['Ekta','unity'],['Emir','a prince, a commander'],['Elina','bright light'],['Eklavya','famous for his devotion'],['Eduardo','wealthy guardian'],['Eira','snow'],['Elif','slender; the first letter'],['Enzo','ruler of the home'],['Eshan','the sun; Lord Shiva']],
+F:[['Fatima','captivating'],['Farhan','joyful, merry'],['Felix','happy and fortunate'],['Fiona','fair, white'],['Faiz','grace; victorious'],['Freya','a lady; goddess of love'],['Farah','joy'],['Firoz','victorious'],['Falaq','daybreak'],['Femi','love me'],['Farida','unique and precious'],['Fintan','white fire'],['Fiza','a gentle breeze'],['Fleur','a flower']],
+G:[['Gaurav','pride and honour'],['Gayatri','a sacred hymn'],['Gabriel','God is my strength'],['Grace',"God's favour; elegance"],['Gautam','dispeller of darkness'],['Gita','a song'],['George','a farmer, worker of the earth'],['Gia','God is gracious'],['Ganesh','lord of all hosts'],['Gauri','fair; goddess Parvati'],['Gopal','a cowherd; Lord Krishna'],['Gul','a flower'],['Gwen','white and blessed'],['Gibran','the restorer']],
+H:[['Harish','a name of Lord Vishnu and Shiva'],['Hassan','handsome and good'],['Hannah','grace'],['Harini','deer-like; graceful'],['Henry','ruler of the home'],['Hema','golden'],['Hugo','mind and intellect'],['Harsh','joy and delight'],['Hania','happy and delighted'],['Hrishikesh','lord of the senses'],['Hana','a flower; grace'],['Harpreet','one who loves God'],['Hiba','a gift'],['Hafiz','a guardian; one who memorises the Quran']],
+I:[['Ishaan','the sun'],['Ibrahim','father of many nations'],['Isla','an island'],['Imran','prosperity'],['Inaya','care and protection'],['Ivan','God is gracious'],['Ishita','greatness; desired'],['Idris','studious; a prophet'],['Indira','beauty; goddess Lakshmi'],['Irfan','knowledge and gratitude'],['Ira','the earth; watchful'],['Isaac','laughter']],
+J:[['Jai','victory'],['Jahnavi','the river Ganges'],['James','the supplanter'],['Jasmine','the jasmine flower'],['Jatin','an ascetic; a name of Shiva'],['Jayden','thankful'],['Janani','a mother'],['Joseph','God will add'],['Jeevan','life'],['Julia','youthful'],['Junaid','a young warrior'],['Juhi','a jasmine flower'],['Jason','a healer']],
+K:[['Kabir','the great one'],['Kavya','poetry'],['Krishna','divine; the dark one'],['Kiara','bright and famous'],['Kunal','a lotus'],['Kiran','a ray of light'],['Kaya','pure'],['Karthik','bestower of courage'],['Kashish','attraction, charm'],['Kevin','handsome and beloved'],['Kamal','a lotus flower'],['Kian','a king; ancient'],['Kajal','kohl for the eyes'],['Khalid','eternal, immortal']],
+L:[['Lakshmi','goddess of wealth and fortune'],['Liam','resolute protector'],['Lavanya','grace and beauty'],['Lucas','bringer of light'],['Lekha','writing; a letter'],['Leo','a lion'],['Layla','night'],['Lokesh','lord of the world'],['Latha','a slender vine'],['Lorenzo','crowned with laurel'],['Lina','tender and delicate'],['Lalit','beautiful and elegant'],['Leela','divine play'],['Levi','joined in harmony']],
+M:[['Meera','a devotee of Lord Krishna'],['Muhammad','the praised one'],['Maya','a magical illusion'],['Manish','wise; of the mind'],['Mira','wonderful'],['Madhav','sweet as honey; Lord Krishna'],['Mateo','gift of God'],['Malini','fragrant'],['Milan','a union, a meeting'],['Manya','respected and worthy'],['Marcus','dedicated to Mars'],['Mahesh','the great lord; Shiva'],['Megha','a cloud'],['Mikael','who is like God']],
+N:[['Nikhil','complete and entire'],['Naina','the eyes'],['Noah','rest and comfort'],['Nabil','noble'],['Nandini','delightful; a daughter'],['Navin','new, fresh'],['Nora','light; honour'],['Nasir','a helper'],['Nayana','beautiful eyes'],['Nikita','unconquered'],['Naeem','blessing and comfort'],['Nisha','night'],['Noel','Christmas'],['Nitya','eternal']],
+O:[['Om','the sacred first sound'],['Olivia','an olive tree'],['Omar','flourishing and long-lived'],['Ojas','vital energy'],['Oliver','an olive tree; peaceful'],['Onkar','the divine Om'],['Oscar',"God's spear"],['Oviya','a beautiful painting'],['Oksana','praise to God'],['Orhan','a great leader']],
+P:[['Pranav','a sacred salutation (Om)'],['Priya','beloved'],['Peter','a rock'],['Pavitra','pure and sacred'],['Parvati','daughter of the mountains'],['Patrick','a nobleman'],['Padma','a lotus'],['Pablo','small and humble'],['Pooja','worship and prayer'],['Pradeep','a lamp; light'],['Penelope','a weaver'],['Prakash','light, radiance'],['Pavan','a pure breeze'],['Pearl','a pearl']],
+Q:[['Qadir','capable and powerful'],['Qamar','the moon'],['Qasim','one who distributes'],['Quentin','the fifth'],['Qirat','beautiful recitation'],['Qusai','distant']],
+R:[['Rahul','capable and efficient'],['Riya','a singer'],['Rajesh','king of kings'],['Rania','queenly'],['Rohan','ascending; blossoming'],['Rani','a queen'],['Ryan','a little king'],['Rashid','rightly guided'],['Rekha','a fine line'],['Ravi','the sun'],['Rachel','a ewe; innocent'],['Ramesh','Lord Vishnu'],['Ritu','a season'],['Rafael','God has healed']],
+S:[['Sarah','a princess'],['Sanjay','victorious'],['Sana','radiance and brilliance'],['Samir','a cheerful companion'],['Shreya','beautiful and auspicious'],['Salman','safe and secure'],['Shalini','modest, courteous'],['Santiago','Saint James'],['Sharmila','shy'],['Suraj','the sun'],['Sofia','wisdom'],['Sandeep','a lighted lamp'],['Sahana','patience'],['Sebastian','venerable, revered'],['Sahil','the shore; a guide']],
+T:[['Tara','a star'],['Tejas','brilliance and sharpness'],['Tariq','the morning star'],['Tanvi','beautiful and delicate'],['Tobias','God is good'],['Tarun','young and youthful'],['Tania','a fairy queen'],['Tamim','complete and perfect'],['Thamarai','a lotus (Tamil)'],['Tanishq','a precious jewel'],['Tala','a palm tree'],['Tejal','bright and lustrous'],['Talha','a tall tree'],['Thiago','Saint James']],
+U:[['Uday','the rising of the sun'],['Uma','goddess Parvati; splendour'],['Umar','flourishing, long-lived'],['Usha','dawn'],['Ujjwal','bright and radiant'],['Urmila','an enchantress'],['Ulric','wolf power'],['Ubaid','a small servant of God']],
+V:[['Varun','lord of the waters'],['Vaishnavi','a devotee of Lord Vishnu'],['Victor','the conqueror'],['Vandana','praise and worship'],['Vikram','valour and courage'],['Veda','sacred knowledge'],['Vishal','grand and vast'],['Vaibhav','grandeur and prosperity'],['Vinay','modest and humble'],['Vanya','God is gracious'],['Vivek','wisdom and discernment'],['Valentina','strong and healthy'],['Vidya','knowledge and learning'],['Vera','faith']],
+W:[['Waqar','dignity and majesty'],['Wasim','handsome and graceful'],['William','resolute protector'],['Walid','a newborn child'],['Wendy','a friend'],['Wafa','loyalty and faithfulness'],['Wren','a small bird']],
+X:[['Xander','defender of men'],['Xavier','bright; the new house'],['Xenia','hospitality'],['Xiomara','ready for battle'],['Ximena','a listener']],
+Y:[['Yash','fame and glory'],['Yasmin','a jasmine flower'],['Yusuf','God increases'],['Yuvraj','a young prince'],['Yara','a small butterfly'],['Yogesh','a master of yoga'],['Yashvi','famous and glorious'],['Yohan','God is gracious'],['Yashoda','mother of Lord Krishna'],['Yannis','God is gracious (Greek)']],
+Z:[['Zara','a blooming flower'],['Zayn','beauty and grace'],['Zoya','loving and alive'],['Zahra','a bright flower'],['Zaid','growth and prosperity'],['Zubair','strong and powerful'],['Zia','light and splendour'],['Zidan','one who increases'],['Zeeshan','dignified and glorious'],['Zaynab','a fragrant flowering tree']]
+};
+let babyLetter='A';
+function renderBabyLetter(L){
+  babyLetter=L;
+  const holder=$('#babyLetters');
+  if(holder)holder.querySelectorAll('.lchip').forEach(c=>c.classList.toggle('on',c.dataset.l===L));
+  const box=$('#babyList');
+  if(!box)return;
+  const list=BABY_NAMES[L]||[];
+  box.innerHTML=list.map(n=>`<div class="row namerow" data-name="${esc(n[0])}" tabindex="0" role="button"><div class="what"><div class="nm">${esc(n[0])}</div><div class="ds">${esc(n[1])}</div></div><span class="chip mid">${esc(t('b_btn_lookup'))}</span></div>`).join('');
+  box.querySelectorAll('.namerow').forEach(r=>{
+    const go=()=>{$('#in-baby').value=r.dataset.name;runBaby(true);};
+    r.addEventListener('click',go);
+    r.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});
+  });
+}
+$('#babyLetters').innerHTML='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(L=>`<button type="button" class="lchip${L==='A'?' on':''}" data-l="${L}" aria-label="Names starting with ${L}">${L}</button>`).join('');
+$('#babyLetters').querySelectorAll('.lchip').forEach(c=>c.addEventListener('click',()=>renderBabyLetter(c.dataset.l)));
+renderBabyLetter('A');
 
 /* ---------- Username ---------- */
 function runUsername(animate){

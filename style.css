@@ -189,3 +189,27 @@ html[dir="rtl"] .row.st-available{box-shadow:inset -4px 0 0 var(--green)}
 html[dir="rtl"] .row.st-taken{box-shadow:inset -4px 0 0 var(--red)}
 html[dir="rtl"] .row.st-unknown{box-shadow:inset -4px 0 0 var(--amber)}
 .row.comrow .nm{font-size:17px;font-weight:800}
+
+/* ---------- v8 additions: summary TLD strip, quiet extra cards, industry select, suggestions, baby browser ---------- */
+.tldstrip{display:flex;flex-wrap:wrap;gap:7px 14px;margin-top:4px}
+.tldchip{display:inline-flex;align-items:center;gap:6px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:13px;font-weight:650}
+.tldchip .vdot{width:9px;height:9px;flex:0 0 9px}
+.sumcount{display:block;margin-top:10px;font-size:13.5px;font-weight:800;letter-spacing:.2px}
+.sumind{display:block;margin-top:3px;font-size:14px;font-weight:700}
+.grp .dot.extra{background:var(--muted2)}
+.rcard.quiet{background:transparent;border-style:dashed}
+.rcard.quiet h2{font-size:16.5px}
+.tmclass{background:var(--amber-soft);border:1px solid var(--amber);border-radius:11px;padding:10px 13px;font-size:14px;font-weight:700;margin:0 0 12px}
+.tmsim{color:var(--muted);font-size:13.5px;margin:12px 0 0;border-top:1px solid var(--border);padding-top:12px}
+#tmBiz{scroll-margin-top:84px}
+.indrow{margin-top:12px;display:flex;flex-direction:column;gap:6px}
+.indrow label{font-size:13px;color:var(--muted);font-weight:650}
+.indsel{height:52px;border-radius:13px;border:1.5px solid var(--border);background:var(--bg);color:var(--text);font-size:16px;padding:0 12px;font-family:inherit;width:100%}
+.indsel:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+a.varlink{color:var(--accent);font-weight:700}
+.letters{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
+.lchip{width:40px;height:40px;border-radius:10px;border:1px solid var(--border);background:var(--surface2);color:var(--text);font-weight:750;font-size:15px;font-family:inherit}
+.lchip.on{background:var(--green-soft);border-color:var(--green);color:var(--accent)}
+.lchip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.namerow{cursor:pointer}
+.namerow:hover{background:var(--surface2)}

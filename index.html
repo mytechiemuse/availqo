@@ -89,7 +89,24 @@
           <input id="in-business" type="text" inputmode="text" maxlength="60" placeholder="Type a brand or company name" data-i18n-ph="ph_business" aria-label="Brand or company name">
           <button class="cbtn" id="btn-business" type="submit" data-i18n="btn_check_name">Check name</button>
         </div>
-        <p class="hint" data-i18n="hint_business">Checks .com, .in, .co, .app and .store domains live, plus social handles, companies already using the name, and official trademark databases.</p>
+        <div class="indrow">
+          <label for="ind-business" data-i18n="ind_label">Your industry — for the trademark check</label>
+          <select id="ind-business" class="indsel">
+            <option value="any" data-i18n="ind_any">Any industry / not sure</option>
+            <option value="clothing" data-i18n="ind_clothing">Clothing &amp; Fashion</option>
+            <option value="food" data-i18n="ind_food">Food &amp; Spices</option>
+            <option value="cosmetics" data-i18n="ind_cosmetics">Cosmetics &amp; Beauty</option>
+            <option value="software" data-i18n="ind_software">Software &amp; Apps</option>
+            <option value="restaurant" data-i18n="ind_restaurant">Restaurants &amp; Cafés</option>
+            <option value="jewellery" data-i18n="ind_jewellery">Jewellery</option>
+            <option value="electronics" data-i18n="ind_electronics">Electronics</option>
+            <option value="furniture" data-i18n="ind_furniture">Furniture &amp; Home</option>
+            <option value="education" data-i18n="ind_education">Education &amp; Training</option>
+            <option value="medical" data-i18n="ind_medical">Medical &amp; Pharma</option>
+            <option value="other" data-i18n="ind_other">Other</option>
+          </select>
+        </div>
+        <p class="hint" data-i18n="hint_business">Checks domains live across 15 extensions — .com, .net, .in, .co.in, .co, .app, .dev, .page, .store, .online, .site, .tech, .xyz, .biz and .blog — plus social handles, companies already using the name, and official trademark databases.</p>
         <div class="err" id="err-business" role="alert"></div>
       </form>
       <div id="results-business"></div>
@@ -124,6 +141,13 @@
         <div class="err" id="err-baby" role="alert"></div>
       </form>
       <div id="results-baby"></div>
+      <div class="rcard" style="margin-top:16px">
+        <h2 data-i18n="baby_browse_h">Browse baby names by letter</h2>
+        <p class="rsub" data-i18n="baby_browse_sub">Tap a letter, then tap any name to look it up above. Meanings are the commonly listed ones for each name.</p>
+        <div class="letters" id="babyLetters"></div>
+        <div id="babyList"></div>
+        <p class="rsub" style="margin:12px 0 0" data-i18n="baby_growing">Our name collection is still growing — more names are added over time.</p>
+      </div>
     </section>
 
     <!-- ===== TAB 4 : USERNAME ===== -->
