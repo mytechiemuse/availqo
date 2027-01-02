@@ -9,7 +9,7 @@ const I18N={
 en:{
 menu_home:'Home',menu_how:'How the checks work',menu_faq:'FAQ',menu_privacy:'Privacy Policy',menu_techqo:'Create a website — Techqo',menu_more:'More free sites',
 hero_a:'Is your name',hero_b:'free?',hero_sub:'One check for a business name, a movie title or a baby name — domains, social handles, existing companies and official trademark searches.',
-tab_business:'Business / Brand',tab_movie:'Movie Title',tab_baby:'Baby Name',
+tab_business:'Brand name',tab_movie:'Movie Title',tab_baby:'Baby Name',
 ph_business:'Type a brand or company name',btn_check_name:'Check name',hint_business:'Checks domains live across 15 extensions — .com, .net, .in, .co.in, .co, .app, .dev, .page, .store, .online, .site, .tech, .xyz, .biz and .blog — plus social handles, companies already using the name, and official trademark databases.',
 ph_movie:'Type a movie title',btn_check_title:'Check title',hint_movie:'Searches IMDb, Wikipedia, YouTube and Google to see whether a film with this — or a very similar — title already exists.',
 ph_baby:'Type a baby name',btn_check_baby:'Check name',hint_baby:"Look up the name's meaning and origin, and see whether it is rare or common — from established name sources, never invented.",
@@ -42,7 +42,7 @@ b_verdict:'Looking up {name} — use the trusted sources below for its meaning, 
 hi:{
 menu_home:'होम',menu_how:'जाँच कैसे काम करती है',menu_faq:'आम सवाल',menu_privacy:'गोपनीयता नीति',menu_techqo:'वेबसाइट बनाएँ — Techqo',menu_more:'और मुफ़्त साइटें',
 hero_a:'क्या आपका नाम',hero_b:'मुफ़्त है?',hero_sub:'व्यापार का नाम, फ़िल्म का शीर्षक या बच्चे का नाम — एक ही जाँच में डोमेन, सोशल हैंडल, मौजूदा कंपनियाँ और आधिकारिक ट्रेडमार्क खोज।',
-tab_business:'व्यापार / ब्रांड',tab_movie:'फ़िल्म शीर्षक',tab_baby:'बच्चे का नाम',
+tab_business:'ब्रांड नाम',tab_movie:'फ़िल्म शीर्षक',tab_baby:'बच्चे का नाम',
 ph_business:'ब्रांड या कंपनी का नाम लिखें',btn_check_name:'नाम जाँचें',hint_business:'15 एक्सटेंशन में डोमेन लाइव जाँचता है — .com, .net, .in, .co.in, .co, .app, .dev, .page, .store, .online, .site, .tech, .xyz, .biz और .blog — साथ में सोशल हैंडल, नाम पहले से इस्तेमाल कर रही कंपनियाँ और आधिकारिक ट्रेडमार्क डेटाबेस।',
 ph_movie:'फ़िल्म का शीर्षक लिखें',btn_check_title:'शीर्षक जाँचें',hint_movie:'IMDb, Wikipedia, YouTube और Google पर खोजता है कि इस — या इससे बहुत मिलते-जुलते — शीर्षक की फ़िल्म पहले से है या नहीं।',
 ph_baby:'बच्चे का नाम लिखें',btn_check_baby:'नाम जाँचें',hint_baby:'नाम का अर्थ और मूल देखें, और जानें कि यह दुर्लभ है या आम — स्थापित नाम स्रोतों से, कभी मनगढ़ंत नहीं।',
@@ -76,7 +76,7 @@ b_verdict:'{name} की जानकारी — अर्थ, मूल औ�
 I18N.ta={
 menu_home:'முகப்பு',menu_how:'சோதனைகள் எப்படி வேலை செய்கின்றன',menu_faq:'கேள்விகள்',menu_privacy:'தனியுரிமைக் கொள்கை',menu_techqo:'இணையதளம் உருவாக்கு — Techqo',menu_more:'மேலும் இலவச தளங்கள்',
 hero_a:'உங்கள் பெயர்',hero_b:'காலியாக உள்ளதா?',hero_sub:'வணிகப் பெயர், திரைப்படத் தலைப்பு அல்லது குழந்தைப் பெயர் — டொமைன்கள், சமூகக் கைப்பிடிகள், ஏற்கனவே உள்ள நிறுவனங்கள் மற்றும் அதிகாரப்பூர்வ வர்த்தக முத்திரை தேடல்கள், ஒரே சோதனையில்.',
-tab_business:'வணிகம் / பிராண்ட்',tab_movie:'திரைப்படத் தலைப்பு',tab_baby:'குழந்தைப் பெயர்',tab_username:'பயனர் பெயர்',tab_app:'செயலி பெயர்',tab_book:'நூல் தலைப்பு',tab_band:'இசைக்குழு / கலைஞர்',tab_pet:'செல்லப்பிராணி & கேமிங்',
+tab_business:'பிராண்ட் பெயர்',tab_movie:'திரைப்படத் தலைப்பு',tab_baby:'குழந்தைப் பெயர்',tab_username:'பயனர் பெயர்',tab_app:'செயலி பெயர்',tab_book:'நூல் தலைப்பு',tab_band:'இசைக்குழு / கலைஞர்',tab_pet:'செல்லப்பிராணி & கேமிங்',
 ph_business:'பிராண்ட் அல்லது நிறுவனப் பெயரை எழுதுங்கள்',btn_check_name:'பெயரைச் சரிபார்',hint_business:'15 நீட்டிப்புகளில் டொமைன்களை நேரடியாகச் சரிபார்க்கிறது — .com, .net, .in, .co.in, .co, .app, .dev, .page, .store, .online, .site, .tech, .xyz, .biz மற்றும் .blog; மேலும் சமூகக் கைப்பிடிகள், பெயரை ஏற்கனவே பயன்படுத்தும் நிறுவனங்கள், அதிகாரப்பூர்வ வர்த்தக முத்திரை தரவுத்தளங்கள்.',
 ph_movie:'திரைப்படத் தலைப்பை எழுதுங்கள்',btn_check_title:'தலைப்பைச் சரிபார்',hint_movie:'இந்த — அல்லது மிகவும் ஒத்த — தலைப்பில் ஏற்கனவே ஒரு திரைப்படம் உள்ளதா என IMDb, Wikipedia, YouTube மற்றும் Google இல் தேடுகிறது.',
 ph_baby:'குழந்தைப் பெயரை எழுதுங்கள்',btn_check_baby:'பெயரைச் சரிபார்',hint_baby:'பெயரின் பொருளையும் தோற்றத்தையும் பாருங்கள், அது அரிதானதா பொதுவானதா என்றும் தெரிந்து கொள்ளுங்கள் — நம்பகமான பெயர் ஆதாரங்களிலிருந்து, ஒருபோதும் கற்பனையாக அல்ல.',
@@ -120,7 +120,7 @@ pet_ideas_h:'அழகான செல்லப்பிராணி பெய�
 I18N.ar={
 menu_home:'الرئيسية',menu_how:'كيف تعمل الفحوصات',menu_faq:'الأسئلة الشائعة',menu_privacy:'سياسة الخصوصية',menu_techqo:'أنشئ موقعًا — Techqo',menu_more:'مواقع مجانية أخرى',
 hero_a:'هل اسمك',hero_b:'متاح؟',hero_sub:'فحص واحد لاسم تجاري أو عنوان فيلم أو اسم طفل — النطاقات وأسماء التواصل الاجتماعي والشركات الموجودة وعمليات البحث الرسمية في العلامات التجارية.',
-tab_business:'تجارة / علامة',tab_movie:'عنوان فيلم',tab_baby:'اسم طفل',tab_username:'اسم مستخدم',tab_app:'اسم تطبيق',tab_book:'عنوان كتاب',tab_band:'فرقة / فنان',tab_pet:'حيوانات وألعاب',
+tab_business:'اسم العلامة',tab_movie:'عنوان فيلم',tab_baby:'اسم طفل',tab_username:'اسم مستخدم',tab_app:'اسم تطبيق',tab_book:'عنوان كتاب',tab_band:'فرقة / فنان',tab_pet:'حيوانات وألعاب',
 ph_business:'اكتب اسم علامة أو شركة',btn_check_name:'افحص الاسم',hint_business:'يفحص النطاقات مباشرة عبر 15 امتدادًا — .com و.net و.in و.co.in و.co و.app و.dev و.page و.store و.online و.site و.tech و.xyz و.biz و.blog — إضافة إلى أسماء التواصل الاجتماعي والشركات التي تستخدم الاسم وقواعد بيانات العلامات التجارية الرسمية.',
 ph_movie:'اكتب عنوان فيلم',btn_check_title:'افحص العنوان',hint_movie:'يبحث في IMDb وWikipedia وYouTube وGoogle ليرى إن كان فيلم بهذا العنوان — أو عنوان مشابه جدًا — موجودًا بالفعل.',
 ph_baby:'اكتب اسم طفل',btn_check_baby:'افحص الاسم',hint_baby:'ابحث عن معنى الاسم وأصله، واعرف إن كان نادرًا أم شائعًا — من مصادر أسماء موثوقة، وليس مخترعًا أبدًا.',
@@ -164,7 +164,7 @@ pet_ideas_h:'أفكار أسماء حيوانات لطيفة',pet_ideas_sub:'ا�
 I18N.es={
 menu_home:'Inicio',menu_how:'Cómo funcionan las comprobaciones',menu_faq:'Preguntas frecuentes',menu_privacy:'Política de privacidad',menu_techqo:'Crea un sitio web — Techqo',menu_more:'Más sitios gratuitos',
 hero_a:'¿Tu nombre está',hero_b:'libre?',hero_sub:'Una sola comprobación para un nombre comercial, un título de película o un nombre de bebé: dominios, usuarios en redes sociales, empresas existentes y búsquedas oficiales de marcas.',
-tab_business:'Negocio / Marca',tab_movie:'Título de película',tab_baby:'Nombre de bebé',tab_username:'Usuario',tab_app:'Nombre de app',tab_book:'Título de libro',tab_band:'Banda / Artista',tab_pet:'Mascotas y Gaming',
+tab_business:'Nombre de marca',tab_movie:'Título de película',tab_baby:'Nombre de bebé',tab_username:'Usuario',tab_app:'Nombre de app',tab_book:'Título de libro',tab_band:'Banda / Artista',tab_pet:'Mascotas y Gaming',
 ph_business:'Escribe un nombre de marca o empresa',btn_check_name:'Comprobar nombre',hint_business:'Comprueba dominios en vivo en 15 extensiones — .com, .net, .in, .co.in, .co, .app, .dev, .page, .store, .online, .site, .tech, .xyz, .biz y .blog — además de usuarios en redes sociales, empresas que ya usan el nombre y bases de datos oficiales de marcas.',
 ph_movie:'Escribe un título de película',btn_check_title:'Comprobar título',hint_movie:'Busca en IMDb, Wikipedia, YouTube y Google si ya existe una película con este título, o uno muy parecido.',
 ph_baby:'Escribe un nombre de bebé',btn_check_baby:'Comprobar nombre',hint_baby:'Consulta el significado y el origen del nombre, y si es raro o común, desde fuentes de nombres establecidas, nunca inventado.',
@@ -208,7 +208,7 @@ pet_ideas_h:'Ideas de nombres lindos para mascotas',pet_ideas_sub:'Toca cualquie
 I18N.ur={
 menu_home:'ہوم',menu_how:'چیک کیسے کام کرتے ہیں',menu_faq:'عام سوالات',menu_privacy:'رازداری کی پالیسی',menu_techqo:'ویب سائٹ بنائیں — Techqo',menu_more:'مزید مفت سائٹس',
 hero_a:'کیا آپ کا نام',hero_b:'خالی ہے؟',hero_sub:'کاروباری نام، فلم کے عنوان یا بچے کے نام کے لیے ایک ہی چیک — ڈومینز، سوشل ہینڈلز، موجودہ کمپنیاں اور سرکاری ٹریڈ مارک تلاش۔',
-tab_business:'کاروبار / برانڈ',tab_movie:'فلم کا عنوان',tab_baby:'بچے کا نام',tab_username:'صارف نام',tab_app:'ایپ کا نام',tab_book:'کتاب کا عنوان',tab_band:'بینڈ / فنکار',tab_pet:'پالتو اور گیمنگ',
+tab_business:'برانڈ نام',tab_movie:'فلم کا عنوان',tab_baby:'بچے کا نام',tab_username:'صارف نام',tab_app:'ایپ کا نام',tab_book:'کتاب کا عنوان',tab_band:'بینڈ / فنکار',tab_pet:'پالتو اور گیمنگ',
 ph_business:'برانڈ یا کمپنی کا نام لکھیں',btn_check_name:'نام چیک کریں',hint_business:'15 ایکسٹینشنز میں ڈومینز لائیو چیک کرتا ہے — .com، .net، .in، .co.in، .co، .app، .dev، .page، .store، .online، .site، .tech، .xyz، .biz اور .blog — ساتھ سوشل ہینڈلز، نام پہلے سے استعمال کرنے والی کمپنیاں اور سرکاری ٹریڈ مارک ڈیٹا بیس۔',
 ph_movie:'فلم کا عنوان لکھیں',btn_check_title:'عنوان چیک کریں',hint_movie:'IMDb، Wikipedia، YouTube اور Google پر تلاش کرتا ہے کہ اس — یا اس سے بہت ملتے جلتے — عنوان کی فلم پہلے سے موجود ہے یا نہیں۔',
 ph_baby:'بچے کا نام لکھیں',btn_check_baby:'نام چیک کریں',hint_baby:'نام کے معنی اور اصل دیکھیں، اور جانیں کہ یہ نایاب ہے یا عام — مستند نام ذرائع سے، کبھی من گھڑت نہیں۔',
@@ -296,6 +296,22 @@ Object.assign(I18N.ar,{grp_extra:'فحوص رسمية إضافية',grp_extra_su
 Object.assign(I18N.es,{grp_extra:'Comprobaciones oficiales extra',grp_extra_sub:'Comprobaciones opcionales y más profundas en sitios web oficiales. AvailQo no puede verificarlas automáticamente: toca y míralo tú mismo. Un enlace no es un resultado.',sum_checked_live:'Comprobado en vivo: {n} extensiones',sum_checked_for:'Comprobado para: {industry}',sum_tm_class:'Clase de marca {classes}',ind_label:'Tu sector — para la comprobación de marca',ind_any:'Cualquier sector / no estoy seguro',ind_clothing:'Ropa y moda',ind_food:'Alimentación y especias',ind_cosmetics:'Cosmética y belleza',ind_software:'Software y aplicaciones',ind_restaurant:'Restaurantes y cafeterías',ind_jewellery:'Joyería',ind_electronics:'Electrónica',ind_furniture:'Muebles y hogar',ind_education:'Educación y formación',ind_medical:'Medicina y farmacia',ind_other:'Otro',tm_similar:'Importante: los examinadores de marcas pueden rechazar un nombre si ya existe un nombre de sonido similar registrado en la misma clase. Comprueba también los nombres similares, no solo el nombre exacto.',tm_yourclass:'Tu sector: {industry} — Clase de marca {classes}. Busca esta clase en las oficinas oficiales de abajo.',var_h:'Nombres similares que podrías usar',var_sub_a:'AvailQo comprobó el estado del dominio en vivo. Un dominio libre no es una autorización de marca:',var_sub_link:'haz la comprobación de marca',var_sub_b:'antes de comprometerte con un nombre. Toca un nombre para comprobarlo por completo.',baby_browse_h:'Nombres de bebé por letra',baby_browse_sub:'Toca una letra y luego un nombre para buscarlo arriba. Los significados son los habituales de cada nombre.',baby_growing:'Nuestra colección de nombres sigue creciendo: con el tiempo se añadirán más nombres.'});
 Object.assign(I18N.ur,{grp_extra:'اضافی سرکاری جانچیں',grp_extra_sub:'اختیاری، گہری جانچیں سرکاری ویب سائٹس پر۔ AvailQo ان کی خودکار تصدیق نہیں کر سکتا — ٹیپ کر کے خود دیکھیں۔ لنک بذاتِ خود نتیجہ نہیں ہے۔',sum_checked_live:'براہِ راست جانچا گیا: {n} ایکسٹینشنز',sum_checked_for:'اس کے لیے جانچا گیا: {industry}',sum_tm_class:'ٹریڈ مارک کلاس {classes}',ind_label:'آپ کی صنعت — ٹریڈ مارک جانچ کے لیے',ind_any:'کوئی بھی صنعت / یقین نہیں',ind_clothing:'کپڑے اور فیشن',ind_food:'کھانا اور مصالحے',ind_cosmetics:'کاسمیٹکس اور خوبصورتی',ind_software:'سافٹ ویئر اور ایپس',ind_restaurant:'ریستوراں اور کیفے',ind_jewellery:'زیورات',ind_electronics:'الیکٹرانکس',ind_furniture:'فرنیچر اور گھر',ind_education:'تعلیم اور تربیت',ind_medical:'طبی اور دوا سازی',ind_other:'دیگر',tm_similar:'اہم: اگر اسی کلاس میں ملتی جلتی آواز والا نام پہلے سے رجسٹرڈ ہو تو ٹریڈ مارک جانچنے والے نام مسترد کر سکتے ہیں۔ صرف اصل نام نہیں — ملتے جلتے نام بھی جانچیں۔',tm_yourclass:'آپ کی صنعت: {industry} — ٹریڈ مارک کلاس {classes}۔ نیچے دیے گئے سرکاری دفاتر میں یہی کلاس تلاش کریں۔',var_h:'ملتے جلتے نام جو آپ استعمال کر سکتے ہیں',var_sub_a:'ڈومین کی حالت AvailQo نے براہِ راست جانچی ہے۔ مفت ڈومین ٹریڈ مارک کی منظوری نہیں ہے —',var_sub_link:'ٹریڈ مارک جانچ کریں',var_sub_b:'کسی نام پر پابند ہونے سے پہلے۔ مکمل جانچ کے لیے نام پر ٹیپ کریں۔',baby_browse_h:'حرف کے مطابق بچوں کے نام دیکھیں',baby_browse_sub:'ایک حرف پر ٹیپ کریں، پھر کسی نام پر ٹیپ کر کے اسے اوپر دیکھیں۔ معانی ہر نام کے عام طور پر بیان کیے جانے والے ہیں۔',baby_growing:'ہمارا ناموں کا مجموعہ ابھی بڑھ رہا ہے — وقت کے ساتھ مزید نام شامل ہوں گے۔'});
 
+/* ---- v9 keys: category-first journeys, famous-brands watchlist line, verified suggestions, next-steps guide ---- */
+Object.assign(I18N.en,{tab_website:'Website',ph_website:'Type a name for your website',hint_website:'Checks website addresses live across 15 extensions — .com, .net, .in, .co.in, .co, .app, .dev, .page, .store, .online, .site, .tech, .xyz, .biz and .blog — straight from the official registries.',web_fast:'A free name can be taken by anyone at any time — register it soon.',sum_as_brand:'Check this as a brand name →',tm_watch_h:'Trademark — famous-brands watchlist',tm_watch_hit:'This matches a well-known registered brand — treat this name as TAKEN for {industry}.',tm_watch_hit_any:'This matches a well-known registered brand — treat this name as TAKEN.',tm_watch_brand:'Matched brand: {brand}',tm_watch_clear:'Not in our famous-brands watchlist — this is NOT a trademark clearance.',var_h:'Names that passed our checks',var_checked:'Checked by us: .com/.in free · not a well-known registered brand in our watchlist',var_notchecked:"Not checked: your country's full official register — a similar-sounding registered name can still block you.",ns_h:'Your next steps',ns_sub:'Whether the name looks free or was taken, this is the full path from a checked name to a protected brand.',ns_country:'Your country',ns_c_in:'India',ns_c_ae:'UAE',ns_c_us:'USA',ns_c_uk:'UK',ns_c_eu:'European Union',ns_c_other:'Another country',ns_s1_t:'Final official trademark search',ns_s2_t:'File the trademark application',ns_s3_t:'Register the company name',ns_s4_t:'Buy the domain',ns_s5_t:'Claim the social handles',ns_open:'Open ↗',ns_guide:'General guidance only — not legal advice. Rules, fees and timelines differ by country.',ns_from_var:'See your next steps ↓',ns_tobrand:'For the full brand picture — trademark watchlist, companies and suggestions — run the same name on the Brand name tab.'});
+Object.assign(I18N.hi,{tab_website:'वेबसाइट',ph_website:'अपनी वेबसाइट के लिए नाम लिखें',hint_website:'15 एक्सटेंशन में वेबसाइट पते लाइव जाँचता है — .com, .net, .in, .co.in, .co, .app, .dev, .page, .store, .online, .site, .tech, .xyz, .biz और .blog — सीधे आधिकारिक रजिस्ट्रियों से।',web_fast:'मुफ़्त नाम कोई भी कभी भी ले सकता है — इसे जल्द पंजीकृत करें।',sum_as_brand:'इसे ब्रांड नाम के रूप में जाँचें →',tm_watch_h:'ट्रेडमार्क — प्रसिद्ध ब्रांडों की वॉचलिस्ट',tm_watch_hit:'यह एक प्रसिद्ध पंजीकृत ब्रांड से मेल खाता है — इस नाम को {industry} के लिए लिया जा चुका मानें।',tm_watch_hit_any:'यह एक प्रसिद्ध पंजीकृत ब्रांड से मेल खाता है — इस नाम को लिया जा चुका मानें।',tm_watch_brand:'मेल खाता ब्रांड: {brand}',tm_watch_clear:'हमारी प्रसिद्ध-ब्रांड वॉचलिस्ट में नहीं है — यह ट्रेडमार्क मंज़ूरी नहीं है।',var_h:'वे नाम जो हमारी जाँच में पास हुए',var_checked:'हमने जाँचा: .com/.in मुफ़्त · हमारी वॉचलिस्ट में कोई प्रसिद्ध पंजीकृत ब्रांड नहीं',var_notchecked:'नहीं जाँचा गया: आपके देश का पूरा आधिकारिक रजिस्टर — मिलती-जुलती आवाज़ वाला पंजीकृत नाम फिर भी आपको रोक सकता है।',ns_h:'आपके अगले कदम',ns_sub:'नाम मुफ़्त लगे या लिया जा चुका हो, जाँचे गए नाम से सुरक्षित ब्रांड तक का पूरा रास्ता यही है।',ns_country:'आपका देश',ns_c_in:'भारत',ns_c_ae:'UAE',ns_c_us:'USA',ns_c_uk:'UK',ns_c_eu:'यूरोपीय संघ',ns_c_other:'कोई अन्य देश',ns_s1_t:'अंतिम आधिकारिक ट्रेडमार्क खोज',ns_s2_t:'ट्रेडमार्क आवेदन दाखिल करें',ns_s3_t:'कंपनी का नाम पंजीकृत करें',ns_s4_t:'डोमेन खरीदें',ns_s5_t:'सोशल हैंडल अपनाएँ',ns_open:'खोलें ↗',ns_guide:'केवल सामान्य मार्गदर्शन — कानूनी सलाह नहीं। नियम, शुल्क और समय-सीमा देश के हिसाब से अलग होते हैं।',ns_from_var:'अपने अगले कदम देखें ↓',ns_tobrand:'पूरी ब्रांड तस्वीर के लिए — ट्रेडमार्क वॉचलिस्ट, कंपनियाँ और सुझाव — यही नाम ब्रांड नाम टैब पर चलाएँ।'});
+Object.assign(I18N.ta,{tab_website:'இணையதளம்',ph_website:'உங்கள் இணையதளத்திற்கான பெயரை எழுதுங்கள்',hint_website:'15 நீட்டிப்புகளில் இணையதள முகவரிகளை நேரடியாகச் சரிபார்க்கிறது — .com, .net, .in, .co.in, .co, .app, .dev, .page, .store, .online, .site, .tech, .xyz, .biz மற்றும் .blog — அதிகாரப்பூர்வ பதிவகங்களிலிருந்து நேரடியாக.',web_fast:'இலவசப் பெயரை யாரும் எந்த நேரத்திலும் எடுக்கலாம் — விரைவில் பதிவு செய்யுங்கள்.',sum_as_brand:'இதை பிராண்ட் பெயராகச் சரிபாருங்கள் →',tm_watch_h:'வர்த்தக முத்திரை — புகழ்பெற்ற பிராண்டுகள் கண்காணிப்புப் பட்டியல்',tm_watch_hit:'இது நன்கு அறியப்பட்ட பதிவு செய்யப்பட்ட பிராண்டுடன் பொருந்துகிறது — {industry} க்கு இந்தப் பெயர் எடுக்கப்பட்டதாகக் கருதுங்கள்.',tm_watch_hit_any:'இது நன்கு அறியப்பட்ட பதிவு செய்யப்பட்ட பிராண்டுடன் பொருந்துகிறது — இந்தப் பெயர் எடுக்கப்பட்டதாகக் கருதுங்கள்.',tm_watch_brand:'பொருந்திய பிராண்ட்: {brand}',tm_watch_clear:'எங்கள் புகழ்பெற்ற பிராண்டுகள் கண்காணிப்புப் பட்டியலில் இல்லை — இது வர்த்தக முத்திரை அனுமதி அல்ல.',var_h:'எங்கள் சோதனைகளில் தேறிய பெயர்கள்',var_checked:'நாங்கள் சரிபார்த்தவை: .com/.in இலவசம் · எங்கள் கண்காணிப்புப் பட்டியலில் உள்ள புகழ்பெற்ற பதிவு பிராண்ட் அல்ல',var_notchecked:'சரிபார்க்கப்படவில்லை: உங்கள் நாட்டின் முழு அதிகாரப்பூர்வ பதிவகம் — ஒத்த ஒலிக்கும் பதிவு செய்யப்பட்ட பெயர் இன்னும் உங்களைத் தடுக்கலாம்.',ns_h:'உங்கள் அடுத்த படிகள்',ns_sub:'பெயர் இலவசமாகத் தெரிந்தாலும் எடுக்கப்பட்டிருந்தாலும், சரிபார்க்கப்பட்ட பெயரிலிருந்து பாதுகாக்கப்பட்ட பிராண்ட் வரையிலான முழுப் பாதை இதுதான்.',ns_country:'உங்கள் நாடு',ns_c_in:'இந்தியா',ns_c_ae:'UAE',ns_c_us:'USA',ns_c_uk:'UK',ns_c_eu:'ஐரோப்பிய ஒன்றியம்',ns_c_other:'வேறு நாடு',ns_s1_t:'இறுதி அதிகாரப்பூர்வ வர்த்தக முத்திரை தேடல்',ns_s2_t:'வர்த்தக முத்திரை விண்ணப்பத்தைத் தாக்கல் செய்யுங்கள்',ns_s3_t:'நிறுவனப் பெயரைப் பதிவு செய்யுங்கள்',ns_s4_t:'டொமைனை வாங்குங்கள்',ns_s5_t:'சமூகக் கைப்பிடிகளை உரிமை கொள்ளுங்கள்',ns_open:'திற ↗',ns_guide:'பொதுவான வழிகாட்டுதல் மட்டுமே — சட்ட ஆலோசனை அல்ல. விதிகள், கட்டணங்கள் மற்றும் காலக்கெடுக்கள் நாட்டுக்கு நாடு மாறும்.',ns_from_var:'உங்கள் அடுத்த படிகளைப் பாருங்கள் ↓',ns_tobrand:'முழு பிராண்ட் படத்திற்கு — வர்த்தக முத்திரை கண்காணிப்புப் பட்டியல், நிறுவனங்கள் மற்றும் பரிந்துரைகள் — அதே பெயரை பிராண்ட் பெயர் தாவலில் இயக்குங்கள்.'});
+Object.assign(I18N.ar,{tab_website:'موقع إلكتروني',ph_website:'اكتب اسمًا لموقعك الإلكتروني',hint_website:'يتحقق من عناوين المواقع مباشرة عبر 15 امتدادًا — .com و.net و.in و.co.in و.co و.app و.dev و.page و.store و.online و.site و.tech و.xyz و.biz و.blog — مباشرة من السجلات الرسمية.',web_fast:'الاسم المتاح قد يأخذه أي شخص في أي وقت — سجّله قريبًا.',sum_as_brand:'تحقق منه كاسم علامة تجارية',tm_watch_h:'العلامة التجارية — قائمة مراقبة العلامات الشهيرة',tm_watch_hit:'هذا يطابق علامة تجارية مسجلة معروفة — اعتبر هذا الاسم محجوزًا في مجال {industry}.',tm_watch_hit_any:'هذا يطابق علامة تجارية مسجلة معروفة — اعتبر هذا الاسم محجوزًا.',tm_watch_brand:'العلامة المطابقة: {brand}',tm_watch_clear:'ليس في قائمة مراقبة العلامات الشهيرة لدينا — وهذا ليس تصريحًا لعلامة تجارية.',var_h:'أسماء اجتازت فحوصنا',var_checked:'تحققنا منه: .com/.in متاح · ليس علامة مسجلة شهيرة في قائمة مراقبتنا',var_notchecked:'لم يتم التحقق منه: السجل الرسمي الكامل لبلدك — قد يمنعك اسم مسجل مشابه في الصوت رغم ذلك.',ns_h:'خطواتك التالية',ns_sub:'سواء بدا الاسم متاحًا أو محجوزًا، هذا هو الطريق الكامل من اسم تم فحصه إلى علامة محمية.',ns_country:'بلدك',ns_c_in:'الهند',ns_c_ae:'الإمارات',ns_c_us:'الولايات المتحدة',ns_c_uk:'المملكة المتحدة',ns_c_eu:'الاتحاد الأوروبي',ns_c_other:'بلد آخر',ns_s1_t:'البحث الرسمي النهائي عن العلامة',ns_s2_t:'قدّم طلب العلامة التجارية',ns_s3_t:'سجّل اسم الشركة',ns_s4_t:'اشترِ النطاق',ns_s5_t:'احجز أسماء التواصل الاجتماعي',ns_open:'افتح ↗',ns_guide:'إرشادات عامة فقط — ليست مشورة قانونية. تختلف القواعد والرسوم والمدد من بلد لآخر.',ns_from_var:'شاهد خطواتك التالية ↓',ns_tobrand:'للصورة الكاملة للعلامة — قائمة المراقبة والشركات والاقتراحات — شغّل الاسم نفسه في تبويب اسم العلامة.'});
+Object.assign(I18N.es,{tab_website:'Sitio web',ph_website:'Escribe un nombre para tu sitio web',hint_website:'Comprueba direcciones web en vivo en 15 extensiones — .com, .net, .in, .co.in, .co, .app, .dev, .page, .store, .online, .site, .tech, .xyz, .biz y .blog — directamente desde los registros oficiales.',web_fast:'Un nombre libre puede tomarlo cualquiera en cualquier momento: regístralo pronto.',sum_as_brand:'Compruébalo como nombre de marca →',tm_watch_h:'Marca — lista de marcas famosas vigiladas',tm_watch_hit:'Esto coincide con una marca registrada muy conocida: considera este nombre OCUPADO para {industry}.',tm_watch_hit_any:'Esto coincide con una marca registrada muy conocida: considera este nombre OCUPADO.',tm_watch_brand:'Marca coincidente: {brand}',tm_watch_clear:'No está en nuestra lista de marcas famosas vigiladas: esto NO es una autorización de marca.',var_h:'Nombres que pasaron nuestras comprobaciones',var_checked:'Comprobado por nosotros: .com/.in libre · no es una marca registrada famosa de nuestra lista',var_notchecked:'No comprobado: el registro oficial completo de tu país — un nombre registrado de sonido similar aún puede bloquearte.',ns_h:'Tus próximos pasos',ns_sub:'Tanto si el nombre parece libre como si está ocupado, este es el camino completo de un nombre comprobado a una marca protegida.',ns_country:'Tu país',ns_c_in:'India',ns_c_ae:'EAU',ns_c_us:'EE. UU.',ns_c_uk:'Reino Unido',ns_c_eu:'Unión Europea',ns_c_other:'Otro país',ns_s1_t:'Búsqueda oficial final de marca',ns_s2_t:'Presenta la solicitud de marca',ns_s3_t:'Registra el nombre de la empresa',ns_s4_t:'Compra el dominio',ns_s5_t:'Reserva los nombres en redes sociales',ns_open:'Abrir ↗',ns_guide:'Solo orientación general, no asesoramiento legal. Las normas, tasas y plazos difieren según el país.',ns_from_var:'Mira tus próximos pasos ↓',ns_tobrand:'Para la imagen completa de la marca — lista de vigilancia, empresas y sugerencias — ejecuta el mismo nombre en la pestaña Nombre de marca.'});
+Object.assign(I18N.ur,{tab_website:'ویب سائٹ',ph_website:'اپنی ویب سائٹ کے لیے نام لکھیں',hint_website:'15 ایکسٹینشنز میں ویب سائٹ پتے براہِ راست جانچتا ہے — .com، .net، .in، .co.in، .co، .app، .dev، .page، .store، .online، .site، .tech، .xyz، .biz اور .blog — براہِ راست سرکاری رجسٹریوں سے۔',web_fast:'مفت نام کوئی بھی کسی بھی وقت لے سکتا ہے — اسے جلد رجسٹر کریں۔',sum_as_brand:'اسے برانڈ نام کے طور پر جانچیں',tm_watch_h:'ٹریڈ مارک — مشہور برانڈز کی واچ لسٹ',tm_watch_hit:'یہ ایک معروف رجسٹرڈ برانڈ سے میل کھاتا ہے — اس نام کو {industry} کے لیے لیا جا چکا سمجھیں۔',tm_watch_hit_any:'یہ ایک معروف رجسٹرڈ برانڈ سے میل کھاتا ہے — اس نام کو لیا جا چکا سمجھیں۔',tm_watch_brand:'مماثل برانڈ: {brand}',tm_watch_clear:'ہماری مشہور برانڈز واچ لسٹ میں نہیں ہے — یہ ٹریڈ مارک کی منظوری نہیں ہے۔',var_h:'وہ نام جو ہماری جانچ میں کامیاب ہوئے',var_checked:'ہم نے جانچا: .com/.in مفت · ہماری واچ لسٹ میں کوئی معروف رجسٹرڈ برانڈ نہیں',var_notchecked:'جانچ نہیں ہوئی: آپ کے ملک کا مکمل سرکاری رجسٹر — ملتی جلتی آواز والا رجسٹرڈ نام پھر بھی آپ کو روک سکتا ہے۔',ns_h:'آپ کے اگلے اقدامات',ns_sub:'نام مفت لگے یا لیا جا چکا ہو، جانچے گئے نام سے محفوظ برانڈ تک کا مکمل راستہ یہی ہے۔',ns_country:'آپ کا ملک',ns_c_in:'بھارت',ns_c_ae:'متحدہ عرب امارات',ns_c_us:'امریکہ',ns_c_uk:'برطانیہ',ns_c_eu:'یورپی یونین',ns_c_other:'کوئی اور ملک',ns_s1_t:'حتمی سرکاری ٹریڈ مارک تلاش',ns_s2_t:'ٹریڈ مارک کی درخواست دائر کریں',ns_s3_t:'کمپنی کا نام رجسٹر کریں',ns_s4_t:'ڈومین خریدیں',ns_s5_t:'سوشل ہینڈلز حاصل کریں',ns_open:'کھولیں ↗',ns_guide:'صرف عمومی رہنمائی — قانونی مشورہ نہیں۔ قواعد، فیسیں اور مدت ہر ملک میں مختلف ہوتی ہیں۔',ns_from_var:'اپنے اگلے اقدامات دیکھیں ↓',ns_tobrand:'مکمل برانڈ تصویر کے لیے — ٹریڈ مارک واچ لسٹ، کمپنیاں اور تجاویز — یہی نام برانڈ نام ٹیب پر چلائیں۔'});
+
+/* ---- v9b keys: next-steps body lines (plain, simple words), link labels, voice buttons — fully translated ---- */
+Object.assign(I18N.en,{ns_s1_line:'Search for your exact name. Also search for names that sound almost the same{cls}. If you find an older name like yours, choose a different name.',ns_s2_line:'Send your application in the class that fits your work. You must pay a fee, and the office takes time to check. Many people take help from a trademark lawyer or a CA for this step.',ns_s3_in:'First save your company name on the MCA website. Then register your company or LLP.',ns_s3_ae:'Get your business name approved, and take the trade licence from the Economic Department of your emirate.',ns_s3_us:'Register your business with your state. Most people do this at the Secretary of State office.',ns_s3_uk:'Register with Companies House. Your name must not be the same as another company, and must not be too close to one.',ns_s3_eu:'Register your business in your own country in Europe. Every country has its own company list.',ns_s3_other:'Register your business in the official company list of your country.',ns_s4_free:'Your website name (.com) is free. Buy it now, before someone else takes it. You can buy it from any shop you trust.',ns_s4_pick:'Choose a name above that has a free .com, and buy it now. A free name can be taken by anyone, at any time.',ns_s5_line:'Open each page below. If the page opens, that name is already taken there. If it says "not found", take that name for yourself quickly.',ns_l_search:'Official trademark search',ns_l_file:'Apply for the trademark',ns_l_company:'Register your company',ns_l_results:'Go back to your domain results',ns_l_social:'Open the social name checks',voice_listen:'Listen',voice_steps:'Listen to the steps',voice_stop:'Stop'});
+Object.assign(I18N.hi,{ns_s1_line:'अपना ठीक नाम खोजें। ऐसे नाम भी खोजें जिनकी आवाज़ लगभग वैसी ही हो{cls}। अगर आपके जैसा कोई पुराना नाम मिले, तो कोई दूसरा नाम चुनें।',ns_s2_line:'अपने काम से मेल खाने वाले वर्ग में आवेदन भेजें। शुल्क देना होगा, और कार्यालय जाँच में समय लेता है। कई लोग इस कदम के लिए ट्रेडमार्क वकील या CA की मदद लेते हैं।',ns_s3_in:'पहले MCA वेबसाइट पर अपनी कंपनी का नाम सुरक्षित करें। फिर अपनी कंपनी या LLP पंजीकृत करें।',ns_s3_ae:'अपने व्यापार का नाम मंज़ूर कराएँ, और अपने अमीरात के आर्थिक विभाग से व्यापार लाइसेंस लें।',ns_s3_us:'अपना व्यापार अपने राज्य में पंजीकृत करें। ज़्यादातर लोग यह Secretary of State कार्यालय में करते हैं।',ns_s3_uk:'Companies House में पंजीकृत करें। आपका नाम किसी दूसरी कंपनी जैसा ही न हो, और उससे बहुत मिलता-जुलता भी न हो।',ns_s3_eu:'यूरोप में अपने देश में अपना व्यापार पंजीकृत करें। हर देश की अपनी कंपनी सूची होती है।',ns_s3_other:'अपने देश की आधिकारिक कंपनी सूची में अपना व्यापार पंजीकृत करें।',ns_s4_free:'आपकी वेबसाइट का नाम (.com) मुफ़्त है। कोई और लेने से पहले इसे अभी खरीदें। आप इसे किसी भी भरोसेमंद दुकान से खरीद सकते हैं।',ns_s4_pick:'ऊपर से ऐसा नाम चुनें जिसका .com मुफ़्त हो, और उसे अभी खरीदें। मुफ़्त नाम कोई भी, कभी भी ले सकता है।',ns_s5_line:'नीचे हर पेज खोलें। अगर पेज खुले, तो वह नाम वहाँ पहले से लिया जा चुका है। अगर "not found" आए, तो वह नाम जल्दी से अपने लिए ले लें।',ns_l_search:'आधिकारिक ट्रेडमार्क खोज',ns_l_file:'ट्रेडमार्क के लिए आवेदन करें',ns_l_company:'अपनी कंपनी पंजीकृत करें',ns_l_results:'अपने डोमेन परिणामों पर वापस जाएँ',ns_l_social:'सोशल नाम जाँचें खोलें',voice_listen:'सुनें',voice_steps:'कदम सुनें',voice_stop:'रोकें'});
+Object.assign(I18N.ta,{ns_s1_line:'உங்கள் சரியான பெயரைத் தேடுங்கள். கிட்டத்தட்ட அதே போல ஒலிக்கும் பெயர்களையும் தேடுங்கள்{cls}. உங்களுடையது போன்ற பழைய பெயர் கிடைத்தால், வேறு பெயரைத் தேர்ந்தெடுங்கள்.',ns_s2_line:'உங்கள் வேலைக்குப் பொருந்தும் வகுப்பில் விண்ணப்பத்தை அனுப்புங்கள். கட்டணம் செலுத்த வேண்டும், அலுவலகம் சரிபார்க்க நேரம் எடுக்கும். பலர் இந்த படிக்கு வர்த்தக முத்திரை வழக்கறிஞர் அல்லது CA இன் உதவியை எடுப்பார்கள்.',ns_s3_in:'முதலில் MCA இணையதளத்தில் உங்கள் நிறுவனப் பெயரைச் சேமியுங்கள். பின் உங்கள் நிறுவனம் அல்லது LLP ஐப் பதிவு செய்யுங்கள்.',ns_s3_ae:'உங்கள் வணிகப் பெயருக்கு ஒப்புதல் பெற்று, உங்கள் எமிரேட்டின் பொருளாதாரத் துறையிடமிருந்து வர்த்தக உரிமம் எடுங்கள்.',ns_s3_us:'உங்கள் வணிகத்தை உங்கள் மாநிலத்தில் பதிவு செய்யுங்கள். பெரும்பாலானவர்கள் இதை Secretary of State அலுவலகத்தில் செய்வார்கள்.',ns_s3_uk:'Companies House இல் பதிவு செய்யுங்கள். உங்கள் பெயர் வேறு நிறுவனத்தின் பெயராகவோ, அதற்கு மிகவும் நெருக்கமாகவோ இருக்கக் கூடாது.',ns_s3_eu:'ஐரோப்பாவில் உங்கள் சொந்த நாட்டில் உங்கள் வணிகத்தைப் பதிவு செய்யுங்கள். ஒவ்வொரு நாட்டுக்கும் தனி நிறுவனப் பட்டியல் உண்டு.',ns_s3_other:'உங்கள் நாட்டின் அதிகாரப்பூர்வ நிறுவனப் பட்டியலில் உங்கள் வணிகத்தைப் பதிவு செய்யுங்கள்.',ns_s4_free:'உங்கள் இணையதளப் பெயர் (.com) இலவசம். வேறு யாரும் எடுப்பதற்கு முன் இப்போதே வாங்குங்கள். நீங்கள் நம்பும் எந்தக் கடையிலிருந்தும் வாங்கலாம்.',ns_s4_pick:'மேலே .com இலவசமாக உள்ள பெயரைத் தேர்ந்தெடுத்து, இப்போதே வாங்குங்கள். இலவசப் பெயரை யாரும் எந்த நேரத்திலும் எடுக்கலாம்.',ns_s5_line:'கீழே உள்ள ஒவ்வொரு பக்கத்தையும் திறங்கள். பக்கம் திறந்தால், அந்தப் பெயர் அங்கே ஏற்கனவே எடுக்கப்பட்டது. "not found" என்றால், அந்தப் பெயரை விரைவாக உங்களுக்காக எடுங்கள்.',ns_l_search:'அதிகாரப்பூர்வ வர்த்தக முத்திரை தேடல்',ns_l_file:'வர்த்தக முத்திரைக்கு விண்ணப்பியுங்கள்',ns_l_company:'உங்கள் நிறுவனத்தைப் பதிவு செய்யுங்கள்',ns_l_results:'உங்கள் டொமைன் முடிவுகளுக்குத் திரும்புங்கள்',ns_l_social:'சமூகப் பெயர் சோதனைகளைத் திறங்கள்',voice_listen:'கேளுங்கள்',voice_steps:'படிகளைக் கேளுங்கள்',voice_stop:'நிறுத்து'});
+Object.assign(I18N.ar,{ns_s1_line:'ابحث عن اسمك بالضبط. وابحث أيضًا عن أسماء صوتها قريب جدًا{cls}. إذا وجدت اسمًا قديمًا يشبه اسمك، اختر اسمًا آخر.',ns_s2_line:'أرسل طلبك في الفئة التي تناسب عملك. يجب دفع رسوم، والمكتب يحتاج وقتًا للفحص. كثير من الناس يأخذون مساعدة محامي علامات تجارية أو محاسب قانوني في هذه الخطوة.',ns_s3_in:'أولًا احفظ اسم شركتك على موقع MCA. ثم سجّل شركتك أو LLP.',ns_s3_ae:'احصل على الموافقة على اسم عملك، وخذ الرخصة التجارية من دائرة التنمية الاقتصادية في إمارتك.',ns_s3_us:'سجّل عملك في ولايتك. أغلب الناس يفعلون هذا في مكتب Secretary of State.',ns_s3_uk:'سجّل في Companies House. يجب ألا يكون اسمك مثل اسم شركة أخرى، وألا يكون قريبًا جدًا منه.',ns_s3_eu:'سجّل عملك في بلدك داخل أوروبا. كل بلد له قائمة شركات خاصة به.',ns_s3_other:'سجّل عملك في قائمة الشركات الرسمية في بلدك.',ns_s4_free:'اسم موقعك (.com) متاح. اشترِه الآن قبل أن يأخذه شخص آخر. يمكنك شراؤه من أي متجر تثق به.',ns_s4_pick:'اختر اسمًا من الأعلى يكون .com الخاص به متاحًا، واشترِه الآن. الاسم المتاح قد يأخذه أي شخص في أي وقت.',ns_s5_line:'افتح كل صفحة أدناه. إذا فتحت الصفحة، فذلك الاسم مأخوذ هناك من قبل. وإذا ظهر "not found"، خذ ذلك الاسم لنفسك بسرعة.',ns_l_search:'البحث الرسمي عن العلامة التجارية',ns_l_file:'قدّم طلب العلامة التجارية',ns_l_company:'سجّل شركتك',ns_l_results:'ارجع إلى نتائج النطاقات',ns_l_social:'افتح فحوص أسماء التواصل الاجتماعي',voice_listen:'استمع',voice_steps:'استمع إلى الخطوات',voice_stop:'إيقاف'});
+Object.assign(I18N.es,{ns_s1_line:'Busca tu nombre exacto. Busca también nombres que suenen casi igual{cls}. Si encuentras un nombre antiguo parecido al tuyo, elige otro nombre.',ns_s2_line:'Envía tu solicitud en la clase que va con tu trabajo. Hay que pagar una tasa, y la oficina tarda tiempo en revisar. Muchas personas piden ayuda a un abogado de marcas o a un contador en este paso.',ns_s3_in:'Primero guarda el nombre de tu empresa en el sitio web de MCA. Luego registra tu empresa o LLP.',ns_s3_ae:'Consigue la aprobación del nombre de tu negocio y la licencia comercial del Departamento Económico de tu emirato.',ns_s3_us:'Registra tu negocio en tu estado. La mayoría lo hace en la oficina del Secretary of State.',ns_s3_uk:'Regístrate en Companies House. Tu nombre no debe ser igual al de otra empresa, ni demasiado parecido.',ns_s3_eu:'Registra tu negocio en tu propio país de Europa. Cada país tiene su propia lista de empresas.',ns_s3_other:'Registra tu negocio en la lista oficial de empresas de tu país.',ns_s4_free:'El nombre de tu sitio web (.com) está libre. Cómpralo ahora, antes de que otra persona lo tome. Puedes comprarlo en cualquier tienda de confianza.',ns_s4_pick:'Elige arriba un nombre con el .com libre y cómpralo ahora. Un nombre libre puede tomarlo cualquiera, en cualquier momento.',ns_s5_line:'Abre cada página de abajo. Si la página se abre, ese nombre ya está tomado allí. Si dice "not found", toma ese nombre para ti rápidamente.',ns_l_search:'Búsqueda oficial de marcas',ns_l_file:'Solicita la marca',ns_l_company:'Registra tu empresa',ns_l_results:'Volver a tus resultados de dominios',ns_l_social:'Abrir las comprobaciones de redes sociales',voice_listen:'Escuchar',voice_steps:'Escuchar los pasos',voice_stop:'Detener'});
+Object.assign(I18N.ur,{ns_s1_line:'اپنا اصل نام تلاش کریں۔ ایسے نام بھی تلاش کریں جن کی آواز تقریباً ویسی ہی ہو{cls}۔ اگر آپ کو اپنے جیسا کوئی پرانا نام ملے تو کوئی دوسرا نام چنیں۔',ns_s2_line:'اپنے کام سے ملنے والی کلاس میں درخواست بھیجیں۔ فیس دینی ہوگی، اور دفتر جانچ میں وقت لیتا ہے۔ بہت سے لوگ اس قدم کے لیے ٹریڈ مارک وکیل یا CA کی مدد لیتے ہیں۔',ns_s3_in:'پہلے MCA ویب سائٹ پر اپنی کمپنی کا نام محفوظ کریں۔ پھر اپنی کمپنی یا LLP رجسٹر کریں۔',ns_s3_ae:'اپنے کاروبار کے نام کی منظوری لیں، اور اپنی امارت کے محکمہ اقتصادیات سے تجارتی لائسنس لیں۔',ns_s3_us:'اپنا کاروبار اپنی ریاست میں رجسٹر کریں۔ زیادہ تر لوگ یہ Secretary of State کے دفتر میں کرتے ہیں۔',ns_s3_uk:'Companies House میں رجسٹر کریں۔ آپ کا نام کسی دوسری کمپنی جیسا نہ ہو، اور اس سے بہت قریب بھی نہ ہو۔',ns_s3_eu:'یورپ میں اپنے ملک میں اپنا کاروبار رجسٹر کریں۔ ہر ملک کی اپنی کمپنی فہرست ہوتی ہے۔',ns_s3_other:'اپنے ملک کی سرکاری کمپنی فہرست میں اپنا کاروبار رجسٹر کریں۔',ns_s4_free:'آپ کی ویب سائٹ کا نام (.com) مفت ہے۔ کوئی اور لینے سے پہلے اسے ابھی خریدیں۔ آپ اسے کسی بھی قابلِ اعتماد دکان سے خرید سکتے ہیں۔',ns_s4_pick:'اوپر سے ایسا نام چنیں جس کا .com مفت ہو، اور اسے ابھی خریدیں۔ مفت نام کوئی بھی، کسی بھی وقت لے سکتا ہے۔',ns_s5_line:'نیچے ہر صفحہ کھولیں۔ اگر صفحہ کھل جائے تو وہ نام وہاں پہلے سے لیا جا چکا ہے۔ اگر "not found" آئے تو وہ نام جلدی سے اپنے لیے لے لیں۔',ns_l_search:'سرکاری ٹریڈ مارک تلاش',ns_l_file:'ٹریڈ مارک کے لیے درخواست دیں',ns_l_company:'اپنی کمپنی رجسٹر کریں',ns_l_results:'اپنے ڈومین نتائج پر واپس جائیں',ns_l_social:'سوشل نام جانچیں کھولیں',voice_listen:'سنیں',voice_steps:'اقدامات سنیں',voice_stop:'روکیں'});
+
 /* ================= i18n engine ================= */
 let LANG='en';
 const RTL_LANGS=['ar','ur'];
@@ -310,10 +326,12 @@ function applyI18n(){
 const langSel=$('#langSel');
 try{const savedLang=localStorage.getItem('availqo-lang'); if(savedLang&&I18N[savedLang])LANG=savedLang;}catch(e){}
 langSel.addEventListener('change',()=>{
+  stopVoice();
   LANG=langSel.value; try{localStorage.setItem('availqo-lang',LANG);}catch(e){}
   applyI18n();
   renderBabyLetter(babyLetter);
   if(lastBiz)runBusiness(false);
+  if(lastWeb)runWebsite(false);
   if(lastMovie)runMovie(false);
   if(lastBaby)runBaby(false);
   if(lastUser)runUsername(false);
@@ -350,6 +368,7 @@ menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classL
 /* ---------- tabs ---------- */
 const tabBtns=[...document.querySelectorAll('.tab')];
 function selectTab(name,focus){
+  stopVoice();
   tabBtns.forEach(b=>{
     const on=b.dataset.tab===name;
     b.setAttribute('aria-selected',on); b.tabIndex=on?0:-1;
@@ -508,7 +527,7 @@ function stateDot(st){
 function domainRow(label,tld,st){
   return `<div class="row st-${st}${tld==='com'?' comrow':''}">${stateDot(st)}<div class="what"><div class="nm mono">${esc(label+'.'+tld)}</div></div>${CHIP()[st]}</div>`;
 }
-let lastBiz=null,lastMovie=null,lastBaby=null,lastUser=null,lastApp=null,lastBook=null,lastBand=null,lastPet=null;
+let lastBiz=null,lastMovie=null,lastBaby=null,lastUser=null,lastApp=null,lastBook=null,lastBand=null,lastPet=null,lastWeb=null;
 let bizRun=0;
 /* Industries for the Business tab: [select value, i18n key, Nice trademark
    class(es), suggestion blend word]. The class is guidance for the official
@@ -528,6 +547,173 @@ const INDUSTRIES=[
   ['other','ind_other','','']
 ];
 function industrySel(){const s=$('#ind-business');const v=s?s.value:'any';return INDUSTRIES.find(x=>x[0]===v)||INDUSTRIES[0];}
+/* ---------- v9: famous-brands watchlist matcher ----------
+   Conservative by design: normalised exact match, spelling /
+   transliteration variants (sakthi ~ shakthi, spacing and punctuation
+   removed), and a token rule that requires every distinctive word of
+   the famous name to be present. Generic words ("masala", "foods",
+   "traders") never trigger on their own. A hit means "matches a
+   well-known registered brand"; a miss NEVER means "clear". */
+const WL_GENERIC=new Set(['masala','food','foods','traders','trading','company','co','ltd','pvt','private','limited','india','indian','global','international','group','store','stores','shop','shops','brand','brands','the','and','of','for','industries','industry','enterprises','enterprise','solutions','technologies','technology','systems','labs','lab','studio','studios','creations','ventures','holdings','associates','brothers','sons']);
+function wlNorm(s){return latinize(String(s)).replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim();}
+function wlSquash(s){return wlNorm(s).replace(/ /g,'');}
+function wlVariants(sq){
+  const out=new Set();
+  if(!sq)return out;
+  out.add(sq);
+  const a=sq.replace(/sh/g,'s'),b=sq.replace(/ph/g,'f'),c=sq.replace(/(.)\1+/g,'$1');
+  out.add(a);out.add(b);out.add(c);
+  out.add(a.replace(/ph/g,'f'));out.add(a.replace(/(.)\1+/g,'$1'));out.add(b.replace(/(.)\1+/g,'$1'));
+  out.add(sq.replace(/sh/g,'s').replace(/ph/g,'f').replace(/(.)\1+/g,'$1'));
+  return out;
+}
+function wlEntryHit(raw,entry){
+  const q=wlSquash(raw);if(q.length<2)return false;
+  const qv=wlVariants(q),ev=wlVariants(wlSquash(entry.n));
+  for(const v of qv)if(ev.has(v))return true;
+  const qToks=new Set(wlNorm(raw).split(' ').filter(Boolean));
+  const eToks=wlNorm(entry.n).split(' ').filter(Boolean);
+  const distinct=eToks.filter(x=>x.length>=2&&!WL_GENERIC.has(x));
+  if(distinct.length&&distinct.every(x=>qToks.has(x))&&qToks.size<=eToks.length+2)return true;
+  return false;
+}
+function watchlistMatch(raw,indKey){
+  if(typeof WATCHLIST==='undefined')return null;
+  let groups;
+  if(indKey&&indKey!=='any'&&indKey!=='other'&&WATCHLIST[indKey])groups=[indKey,'any'];
+  else groups=Object.keys(WATCHLIST);
+  for(const g of groups){
+    const list=WATCHLIST[g]||[];
+    for(const entry of list){
+      if(wlEntryHit(raw,entry))return {entry:entry,group:g};
+    }
+  }
+  return null;
+}
+/* Stricter test for suggestions: a candidate is dropped if it matches
+   the watchlist anywhere — or merely contains a famous name (or is
+   contained in one). Better to drop a suggestion than to recommend
+   riding on a famous brand. */
+function wlBlocks(label){
+  if(typeof WATCHLIST==='undefined')return false;
+  const q=wlSquash(label);if(q.length<2)return false;
+  for(const g of Object.keys(WATCHLIST)){
+    for(const entry of WATCHLIST[g]){
+      if(wlEntryHit(label,entry))return true;
+      const e=wlSquash(entry.n);
+      if(e.length>=5&&(q.indexOf(e)!==-1||e.indexOf(q)!==-1))return true;
+      for(const v of wlVariants(e)){if(v.length>=5&&q.indexOf(v)!==-1)return true;}
+    }
+  }
+  return false;
+}
+
+/* ---------- v9: "Your next steps" guide ----------
+   Official links only, no affiliate links, registrar-neutral wording.
+   Every visible line is translated (plain, simple words); the only
+   English that remains is the official names of offices and portals,
+   which are proper names. WIPO's Global Brand DB is the only register
+   here that accepts the name in the URL, so it is the only prefilled
+   search link. */
+const NS_COUNTRIES=[['in','ns_c_in'],['ae','ns_c_ae'],['us','ns_c_us'],['uk','ns_c_uk'],['eu','ns_c_eu'],['other','ns_c_other']];
+let nsCountry='in';
+function nsLinks(country,raw){
+  const wipo='https://branddb.wipo.int/en/quicksearch?by=brandName&v='+enc(raw)+'&rows=30&sort=score%20desc&start=0';
+  switch(country){
+    case 'ae':return{
+      search:['UAE Ministry of Economy & Tourism','https://www.moet.gov.ae/en/w/trademark-inquiry'],
+      file:['UAE Ministry of Economy & Tourism','https://www.moet.gov.ae/en/services'],
+      company:['UAE Government Portal — u.ae','https://u.ae/en/information-and-services/business']};
+    case 'us':return{
+      search:['USPTO','https://tmsearch.uspto.gov/'],
+      file:['USPTO TEAS','https://teas.uspto.gov/'],
+      company:['US SBA','https://www.sba.gov/business-guide/launch-your-business/register-your-business']};
+    case 'uk':return{
+      search:['UK IPO','https://trademarks.ipo.gov.uk/ipo-tmcase'],
+      file:['GOV.UK','https://www.gov.uk/how-to-register-a-trade-mark'],
+      company:['Companies House — GOV.UK','https://www.gov.uk/limited-company-formation/register-your-company']};
+    case 'eu':return{
+      search:['EUIPO','https://euipo.europa.eu/eSearch/'],
+      file:['EUIPO','https://www.euipo.europa.eu/en/trade-marks/before-applying/apply-now'],
+      company:['WIPO Directory','https://www.wipo.int/members/en/']};
+    case 'other':return{
+      search:['WIPO Global Brand Database',wipo],
+      file:['WIPO Madrid','https://www.wipo.int/madrid/en/'],
+      company:['WIPO Directory','https://www.wipo.int/members/en/']};
+    default:return{
+      search:['IP India','https://tmrsearch.ipindia.gov.in/tmrpublicsearch/'],
+      file:['IP India e-Filing','https://ipindiaonline.gov.in/trademarkefiling/'],
+      company:['MCA','https://www.mca.gov.in/']};
+  }
+}
+function nsStepData(ctx){
+  const L=nsLinks(nsCountry,ctx.raw);
+  const cls=ctx.ind&&ctx.ind[2]?(' — '+t('sum_tm_class',{classes:ctx.ind[2]})):'';
+  return [
+    {title:t('ns_s1_t'),line:t('ns_s1_line',{cls:cls}),link:t('ns_l_search')+': '+L.search[0],href:L.search[1]},
+    {title:t('ns_s2_t'),line:t('ns_s2_line'),link:t('ns_l_file')+': '+L.file[0],href:L.file[1]},
+    {title:t('ns_s3_t'),line:t('ns_s3_'+nsCountry)||t('ns_s3_other'),link:t('ns_l_company')+': '+L.company[0],href:L.company[1]},
+    {title:t('ns_s4_t'),line:ctx.comFree?t('ns_s4_free'):t('ns_s4_pick'),link:t('ns_l_results'),href:'#sumSlot'},
+    {title:t('ns_s5_t'),line:t('ns_s5_line'),link:t('ns_l_social'),href:'#bizSocial'}
+  ];
+}
+function nsStepRow(st){
+  const ext=st.href&&st.href.charAt(0)!=='#';
+  return `<li><span class="stepn" aria-hidden="true"></span><div class="stepb"><p class="stept">${esc(st.title)}</p><p class="stepd">${esc(st.line)}</p>${st.href?`<a class="checklink" href="${st.href}"${ext?' target="_blank" rel="noopener"':''}>${esc(st.link)}</a>`:''}</div></li>`;
+}
+function nextStepsCard(){
+  const opts=NS_COUNTRIES.map(c=>`<option value="${c[0]}"${c[0]===nsCountry?' selected':''}>${esc(t(c[1]))}</option>`).join('');
+  const vbtn=VOICE_OK?`<button type="button" class="voicebtn" id="nsVoice">🔊 ${esc(t('voice_steps'))}</button>`:'';
+  return `<div class="rcard" id="nextSteps"><h2>${esc(t('ns_h'))}</h2><p class="rsub">${esc(t('ns_sub'))}</p>${vbtn}<div class="countryrow"><label for="nsCountry">${esc(t('ns_country'))}</label><select id="nsCountry" class="indsel">${opts}</select></div><div id="nsBody"></div><p class="guideline">${esc(t('ns_guide'))}</p></div>`;
+}
+function renderNextSteps(ctx){
+  const body=$('#nsBody');if(!body)return;
+  body.innerHTML=`<ol class="steps">`+nsStepData(ctx).map(nsStepRow).join('')+`</ol>`;
+}
+
+/* ---------- v9: voice assistant (Web Speech API) ----------
+   Free, on-device speech synthesis. Speech starts only on a tap,
+   never automatically. If the device has no voice for the language,
+   we still speak with the language set (device default voice) —
+   we never block. Buttons exist only when speechSynthesis does. */
+const VOICE_OK=('speechSynthesis' in window);
+const VOICE_LANG={en:'en',hi:'hi-IN',ta:'ta-IN',ar:'ar-SA',es:'es-ES',ur:'ur-PK'};
+let voiceState=null;
+if(VOICE_OK){try{speechSynthesis.getVoices();speechSynthesis.addEventListener('voiceschanged',()=>{try{speechSynthesis.getVoices();}catch(e){}});}catch(e){}}
+function pickVoice(){
+  const target=VOICE_LANG[LANG]||'en';
+  let vs=[];try{vs=speechSynthesis.getVoices()||[];}catch(e){}
+  const norm=s=>(s||'').replace('_','-').toLowerCase();
+  let v=vs.find(x=>norm(x.lang)===norm(target));
+  if(!v&&LANG==='ar')v=vs.find(x=>norm(x.lang)==='ar-eg');
+  if(!v){const base=target.split('-')[0];v=vs.find(x=>norm(x.lang).split('-')[0]===base);}
+  return {voice:v||null,lang:v?v.lang:target};
+}
+function stopVoice(){
+  if(!VOICE_OK)return;
+  try{speechSynthesis.cancel();}catch(e){}
+  if(voiceState&&voiceState.btn&&voiceState.btn.isConnected)voiceState.btn.innerHTML=voiceState.label;
+  voiceState=null;
+}
+function speakChunks(btn,chunks){
+  if(!VOICE_OK||!btn||!chunks||!chunks.length)return;
+  if(voiceState){const same=voiceState.btn===btn;stopVoice();if(same)return;}
+  const pv=pickVoice();
+  voiceState={btn:btn,label:btn.innerHTML};
+  btn.innerHTML='⏹ '+esc(t('voice_stop'));
+  const texts=chunks.filter(x=>x&&String(x).trim());
+  let i=0;
+  const next=()=>{
+    if(!voiceState)return;
+    if(i>=texts.length){stopVoice();return;}
+    const u=new SpeechSynthesisUtterance(String(texts[i++]));
+    u.lang=pv.lang;if(pv.voice)u.voice=pv.voice;
+    u.onend=next;u.onerror=next;
+    try{speechSynthesis.speak(u);}catch(e){stopVoice();}
+  };
+  next();
+}
+let bizSpeech=[],webSpeech=[];
 function buildSuggestions(label,ind){
   const out=[];const push=v=>{if(v&&v!==label&&v.length>=2&&!out.includes(v))out.push(v);};
   ['get','go','try'].forEach(p=>push(p+label));
@@ -543,18 +729,20 @@ async function runBusiness(animate){
   const label=idnLabel(raw);
   if(!raw||label.length<2){showErr('#err-business',t('err_short_biz'));input.focus();return;}
   hideErr('#err-business');
+  stopVoice();
   const ind=industrySel();
   lastBiz={raw,label,ind:ind[0]};
   const run=++bizRun;
   const box=$('#results-business');
   const btn=$('#btn-business');btn.disabled=true;btn.textContent=t('checking_btn');
   box.innerHTML=`<div id="sumSlot"><div class="statusline" role="status">${esc(t('checking_name',{name:raw}))}</div></div>
+  <div id="tmSlot"></div>
   ${grpLive()}
   <div class="rcard"><h2>${esc(t('sec_domains'))}</h2><p class="rsub">${esc(t('sec_domains_sub'))}</p><div id="domRows">${TLDS.map(x=>domainRow(label,x,'checking')).join('')}</div></div>
   <div id="varSlot"></div>
   ${grpExtra()}
   <div class="rcard quiet"><h2>${esc(t('ae_h'))}</h2><p class="rsub">${esc(t('ae_sub'))}</p>${linkRow(t('ae_name'),t('ae_d',{name:label+'.ae'}),'https://whois.aeda.net.ae/',t('btn_check_on',{name:'aeDA'}))}</div>
-  <div class="rcard quiet"><h2>${esc(t('sec_social'))}</h2><p class="rsub">${esc(t('sec_social_sub',{handle:handleify(raw)}))}</p>${[
+  <div class="rcard quiet" id="bizSocial"><h2>${esc(t('sec_social'))}</h2><p class="rsub">${esc(t('sec_social_sub',{handle:handleify(raw)}))}</p>${[
     linkRow('Instagram','instagram.com/'+handleify(raw),'https://www.instagram.com/'+handleify(raw)+'/',t('btn_check_on',{name:'Instagram'})),
     linkRow('TikTok','tiktok.com/@'+handleify(raw),'https://www.tiktok.com/@'+handleify(raw),t('btn_check_on',{name:'TikTok'})),
     linkRow('YouTube','youtube.com/@'+handleify(raw),'https://www.youtube.com/@'+handleify(raw),t('btn_check_on',{name:'YouTube'})),
@@ -564,9 +752,21 @@ async function runBusiness(animate){
   <div class="rcard quiet"><h2>${esc(t('sec_company'))}</h2><p class="rsub">${esc(t('sec_company_sub'))}</p>${linkRow(t('co_google'),t('co_google_d',{name:raw}),'https://www.google.com/search?q='+enc('"'+raw+'"'),t('btn_check_on',{name:'Google'}))}${linkRow(t('co_mca'),t('co_mca_d'),'https://www.mca.gov.in/mcafoportal/checkCompanyName.do',t('btn_check_on',{name:'MCA'}))}</div>
   ${tmCard({raw:raw,ind:ind,id:'tmBiz'},'quiet')}
   <div class="cta"><h2>${esc(t('cta_h'))}</h2><p>${esc(t('cta_p'))}</p><a href="https://webtechqo.com" target="_blank" rel="noopener">${esc(t('cta_btn'))}</a></div>
+  <div id="nsSlot"></div>
   ${shareCard()}
   ${honestBox(t('honest'))}`;
   if(animate)box.scrollIntoView({behavior:'smooth',block:'start'});
+  const tmSlot=$('#tmSlot');
+  if(tmSlot){
+    const hit=watchlistMatch(raw,ind[0]);
+    if(hit){
+      const hitLine=(ind[0]==='any'||ind[0]==='other')?t('tm_watch_hit_any'):t('tm_watch_hit',{industry:t(ind[1])});
+      const dl=hit.entry.d?(hit.entry.d[LANG]||hit.entry.d.en||''):'';
+      tmSlot.innerHTML=`<div class="rcard tmwatch hit"><h2>🔴 ${esc(t('tm_watch_h'))}</h2><p class="tmhit">${esc(hitLine)}</p><p class="tmbrand">${esc(t('tm_watch_brand',{brand:hit.entry.n}))}</p>${dl?`<p class="tmdetail">${esc(dl)}</p>`:''}</div>`;
+    }else{
+      tmSlot.innerHTML=`<div class="rcard tmwatch clear"><h2>🟢 ${esc(t('tm_watch_h'))}</h2><p class="tmclear">${esc(t('tm_watch_clear'))}</p><p class="tmsim">${esc(t('tm_similar'))}</p><p class="rsub" style="margin:8px 0 0"><a class="varlink" href="#tmBiz">${esc(t('var_sub_link'))}</a></p></div>`;
+    }
+  }
   const results={};
   const renderSummary=(final)=>{
     if(run!==bizRun)return;
@@ -587,8 +787,14 @@ async function runBusiness(animate){
       let indLine='';
       if(ind[0]!=='any'){indLine=t('sum_checked_for',{industry:t(ind[1])});if(ind[2])indLine+=' — '+t('sum_tm_class',{classes:ind[2]});}
       h+=`<span class="sumcount">${esc(t('sum_checked_live',{n:checkedCount}))}</span><span class="sumline">${esc(line)}</span>${indLine?`<span class="sumind">${esc(indLine)}</span>`:''}<span class="nx">${esc(t('sum_next_biz'))}</span><span class="tmnote">${esc(t('sum_tm_note'))}</span>`;
-      if(comSt==='available')h+=`<div class="sumacts"><a class="sumact go" href="https://webtechqo.com" target="_blank" rel="noopener">${esc(t('cta_btn'))}</a></div>`;
-      else if(comSt==='taken')h+=`<div class="sumacts"><button type="button" class="sumact alt" data-scrollvar>${esc(t('sum_try_var'))}</button></div>`;
+      const wlHit=watchlistMatch(raw,ind[0]);
+      bizSpeech=[t(hkey,{dom:label+'.com'}),line,t('sum_tm_note'),
+        wlHit?(((ind[0]==='any'||ind[0]==='other')?t('tm_watch_hit_any'):t('tm_watch_hit',{industry:t(ind[1])}))+' '+t('tm_watch_brand',{brand:wlHit.entry.n}))
+              :t('tm_watch_clear')];
+      const vbtnHtml=VOICE_OK?`<button type="button" class="sumact voicebtn" data-voice="biz">🔊 ${esc(t('voice_listen'))}</button>`:'';
+      if(comSt==='available')h+=`<div class="sumacts">${vbtnHtml}<a class="sumact go" href="https://webtechqo.com" target="_blank" rel="noopener">${esc(t('cta_btn'))}</a></div>`;
+      else if(comSt==='taken')h+=`<div class="sumacts">${vbtnHtml}<button type="button" class="sumact alt" data-scrollvar>${esc(t('sum_try_var'))}</button></div>`;
+      else if(VOICE_OK)h+=`<div class="sumacts">${vbtnHtml}</div>`;
       h+='</div>';
       if(TLDS.some(x=>results[x]==='unknown'))h+=`<p class="rsub">${esc(t('unknown_note'))}</p>`;
     }else{
@@ -597,6 +803,8 @@ async function runBusiness(animate){
     slot.innerHTML=h;
     const vb=slot.querySelector('[data-scrollvar]');
     if(vb)vb.addEventListener('click',()=>{const vs=$('#varSlot');if(vs)vs.scrollIntoView({behavior:'smooth',block:'start'});});
+    const vbtn=slot.querySelector('[data-voice="biz"]');
+    if(vbtn)vbtn.addEventListener('click',()=>speakChunks(vbtn,bizSpeech));
   };
   await Promise.all(TLDS.map(async tld=>{
     const st=await checkDomain(label,tld);
@@ -609,20 +817,38 @@ async function runBusiness(animate){
   if(run!==bizRun)return;
   btn.disabled=false;btn.textContent=t('btn_check_name');
   renderSummary(true);
+  const nsSlot=$('#nsSlot');
+  if(nsSlot){
+    const nsCtx={raw:raw,ind:ind,comFree:results.com==='available'};
+    nsSlot.innerHTML=nextStepsCard();
+    renderNextSteps(nsCtx);
+    const nsSel=$('#nsCountry');
+    if(nsSel)nsSel.addEventListener('change',()=>{nsCountry=nsSel.value;renderNextSteps(nsCtx);});
+    const nsVb=$('#nsVoice');
+    if(nsVb)nsVb.addEventListener('click',()=>speakChunks(nsVb,[t('ns_h')].concat(nsStepData(nsCtx).map(s=>s.title+'. '+s.line))));
+  }
   if(results.com==='taken'){
     const varSlot=$('#varSlot');
     if(varSlot){
-      const cands=buildSuggestions(label,ind);
+      /* Suggestions must pass every check we can run: no famous-brand
+         match (watchlist, any industry), .com free AND .in free —
+         both asked live from the registries. Anything that fails a
+         check is never shown under "Names that passed our checks". */
+      const cands=buildSuggestions(label,ind).filter(c=>!wlBlocks(c));
       const varRow=(c,st)=>{
         const chipTxt=st==='available'?t('var_available'):st==='taken'?t('var_taken'):st==='unknown'?t('var_unknown'):t('var_checking');
         const chipCls=st==='available'?'free':st==='taken'?'taken':st==='unknown'?'unknown':'checking';
         return `<div class="row varrow st-${st}" data-label="${esc(c)}" tabindex="0" role="button" title="${esc(t('btn_check'))}">${stateDot(st)}<div class="what"><div class="nm mono">${esc(c+'.com')}</div></div><span class="chip ${chipCls}">${esc(chipTxt)}</span></div>`;
       };
-      varSlot.innerHTML=`<div class="rcard"><h2>${esc(t('var_h'))}</h2><p class="rsub">${esc(t('var_sub_a'))} <a class="varlink" href="#tmBiz">${esc(t('var_sub_link'))}</a> ${esc(t('var_sub_b'))}</p><div id="varRows">${cands.map(c=>varRow(c,'checking')).join('')}</div></div>`;
-      const varResults={};
+      varSlot.innerHTML=`<div class="rcard"><h2>${esc(t('var_h'))}</h2><p class="rsub">✅ ${esc(t('var_checked'))}</p><p class="rsub">⚠️ ${esc(t('var_notchecked'))} <a class="varlink" href="#tmBiz">${esc(t('var_sub_link'))}</a></p><div id="varRows">${cands.map(c=>varRow(c,'checking')).join('')}</div><p class="rsub" style="margin:10px 0 0"><a class="varlink" href="#nextSteps">${esc(t('ns_from_var'))}</a></p></div>`;
+      const passed={};
       await Promise.all(cands.map(async c=>{
-        const st=await checkDomain(c,'com');
-        varResults[c]=st;
+        const stCom=await checkDomain(c,'com');
+        let st;
+        if(stCom==='taken')st='taken';
+        else if(stCom==='unknown')st='unknown';
+        else{const stIn=await checkDomain(c,'in');st=stIn==='available'?'available':stIn==='unknown'?'unknown':'taken';}
+        passed[c]=st;
         if(run!==bizRun)return;
         const rows=$('#varRows');if(!rows)return;
         const idx=cands.indexOf(c);
@@ -631,21 +857,82 @@ async function runBusiness(animate){
       if(run!==bizRun)return;
       const rows=$('#varRows');
       if(rows){
-        const rank=s=>s==='available'?0:s==='unknown'?1:2;
-        const sorted=cands.slice().sort((a,b)=>rank(varResults[a])-rank(varResults[b]));
-        rows.innerHTML=sorted.map(c=>varRow(c,varResults[c])).join('');
+        const shown=cands.filter(c=>passed[c]==='available');
+        rows.innerHTML=shown.map(c=>varRow(c,'available')).join('');
+        if(!shown.length)rows.insertAdjacentHTML('afterend',`<p class="rsub">${esc(t('var_none'))}</p>`);
       }
       varSlot.querySelectorAll('.varrow').forEach(r=>{const go=()=>{input.value=r.dataset.label;runBusiness(true);};r.addEventListener('click',go);r.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});});
-      if(!cands.some(c=>varResults[c]==='available')){
-        const rowsEl=$('#varRows');
-        if(rowsEl)rowsEl.insertAdjacentHTML('afterend',`<p class="rsub">${esc(t('var_none'))}</p>`);
-      }
     }
   }
   markCheckDone();
   bindShareCards(box);
 }
 $('#form-business').addEventListener('submit',e=>{e.preventDefault();runBusiness(true);});
+/* ---------- v9: Website tab — the domain check on its own ---------- */
+let webRun=0;
+async function runWebsite(animate){
+  const input=$('#in-website');const raw=input.value.trim();
+  const label=idnLabel(raw);
+  if(!raw||label.length<2){showErr('#err-website',t('err_short_biz'));input.focus();return;}
+  hideErr('#err-website');
+  stopVoice();
+  lastWeb={raw,label};
+  const run=++webRun;
+  const box=$('#results-website');
+  const btn=$('#btn-website');btn.disabled=true;btn.textContent=t('checking_btn');
+  box.innerHTML=`<div id="sumSlotW"><div class="statusline" role="status">${esc(t('checking_name',{name:raw}))}</div></div>
+  ${grpLive()}
+  <div class="rcard"><h2>${esc(t('sec_domains'))}</h2><p class="rsub">${esc(t('sec_domains_sub'))}</p><div id="domRowsW">${TLDS.map(x=>domainRow(label,x,'checking')).join('')}</div></div>
+  <p class="rsub">${esc(t('ns_tobrand'))}</p>
+  <div class="cta"><h2>${esc(t('cta_h'))}</h2><p>${esc(t('cta_p'))}</p><a href="https://webtechqo.com" target="_blank" rel="noopener">${esc(t('cta_btn'))}</a></div>
+  ${shareCard()}
+  ${honestBox(t('honest'))}`;
+  if(animate)box.scrollIntoView({behavior:'smooth',block:'start'});
+  const results={};
+  const renderSummaryW=(final)=>{
+    if(run!==webRun)return;
+    const comSt=results.com;
+    if(!comSt)return;
+    const slot=$('#sumSlotW');
+    if(!slot)return;
+    const cls=comSt==='available'?'good':comSt==='taken'?'bad':'meh';
+    const hkey=comSt==='available'?'sum_h_avail':comSt==='taken'?'sum_h_taken':'sum_h_unknown';
+    const strip=`<div class="tldstrip">${TLDS.map(x=>{const st=results[x]||'checking';return `<span class="tldchip"><span class="vdot ${st==='available'?'free':st}"></span>.${x}</span>`;}).join('')}</div>`;
+    let h=`<div class="verdict ${cls}" role="status"><div class="sumhead"><span class="bigdot ${comSt}"></span><span class="sumh">${esc(t(hkey,{dom:label+'.com'}))}</span></div>${strip}`;
+    if(final){
+      const checkedCount=TLDS.filter(x=>results[x]==='available'||results[x]==='taken').length;
+      webSpeech=[t(hkey,{dom:label+'.com'}),comSt==='available'?t('web_fast'):comSt==='taken'?t('ns_tobrand'):''];
+      const vbtnHtml=VOICE_OK?`<button type="button" class="sumact voicebtn" data-voice="web">🔊 ${esc(t('voice_listen'))}</button>`:'';
+      h+=`<span class="sumcount">${esc(t('sum_checked_live',{n:checkedCount}))}</span>`;
+      if(comSt==='available')h+=`<span class="sumline">${esc(t('web_fast'))}</span><div class="sumacts">${vbtnHtml}<a class="sumact go" href="https://webtechqo.com" target="_blank" rel="noopener">${esc(t('cta_btn'))}</a></div>`;
+      else if(comSt==='taken')h+=`<div class="sumacts">${vbtnHtml}<button type="button" class="sumact alt" data-gobrand>${esc(t('sum_as_brand'))}</button></div>`;
+      else if(VOICE_OK)h+=`<div class="sumacts">${vbtnHtml}</div>`;
+      h+='</div>';
+      if(TLDS.some(x=>results[x]==='unknown'))h+=`<p class="rsub">${esc(t('unknown_note'))}</p>`;
+    }else{
+      h+=`<span class="nx">${esc(t('sum_checking_more'))}</span></div>`;
+    }
+    slot.innerHTML=h;
+    const gb=slot.querySelector('[data-gobrand]');
+    if(gb)gb.addEventListener('click',()=>{const bi=$('#in-business');if(bi)bi.value=raw;selectTab('business',false);runBusiness(true);});
+    const vbtn=slot.querySelector('[data-voice="web"]');
+    if(vbtn)vbtn.addEventListener('click',()=>speakChunks(vbtn,webSpeech));
+  };
+  await Promise.all(TLDS.map(async tld=>{
+    const st=await checkDomain(label,tld);
+    results[tld]=st;
+    if(run!==webRun)return;
+    const rows=$('#domRowsW');
+    if(rows)rows.children[TLDS.indexOf(tld)].outerHTML=domainRow(label,tld,st);
+    renderSummaryW(false);
+  }));
+  if(run!==webRun)return;
+  btn.disabled=false;btn.textContent=t('btn_check_name');
+  renderSummaryW(true);
+  markCheckDone();
+  bindShareCards(box);
+}
+$('#form-website').addEventListener('submit',e=>{e.preventDefault();runWebsite(true);});
 
 /* ---------- Movie title ---------- */
 const TITLE_IDEAS=['Nizhal — Shadow','Vaazhvin Thooral — Rain of Life','Oru Nodi — One Second','Meendum Varuven — I Will Return','Thooral — Drizzle','Iravin Kural — Voice of the Night','Pudhu Vidiyal — New Dawn','Kaatru Veliyidai — Where the Wind Rests','Maruvaarthai — The Other Word','Ninaivugal — Memories','Second Sunrise','The Last Train Home','Paper Moon Rising','A Letter Never Sent','The Silent Harbour','Midnight Harvest','The Glass River','One More Day','Echoes of Tomorrow','The Unwritten Chapter'];

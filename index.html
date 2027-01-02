@@ -72,15 +72,29 @@
 
   <div class="checkcard">
     <div class="tabs" role="tablist" aria-label="What are you checking?">
-      <button class="tab" role="tab" id="tabbtn-business" aria-selected="true" aria-controls="panel-business" data-tab="business">🏢 <span data-i18n="tab_business">Business / Brand</span></button>
-      <button class="tab" role="tab" id="tabbtn-movie" aria-selected="false" aria-controls="panel-movie" data-tab="movie" tabindex="-1">🎬 <span data-i18n="tab_movie">Movie Title</span></button>
-      <button class="tab" role="tab" id="tabbtn-baby" aria-selected="false" aria-controls="panel-baby" data-tab="baby" tabindex="-1">👶 <span data-i18n="tab_baby">Baby Name</span></button>
+      <button class="tab main" role="tab" id="tabbtn-website" aria-selected="false" aria-controls="panel-website" data-tab="website" tabindex="-1">🌐 <span data-i18n="tab_website">Website</span></button>
+      <button class="tab main" role="tab" id="tabbtn-business" aria-selected="true" aria-controls="panel-business" data-tab="business">🏢 <span data-i18n="tab_business">Brand name</span></button>
+      <button class="tab main" role="tab" id="tabbtn-baby" aria-selected="false" aria-controls="panel-baby" data-tab="baby" tabindex="-1">👶 <span data-i18n="tab_baby">Baby Name</span></button>
+      <button class="tab main" role="tab" id="tabbtn-movie" aria-selected="false" aria-controls="panel-movie" data-tab="movie" tabindex="-1">🎬 <span data-i18n="tab_movie">Movie Title</span></button>
       <button class="tab" role="tab" id="tabbtn-username" aria-selected="false" aria-controls="panel-username" data-tab="username" tabindex="-1">＠ <span data-i18n="tab_username">Username</span></button>
       <button class="tab" role="tab" id="tabbtn-app" aria-selected="false" aria-controls="panel-app" data-tab="app" tabindex="-1">📱 <span data-i18n="tab_app">App Name</span></button>
       <button class="tab" role="tab" id="tabbtn-book" aria-selected="false" aria-controls="panel-book" data-tab="book" tabindex="-1">📚 <span data-i18n="tab_book">Book Title</span></button>
       <button class="tab" role="tab" id="tabbtn-band" aria-selected="false" aria-controls="panel-band" data-tab="band" tabindex="-1">🎵 <span data-i18n="tab_band">Band / Artist</span></button>
       <button class="tab" role="tab" id="tabbtn-pet" aria-selected="false" aria-controls="panel-pet" data-tab="pet" tabindex="-1">🐾 <span data-i18n="tab_pet">Pet &amp; Gaming</span></button>
     </div>
+
+    <!-- ===== TAB 0 : WEBSITE (domain check only) ===== -->
+    <section id="panel-website" role="tabpanel" aria-labelledby="tabbtn-website" hidden>
+      <form id="form-website" autocomplete="off">
+        <div class="checkrow">
+          <input id="in-website" type="text" inputmode="text" maxlength="60" placeholder="Type a name for your website" data-i18n-ph="ph_website" aria-label="Website name">
+          <button class="cbtn" id="btn-website" type="submit" data-i18n="btn_check_name">Check name</button>
+        </div>
+        <p class="hint" data-i18n="hint_website">Checks website addresses live across 15 extensions — .com, .net, .in, .co.in, .co, .app, .dev, .page, .store, .online, .site, .tech, .xyz, .biz and .blog — straight from the official registries.</p>
+        <div class="err" id="err-website" role="alert"></div>
+      </form>
+      <div id="results-website"></div>
+    </section>
 
     <!-- ===== TAB 1 : BUSINESS / BRAND ===== -->
     <section id="panel-business" role="tabpanel" aria-labelledby="tabbtn-business">
@@ -112,25 +126,7 @@
       <div id="results-business"></div>
     </section>
 
-    <!-- ===== TAB 2 : MOVIE TITLE ===== -->
-    <section id="panel-movie" role="tabpanel" aria-labelledby="tabbtn-movie" hidden>
-      <form id="form-movie" autocomplete="off">
-        <div class="checkrow">
-          <input id="in-movie" type="text" inputmode="text" maxlength="80" placeholder="Type a movie title" data-i18n-ph="ph_movie" aria-label="Movie title">
-          <button class="cbtn" id="btn-movie" type="submit" data-i18n="btn_check_title">Check title</button>
-        </div>
-        <p class="hint" data-i18n="hint_movie">Searches IMDb, Wikipedia, YouTube and Google to see whether a film with this — or a very similar — title already exists.</p>
-        <div class="err" id="err-movie" role="alert"></div>
-      </form>
-      <div id="results-movie"></div>
-      <div class="rcard" style="margin-top:16px">
-        <h2 data-i18n="ideas_h">Need a fresh title?</h2>
-        <p class="rsub" data-i18n="ideas_sub">Short, evocative title ideas — Tamil and English flavours. Tap any idea to check it.</p>
-        <div class="ideas" id="ideas-movie"></div>
-      </div>
-    </section>
-
-    <!-- ===== TAB 3 : BABY NAME ===== -->
+    <!-- ===== TAB 2 : BABY NAME ===== -->
     <section id="panel-baby" role="tabpanel" aria-labelledby="tabbtn-baby" hidden>
       <form id="form-baby" autocomplete="off">
         <div class="checkrow">
@@ -147,6 +143,24 @@
         <div class="letters" id="babyLetters"></div>
         <div id="babyList"></div>
         <p class="rsub" style="margin:12px 0 0" data-i18n="baby_growing">Our name collection is still growing — more names are added over time.</p>
+      </div>
+    </section>
+
+    <!-- ===== TAB 3 : MOVIE TITLE ===== -->
+    <section id="panel-movie" role="tabpanel" aria-labelledby="tabbtn-movie" hidden>
+      <form id="form-movie" autocomplete="off">
+        <div class="checkrow">
+          <input id="in-movie" type="text" inputmode="text" maxlength="80" placeholder="Type a movie title" data-i18n-ph="ph_movie" aria-label="Movie title">
+          <button class="cbtn" id="btn-movie" type="submit" data-i18n="btn_check_title">Check title</button>
+        </div>
+        <p class="hint" data-i18n="hint_movie">Searches IMDb, Wikipedia, YouTube and Google to see whether a film with this — or a very similar — title already exists.</p>
+        <div class="err" id="err-movie" role="alert"></div>
+      </form>
+      <div id="results-movie"></div>
+      <div class="rcard" style="margin-top:16px">
+        <h2 data-i18n="ideas_h">Need a fresh title?</h2>
+        <p class="rsub" data-i18n="ideas_sub">Short, evocative title ideas — Tamil and English flavours. Tap any idea to check it.</p>
+        <div class="ideas" id="ideas-movie"></div>
       </div>
     </section>
 
@@ -273,6 +287,7 @@
 
 <div id="toast" role="status"></div>
 
+<script src="watchlist.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
