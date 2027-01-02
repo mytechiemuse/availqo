@@ -282,6 +282,14 @@ Object.assign(I18N.ar,{grp_live:'تم التحقق مباشرة',grp_live_sub:'�
 Object.assign(I18N.es,{grp_live:'Comprobado en vivo',grp_live_sub:'AvailQo acaba de comprobar esto desde fuentes oficiales: son resultados reales.',grp_self:'Compruébalo tú mismo',grp_self_sub:'Ninguna herramienta puede verificar esto automáticamente. Toca cada enlace y míralo tú mismo: un enlace no es un resultado.',sum_next_biz:'Siguientes pasos: toca los enlaces de redes sociales y empresas de abajo para comprobarlos tú mismo, y luego haz la búsqueda oficial de marcas en tu país.',sum_tm_note:'Recuerda: un dominio libre NO es una autorización de marca — una marca registrada aún puede bloquear este nombre.',btn_check_on:'Comprobar en {name}',btn_lookup_on:'Buscar en {name}',ae_h:'.ae — el dominio de EAU',ae_sub:'El registro .ae (aeDA, parte de TDRA) no ofrece una comprobación pública en vivo, así que AvailQo no puede verificar nombres .ae. Usa el Whois Check oficial de aeDA: responde «Available» o «Not available».',ae_name:'.ae — Whois Check de aeDA',ae_d:'Comprobación oficial del registro .ae para {name}',u_sum:'Toca cada perfil de abajo: si se abre, @{handle} está ocupado allí; si dice «no encontrado», el nombre probablemente esté libre.',a_sum:'Busca en ambas tiendas de aplicaciones las apps que ya usan «{name}»: si existe alguna, aparecerá allí.',bk_sum:'Busca en los catálogos de libros de abajo los libros que ya llevan el título «{name}».',bd_sum:'Busca en las plataformas de música de abajo los artistas que ya actúan como «{name}».',p_sum:'Toca cada plataforma de abajo: si aparece un perfil o jugador con la etiqueta «{name}», probablemente esté ocupada.'});
 Object.assign(I18N.ur,{grp_live:'براہِ راست جانچا گیا',grp_live_sub:'AvailQo نے یہ ابھی سرکاری ذرائع سے جانچا ہے — یہ اصل نتائج ہیں۔',grp_self:'خود جانچیں',grp_self_sub:'کوئی ٹول ان کی خودکار تصدیق نہیں کر سکتا۔ ہر لنک پر ٹیپ کر کے خود دیکھیں — لنک بذاتِ خود نتیجہ نہیں ہے۔',sum_next_biz:'اگلے اقدامات: نیچے سوشل اور کمپنی لنکس پر ٹیپ کر کے خود جانچیں، پھر اپنے ملک کی سرکاری ٹریڈ مارک تلاش کریں۔',sum_tm_note:'یاد رکھیں: مفت ڈومین ٹریڈ مارک کی منظوری نہیں ہے — رجسٹرڈ ٹریڈ مارک پھر بھی اس نام کو روک سکتا ہے۔',btn_check_on:'{name} پر جانچیں',btn_lookup_on:'{name} پر دیکھیں',ae_h:'.ae — متحدہ عرب امارات کا ڈومین',ae_sub:'.ae رجسٹری (aeDA، TDRA کا حصہ) عوامی براہِ راست جانچ فراہم نہیں کرتی، اس لیے AvailQo .ae ناموں کی تصدیق نہیں کر سکتا۔ سرکاری aeDA Whois Check استعمال کریں — یہ “Available” یا “Not available” جواب دیتا ہے۔',ae_name:'.ae — aeDA Whois Check',ae_d:'{name} کے لیے سرکاری .ae رجسٹری جانچ',u_sum:'نیچے ہر پروفائل پر ٹیپ کریں: اگر کھل جائے تو وہاں @{handle} لیا جا چکا ہے؛ اگر «نہیں ملا» آئے تو نام غالباً مفت ہے۔',a_sum:'نیچے دونوں ایپ اسٹورز میں «{name}» نام کی موجودہ ایپس تلاش کریں — اگر کوئی ہوگی تو وہاں نظر آئے گی۔',bk_sum:'نیچے کتابی فہرستوں میں «{name}» عنوان کی موجودہ کتابیں تلاش کریں۔',bd_sum:'نیچے موسیقی پلیٹ فارمز پر «{name}» نام سے پرفارم کرنے والے فنکار تلاش کریں۔',p_sum:'نیچے ہر پلیٹ فارم پر ٹیپ کریں: اگر «{name}» ٹیگ والا پروفائل یا کھلاڑی نظر آئے تو وہ غالباً لیا جا چکا ہے۔'});
 
+/* ---- v6 keys: big green/red verdict headline + summary actions ---- */
+Object.assign(I18N.en,{sum_h_avail:'{dom} is AVAILABLE',sum_h_taken:'{dom} is TAKEN',sum_h_unknown:"{dom} couldn't be verified",sum_checking_more:'Checking the other extensions…',sum_try_var:'Try a variation ↓'});
+Object.assign(I18N.hi,{sum_h_avail:'{dom} उपलब्ध है',sum_h_taken:'{dom} लिया जा चुका है',sum_h_unknown:'{dom} की जाँच नहीं हो सकी',sum_checking_more:'अन्य एक्सटेंशन जाँचे जा रहे हैं…',sum_try_var:'कोई रूप आज़माएँ ↓'});
+Object.assign(I18N.ta,{sum_h_avail:'{dom} கிடைக்கிறது',sum_h_taken:'{dom} ஏற்கனவே எடுக்கப்பட்டுவிட்டது',sum_h_unknown:'{dom} ஐச் சரிபார்க்க முடியவில்லை',sum_checking_more:'மற்ற நீட்டிப்புகள் சரிபார்க்கப்படுகின்றன…',sum_try_var:'மாற்றுப் பெயரை முயலுங்கள் ↓'});
+Object.assign(I18N.ar,{sum_h_avail:'{dom} متاح',sum_h_taken:'{dom} محجوز',sum_h_unknown:'تعذّر التحقق من {dom}',sum_checking_more:'جارٍ التحقق من الامتدادات الأخرى…',sum_try_var:'جرّب اسمًا بديلًا ↓'});
+Object.assign(I18N.es,{sum_h_avail:'{dom} está DISPONIBLE',sum_h_taken:'{dom} está OCUPADO',sum_h_unknown:'{dom} no pudo verificarse',sum_checking_more:'Comprobando las demás extensiones…',sum_try_var:'Prueba una variación ↓'});
+Object.assign(I18N.ur,{sum_h_avail:'{dom} دستیاب ہے',sum_h_taken:'{dom} لیا جا چکا ہے',sum_h_unknown:'{dom} کی تصدیق نہیں ہو سکی',sum_checking_more:'دیگر ایکسٹینشنز جانچی جا رہی ہیں…',sum_try_var:'کوئی متبادل نام آزمائیں ↓'});
+
 /* ================= i18n engine ================= */
 let LANG='en';
 const RTL_LANGS=['ar','ur'];
@@ -311,7 +319,7 @@ langSel.addEventListener('change',()=>{
 /* ---------- header kit: clock, refresh, theme, menu ---------- */
 function tickClock(){
   const n=new Date();
-  const tt=n.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
+  const tt=n.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
   const dd=n.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'});
   const ct=$('#clockTime'),cd=$('#clockDate'); if(ct)ct.textContent=tt; if(cd)cd.textContent=dd;
 }
@@ -435,8 +443,11 @@ async function checkDomain(label,tld){
   if(st==='unknown')st=await rdapStatus('https://rdap.org/domain/'+encodeURIComponent(dom),12000);
   return st;
 }
+function stateDot(st){
+  return `<span class="vdot ${st==='available'?'free':st}"></span>`;
+}
 function domainRow(label,tld,st){
-  return `<div class="row"><div class="what"><div class="nm mono">${esc(label+'.'+tld)}</div></div>${CHIP()[st]}</div>`;
+  return `<div class="row st-${st}${tld==='com'?' comrow':''}">${stateDot(st)}<div class="what"><div class="nm mono">${esc(label+'.'+tld)}</div></div>${CHIP()[st]}</div>`;
 }
 let lastBiz=null,lastMovie=null,lastBaby=null,lastUser=null,lastApp=null,lastBook=null,lastBand=null,lastPet=null;
 let bizRun=0;
@@ -468,30 +479,48 @@ async function runBusiness(animate){
   ${honestBox(t('honest'))}`;
   if(animate)box.scrollIntoView({behavior:'smooth',block:'start'});
   const results={};
+  const renderSummary=(final)=>{
+    if(run!==bizRun)return;
+    const comSt=results.com;
+    if(!comSt)return;
+    const slot=$('#sumSlot');
+    if(!slot)return;
+    const cls=comSt==='available'?'good':comSt==='taken'?'bad':'meh';
+    const hkey=comSt==='available'?'sum_h_avail':comSt==='taken'?'sum_h_taken':'sum_h_unknown';
+    let h=`<div class="verdict ${cls}" role="status"><div class="sumhead"><span class="bigdot ${comSt}"></span><span class="sumh">${esc(t(hkey,{dom:label+'.com'}))}</span></div>`;
+    if(final){
+      const freeCount=TLDS.filter(x=>results[x]==='available').length;
+      const line=comSt==='available'?t('v_good',{dom:label+'.com',total:TLDS.length,free:freeCount})
+        :comSt==='taken'?t('v_bad',{dom:label+'.com',free:freeCount})
+        :t('v_meh',{dom:label+'.com',free:freeCount});
+      h+=`<span class="sumline">${esc(line)}</span><span class="nx">${esc(t('sum_next_biz'))}</span><span class="tmnote">${esc(t('sum_tm_note'))}</span>`;
+      if(comSt==='available')h+=`<div class="sumacts"><a class="sumact go" href="https://webtechqo.com" target="_blank" rel="noopener">${esc(t('cta_btn'))}</a></div>`;
+      else if(comSt==='taken')h+=`<div class="sumacts"><button type="button" class="sumact alt" data-scrollvar>${esc(t('sum_try_var'))}</button></div>`;
+      h+='</div>';
+      if(TLDS.some(x=>results[x]==='unknown'))h+=`<p class="rsub">${esc(t('unknown_note'))}</p>`;
+    }else{
+      h+=`<span class="nx">${esc(t('sum_checking_more'))}</span></div>`;
+    }
+    slot.innerHTML=h;
+    const vb=slot.querySelector('[data-scrollvar]');
+    if(vb)vb.addEventListener('click',()=>{const vs=$('#varSlot');if(vs)vs.scrollIntoView({behavior:'smooth',block:'start'});});
+  };
   await Promise.all(TLDS.map(async tld=>{
     const st=await checkDomain(label,tld);
     results[tld]=st;
     if(run!==bizRun)return;
     const rows=$('#domRows');
     if(rows)rows.children[TLDS.indexOf(tld)].outerHTML=domainRow(label,tld,st);
+    if(tld==='com')renderSummary(false);
   }));
   if(run!==bizRun)return;
   btn.disabled=false;btn.textContent=t('btn_check_name');
-  const freeCount=TLDS.filter(x=>results[x]==='available').length;
-  const comSt=results.com;
-  const line=comSt==='available'?t('v_good',{dom:label+'.com',total:TLDS.length,free:freeCount})
-    :comSt==='taken'?t('v_bad',{dom:label+'.com',free:freeCount})
-    :t('v_meh',{dom:label+'.com',free:freeCount});
-  const slot=$('#sumSlot');
-  if(slot){
-    slot.innerHTML=`<div class="verdict ${comSt==='available'?'good':comSt==='taken'?'bad':'meh'}" role="status"><span>${esc(line)}</span><span class="nx">${esc(t('sum_next_biz'))}</span><span class="tmnote">${esc(t('sum_tm_note'))}</span></div>`
-      +(TLDS.some(x=>results[x]==='unknown')?`<p class="rsub">${esc(t('unknown_note'))}</p>`:'');
-  }
-  if(comSt==='taken'){
+  renderSummary(true);
+  if(results.com==='taken'){
     const varSlot=$('#varSlot');
     if(varSlot){
       const cands=['get','try','use','go','the'].map(p=>p+label).concat([label+'hq',label+'qo',label+'app']);
-      varSlot.innerHTML=`<h3 style="margin:18px 0 4px">${esc(t('var_h'))}</h3><p class="rsub">${esc(t('var_sub'))}</p><div id="varRows">${cands.map(c=>`<div class="row"><div class="what"><div class="nm mono">${esc(c+'.com')}</div></div><span class="chip checking">${esc(t('var_checking'))}</span></div>`).join('')}</div>`;
+      varSlot.innerHTML=`<h3 style="margin:18px 0 4px">${esc(t('var_h'))}</h3><p class="rsub">${esc(t('var_sub'))}</p><div id="varRows">${cands.map(c=>`<div class="row st-checking">${stateDot('checking')}<div class="what"><div class="nm mono">${esc(c+'.com')}</div></div><span class="chip checking">${esc(t('var_checking'))}</span></div>`).join('')}</div>`;
       const varResults={};
       await Promise.all(cands.map(async(c,i)=>{
         const st=await checkDomain(c,'com');
@@ -500,7 +529,7 @@ async function runBusiness(animate){
         const rows=$('#varRows');if(!rows)return;
         const chipTxt=st==='available'?t('var_available'):st==='taken'?t('var_taken'):t('var_unknown');
         const chipCls=st==='available'?'free':st==='taken'?'taken':'unknown';
-        rows.children[i].outerHTML=`<div class="row varrow" data-label="${esc(c)}" tabindex="0" role="button" title="${esc(t('btn_check'))}"><div class="what"><div class="nm mono">${esc(c+'.com')}</div></div><span class="chip ${chipCls}">${esc(chipTxt)}</span></div>`;
+        rows.children[i].outerHTML=`<div class="row varrow st-${st}" data-label="${esc(c)}" tabindex="0" role="button" title="${esc(t('btn_check'))}">${stateDot(st)}<div class="what"><div class="nm mono">${esc(c+'.com')}</div></div><span class="chip ${chipCls}">${esc(chipTxt)}</span></div>`;
       }));
       if(run!==bizRun)return;
       varSlot.querySelectorAll('.varrow').forEach(r=>{const go=()=>{input.value=r.dataset.label;runBusiness(true);};r.addEventListener('click',go);r.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});});
